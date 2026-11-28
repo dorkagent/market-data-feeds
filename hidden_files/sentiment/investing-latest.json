@@ -1,8 +1,8 @@
 {
  "subreddit": "investing",
- "generated_at": "2026-11-27T21:28:12.795972+00:00",
+ "generated_at": "2026-11-28T20:20:09.137803+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-11-10T12:26:18+00:00",
+ "window_start": "2026-11-10T22:50:33+00:00",
  "top_tickers": [
   {
    "ticker": "NVDA",
@@ -72,7 +72,7 @@
    "mentions": 1,
    "bull": 0,
    "bear": 0,
-   "engagement": 51
+   "engagement": 53
   },
   {
    "ticker": "TTWO",
@@ -82,14 +82,14 @@
    "engagement": 48
   },
   {
-   "ticker": "MDXG",
+   "ticker": "RGNA",
    "mentions": 1,
    "bull": 1,
    "bear": 0,
    "engagement": 1
   },
   {
-   "ticker": "RGNA",
+   "ticker": "MDXG",
    "mentions": 1,
    "bull": 1,
    "bear": 0,
@@ -110,6 +110,13 @@
    "engagement": 9
   },
   {
+   "ticker": "VT",
+   "mentions": 1,
+   "bull": 1,
+   "bear": 0,
+   "engagement": 9
+  },
+  {
    "ticker": "IQQ",
    "mentions": 1,
    "bull": 1,
@@ -124,13 +131,6 @@
    "engagement": 9
   },
   {
-   "ticker": "VT",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 9
-  },
-  {
    "ticker": "SPY",
    "mentions": 1,
    "bull": 1,
@@ -138,7 +138,7 @@
    "engagement": 31
   },
   {
-   "ticker": "EXPE",
+   "ticker": "BKNG",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
@@ -168,6 +168,13 @@
    "url": "https://www.reddit.com/r/investing/comments/1y0mp3v/"
   },
   {
+   "title": "This is healthy as a long term investor",
+   "score": 1172,
+   "num_comments": 273,
+   "created_utc": 1795252625,
+   "url": "https://www.reddit.com/r/investing/comments/1y1su5g/"
+  },
+  {
    "title": "Jensen Huang resigns as Nvidia CEO, effective immediately. CFO Colette Kress named interim CEO",
    "score": 1161,
    "num_comments": 294,
@@ -189,13 +196,6 @@
    "url": "https://www.reddit.com/r/investing/comments/1xtwlta/"
   },
   {
-   "title": "This is healthy as a long term investor",
-   "score": 985,
-   "num_comments": 249,
-   "created_utc": 1795252625,
-   "url": "https://www.reddit.com/r/investing/comments/1y1su5g/"
-  },
-  {
    "title": "Former SEC chair Gary Gensler warns AI bubble is likely to cause recession before 2028 election",
    "score": 652,
    "num_comments": 183,
@@ -204,15 +204,15 @@
   },
   {
    "title": "Ed Zitron, who called the bubble very vocally with detailed analysis, is now speaking on CNBC with further concerns after hours",
-   "score": 556,
-   "num_comments": 533,
+   "score": 581,
+   "num_comments": 557,
    "created_utc": 1795222352,
    "url": "https://www.reddit.com/r/investing/comments/1y1jvyc/"
   },
   {
    "title": "Nasdaq-100 has in the premarket now erased the bounce from returning Nvidia CEO Jensen. -WSJ",
-   "score": 526,
-   "num_comments": 148,
+   "score": 532,
+   "num_comments": 149,
    "created_utc": 1795609201,
    "url": "https://www.reddit.com/r/investing/comments/1y55zm3/"
   },
@@ -231,13 +231,6 @@
    "url": "https://www.reddit.com/r/investing/comments/1y3jqez/"
   },
   {
-   "title": "Why is SpaceX winding down the Falcon 9 program and getting nothing in return?",
-   "score": 461,
-   "num_comments": 496,
-   "created_utc": 1794314433,
-   "url": "https://www.reddit.com/r/investing/comments/1xslvx7/"
-  },
-  {
    "title": "Family mad about stock picks",
    "score": 450,
    "num_comments": 475,
@@ -250,6 +243,13 @@
    "num_comments": 75,
    "created_utc": 1794668988,
    "url": "https://www.reddit.com/r/investing/comments/1xw4o4d/"
+  },
+  {
+   "title": "Legendary investor Druckenmiller moves to cash: \"we're in capital preservation\"",
+   "score": 374,
+   "num_comments": 101,
+   "created_utc": 1794938158,
+   "url": "https://www.reddit.com/r/investing/comments/1xyraab/"
   }
  ]
 }

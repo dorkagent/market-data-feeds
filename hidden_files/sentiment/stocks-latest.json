@@ -1,15 +1,22 @@
 {
  "subreddit": "stocks",
- "generated_at": "2026-11-27T21:28:21.585503+00:00",
+ "generated_at": "2026-11-28T20:20:19.167552+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-11-20T20:11:35+00:00",
+ "window_start": "2026-11-21T02:34:02+00:00",
  "top_tickers": [
   {
    "ticker": "NVDA",
-   "mentions": 22,
+   "mentions": 21,
    "bull": 7,
    "bear": 5,
-   "engagement": 4336
+   "engagement": 4441
+  },
+  {
+   "ticker": "TSLA",
+   "mentions": 3,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 3
   },
   {
    "ticker": "TTWO",
@@ -19,9 +26,9 @@
    "engagement": 4
   },
   {
-   "ticker": "TSLA",
+   "ticker": "AMD",
    "mentions": 2,
-   "bull": 0,
+   "bull": 1,
    "bear": 0,
    "engagement": 2
   },
@@ -30,14 +37,14 @@
    "mentions": 2,
    "bull": 0,
    "bear": 0,
-   "engagement": 2
+   "engagement": 20
   },
   {
    "ticker": "QQQ",
    "mentions": 2,
    "bull": 1,
    "bear": 1,
-   "engagement": 36
+   "engagement": 35
   },
   {
    "ticker": "MSFT",
@@ -54,11 +61,32 @@
    "engagement": 4
   },
   {
+   "ticker": "BTC",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 1
+  },
+  {
+   "ticker": "BLZE",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 1
+  },
+  {
+   "ticker": "KBTY",
+   "mentions": 1,
+   "bull": 1,
+   "bear": 0,
+   "engagement": 36
+  },
+  {
    "ticker": "SPCX",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
-   "engagement": 48
+   "engagement": 93
   },
   {
    "ticker": "NFLX",
@@ -75,74 +103,46 @@
    "engagement": 0
   },
   {
-   "ticker": "ZTS",
+   "ticker": "PLTR",
    "mentions": 1,
    "bull": 1,
    "bear": 1,
-   "engagement": 978
-  },
-  {
-   "ticker": "TPW",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 1,
-   "engagement": 978
+   "engagement": 1035
   },
   {
    "ticker": "JD",
    "mentions": 1,
    "bull": 1,
    "bear": 1,
-   "engagement": 978
+   "engagement": 1035
+  },
+  {
+   "ticker": "ZTS",
+   "mentions": 1,
+   "bull": 1,
+   "bear": 1,
+   "engagement": 1035
   },
   {
    "ticker": "SFM",
    "mentions": 1,
    "bull": 1,
    "bear": 1,
-   "engagement": 978
-  },
-  {
-   "ticker": "PLTR",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 1,
-   "engagement": 978
+   "engagement": 1035
   },
   {
    "ticker": "NDX",
    "mentions": 1,
    "bull": 1,
    "bear": 1,
-   "engagement": 978
+   "engagement": 1035
   },
   {
    "ticker": "ERO",
    "mentions": 1,
    "bull": 1,
    "bear": 1,
-   "engagement": 978
-  },
-  {
-   "ticker": "MELI",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 1,
-   "engagement": 978
-  },
-  {
-   "ticker": "AMD",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 1
-  },
-  {
-   "ticker": "MSTR",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 1,
-   "engagement": 172
+   "engagement": 1035
   }
  ],
  "top_posts": [
@@ -162,10 +162,17 @@
   },
   {
    "title": "Is NVIDIA a legitimate red flag now?",
-   "score": 3338,
-   "num_comments": 1875,
+   "score": 3656,
+   "num_comments": 2076,
    "created_utc": 1795228442,
    "url": "https://www.reddit.com/r/stocks/comments/1y1lvsy/"
+  },
+  {
+   "title": "Breaking : Texas lifts freeze on 1,800+ data center projects in Greg Abbott U-turn as companies rush for permits",
+   "score": 2808,
+   "num_comments": 268,
+   "created_utc": 1795835732,
+   "url": "https://www.reddit.com/r/stocks/comments/1y7bopc/"
   },
   {
    "title": "Admin insiders get Jensen fired. POTUS rehires Jensen. Resolved a self-initiated crisis. Market down big, then up. Starting to be a pattern.",
@@ -182,6 +189,13 @@
    "url": "https://www.reddit.com/r/stocks/comments/1y4c5nd/"
   },
   {
+   "title": "GameStop CEO Ryan Cohen says digital-only GTA 6 'hurts consumers,' defends right to sell, trade or lend physical game copies",
+   "score": 1440,
+   "num_comments": 281,
+   "created_utc": 1795783741,
+   "url": "https://www.reddit.com/r/stocks/comments/1y6sgeg/"
+  },
+  {
    "title": "Can someone explain to me what the actual fuck is going on?",
    "score": 1406,
    "num_comments": 539,
@@ -194,6 +208,13 @@
    "num_comments": 231,
    "created_utc": 1795657155,
    "url": "https://www.reddit.com/r/stocks/comments/1y5op88/"
+  },
+  {
+   "title": "Trump accounts traded NVIDIA stock 44 times this year",
+   "score": 1288,
+   "num_comments": 78,
+   "created_utc": 1795737022,
+   "url": "https://www.reddit.com/r/stocks/comments/1y6f2aa/"
   },
   {
    "title": "Jensen Huang tells staff that Nvidia doesn\u2019t need a succession plan",
@@ -210,25 +231,11 @@
    "url": "https://www.reddit.com/r/stocks/comments/1y4gfuh/"
   },
   {
-   "title": "Trump accounts traded NVIDIA stock 44 times this year",
-   "score": 1108,
-   "num_comments": 72,
-   "created_utc": 1795737022,
-   "url": "https://www.reddit.com/r/stocks/comments/1y6f2aa/"
-  },
-  {
    "title": "US announces new tariffs of up to 20% on China, the EU, and 12 other nations",
    "score": 976,
    "num_comments": 466,
    "created_utc": 1795619018,
    "url": "https://www.reddit.com/r/stocks/comments/1y59jnm/"
-  },
-  {
-   "title": "GameStop CEO Ryan Cohen says digital-only GTA 6 'hurts consumers,' defends right to sell, trade or lend physical game copies",
-   "score": 905,
-   "num_comments": 193,
-   "created_utc": 1795783741,
-   "url": "https://www.reddit.com/r/stocks/comments/1y6sgeg/"
   },
   {
    "title": "Jensen\u2019s back, Nvidia +30% - but nothing that tanked the stock got fixed",
@@ -243,13 +250,6 @@
    "num_comments": 218,
    "created_utc": 1795458017,
    "url": "https://www.reddit.com/r/stocks/comments/1y3ps1r/"
-  },
-  {
-   "title": "Michael Burry Locks In Gains on Nvidia, Chipmaker ETF Puts As AI Rout Deepens",
-   "score": 802,
-   "num_comments": 171,
-   "created_utc": 1795217259,
-   "url": "https://www.reddit.com/r/stocks/comments/1y1i2ql/"
   }
  ]
 }

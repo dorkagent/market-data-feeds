@@ -1,29 +1,29 @@
 {
  "subreddit": "ValueInvesting",
- "generated_at": "2026-11-27T21:28:37.464654+00:00",
+ "generated_at": "2026-11-28T20:20:33.052883+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-11-17T07:49:55+00:00",
+ "window_start": "2026-11-17T17:03:18+00:00",
  "top_tickers": [
   {
    "ticker": "NVDA",
    "mentions": 18,
    "bull": 6,
    "bear": 8,
-   "engagement": 886
+   "engagement": 897
   },
   {
    "ticker": "NFLX",
    "mentions": 4,
    "bull": 1,
    "bear": 1,
-   "engagement": 328
+   "engagement": 342
   },
   {
    "ticker": "AMD",
    "mentions": 3,
    "bull": 3,
    "bear": 2,
-   "engagement": 167
+   "engagement": 168
   },
   {
    "ticker": "GME",
@@ -40,11 +40,18 @@
    "engagement": 86
   },
   {
+   "ticker": "BLZE",
+   "mentions": 2,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 2
+  },
+  {
    "ticker": "RDDT",
    "mentions": 2,
    "bull": 2,
    "bear": 0,
-   "engagement": 250
+   "engagement": 269
   },
   {
    "ticker": "CRWV",
@@ -100,7 +107,7 @@
    "mentions": 1,
    "bull": 0,
    "bear": 1,
-   "engagement": 3
+   "engagement": 9
   },
   {
    "ticker": "ICON",
@@ -114,14 +121,14 @@
    "mentions": 1,
    "bull": 1,
    "bear": 1,
-   "engagement": 27
+   "engagement": 28
   },
   {
    "ticker": "PLTR",
    "mentions": 1,
    "bull": 1,
    "bear": 1,
-   "engagement": 27
+   "engagement": 28
   },
   {
    "ticker": "DELL",
@@ -131,14 +138,7 @@
    "engagement": 1
   },
   {
-   "ticker": "SMR",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 5
-  },
-  {
-   "ticker": "GEV",
+   "ticker": "SPY",
    "mentions": 1,
    "bull": 1,
    "bear": 0,
@@ -155,8 +155,8 @@
   },
   {
    "title": "I would be jealous of anyone with a lot of money who can start investing next week.",
-   "score": 1079,
-   "num_comments": 439,
+   "score": 1249,
+   "num_comments": 484,
    "created_utc": 1795210543,
    "url": "https://www.reddit.com/r/ValueInvesting/comments/1y1fjp7/"
   },
@@ -176,17 +176,10 @@
   },
   {
    "title": "The Upside Down market: How are Walmart and Costco PE (48 and 52) trading at higher valuations than Google and NVIDIA (14 and 15?)",
-   "score": 531,
-   "num_comments": 287,
+   "score": 589,
+   "num_comments": 288,
    "created_utc": 1795256864,
    "url": "https://www.reddit.com/r/ValueInvesting/comments/1y1txhf/"
-  },
-  {
-   "title": "I do not understand the current selloffs",
-   "score": 316,
-   "num_comments": 744,
-   "created_utc": 1794933602,
-   "url": "https://www.reddit.com/r/ValueInvesting/comments/1xyp8ro/"
   },
   {
    "title": "Peter Lynch on Charlie Rose talk Show, 28th Oct 1997. The day before, the Dow declined 7+% on Asia contagion worries. In this 12 min video, ",
@@ -194,6 +187,13 @@
    "num_comments": 19,
    "created_utc": 1795504551,
    "url": "https://www.reddit.com/r/ValueInvesting/comments/1y46v6e/"
+  },
+  {
+   "title": "How you can you explain Walmart PE ratio 50 while Google PE 14?",
+   "score": 290,
+   "num_comments": 363,
+   "created_utc": 1795826022,
+   "url": "https://www.reddit.com/r/ValueInvesting/comments/1y78lfa/"
   },
   {
    "title": "It's time to be honest, this is the market we have been waiting for!",
@@ -246,8 +246,8 @@
   },
   {
    "title": "This Is Just Fear",
-   "score": 195,
-   "num_comments": 360,
+   "score": 201,
+   "num_comments": 366,
    "created_utc": 1795291085,
    "url": "https://www.reddit.com/r/ValueInvesting/comments/1y25zcd/"
   }

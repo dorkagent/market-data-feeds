@@ -1,15 +1,15 @@
 {
  "subreddit": "StockMarket",
- "generated_at": "2026-11-27T21:28:30.298437+00:00",
+ "generated_at": "2026-11-28T20:20:26.078751+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-11-03T12:49:50+00:00",
+ "window_start": "2026-11-03T18:08:01+00:00",
  "top_tickers": [
   {
    "ticker": "NVDA",
    "mentions": 13,
    "bull": 3,
    "bear": 3,
-   "engagement": 5539
+   "engagement": 5542
   },
   {
    "ticker": "SPY",
@@ -75,6 +75,13 @@
    "engagement": 41
   },
   {
+   "ticker": "COST",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 6
+  },
+  {
    "ticker": "TGT",
    "mentions": 1,
    "bull": 0,
@@ -83,13 +90,6 @@
   },
   {
    "ticker": "WMT",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 6
-  },
-  {
-   "ticker": "COST",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
