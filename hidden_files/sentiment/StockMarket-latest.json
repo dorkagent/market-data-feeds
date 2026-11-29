@@ -1,8 +1,8 @@
 {
  "subreddit": "StockMarket",
- "generated_at": "2026-11-28T20:20:26.078751+00:00",
+ "generated_at": "2026-11-29T20:42:08.795995+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-11-03T18:08:01+00:00",
+ "window_start": "2026-11-03T21:26:37+00:00",
  "top_tickers": [
   {
    "ticker": "NVDA",
@@ -20,10 +20,10 @@
   },
   {
    "ticker": "AMD",
-   "mentions": 4,
+   "mentions": 3,
    "bull": 0,
    "bear": 1,
-   "engagement": 821
+   "engagement": 587
   },
   {
    "ticker": "QQQ",
@@ -65,7 +65,7 @@
    "mentions": 1,
    "bull": 0,
    "bear": 0,
-   "engagement": 1356
+   "engagement": 1535
   },
   {
    "ticker": "BE",
@@ -75,7 +75,7 @@
    "engagement": 41
   },
   {
-   "ticker": "COST",
+   "ticker": "WMT",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
@@ -89,7 +89,7 @@
    "engagement": 6
   },
   {
-   "ticker": "WMT",
+   "ticker": "COST",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
@@ -238,18 +238,18 @@
    "url": "https://www.reddit.com/r/StockMarket/comments/1y0f9w0/"
   },
   {
+   "title": "Bye Ubisoft, you will not be missed",
+   "score": 2438,
+   "num_comments": 254,
+   "created_utc": 1795319175,
+   "url": "https://www.reddit.com/r/StockMarket/comments/1y2fml6/"
+  },
+  {
    "title": "Americans overwhelmingly voted against data centers in the midterms",
    "score": 2337,
    "num_comments": 318,
    "created_utc": 1793807059,
    "url": "https://www.reddit.com/r/StockMarket/comments/1xnri1d/"
-  },
-  {
-   "title": "Name a better investor than Jensen Huang's wife.",
-   "score": 2323,
-   "num_comments": 170,
-   "created_utc": 1794250581,
-   "url": "https://www.reddit.com/r/StockMarket/comments/1xs09zz/"
   }
  ]
 }

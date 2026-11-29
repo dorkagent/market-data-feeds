@@ -1,29 +1,36 @@
 {
  "subreddit": "wallstreetbets",
- "generated_at": "2026-11-28T20:19:59.293007+00:00",
+ "generated_at": "2026-11-29T20:41:51.130714+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-11-25T18:30:56+00:00",
+ "window_start": "2026-11-25T23:31:32+00:00",
  "top_tickers": [
   {
    "ticker": "NVDA",
-   "mentions": 8,
+   "mentions": 6,
    "bull": 0,
    "bear": 1,
-   "engagement": 28403
+   "engagement": 28263
   },
   {
    "ticker": "QQQ",
-   "mentions": 3,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 40
+   "mentions": 4,
+   "bull": 1,
+   "bear": 1,
+   "engagement": 260
   },
   {
    "ticker": "SPY",
+   "mentions": 4,
+   "bull": 1,
+   "bear": 1,
+   "engagement": 410
+  },
+  {
+   "ticker": "SPCX",
    "mentions": 2,
    "bull": 0,
-   "bear": 0,
-   "engagement": 3
+   "bear": 1,
+   "engagement": 2
   },
   {
    "ticker": "MSFT",
@@ -54,6 +61,20 @@
    "engagement": 4
   },
   {
+   "ticker": "DJT",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 1,
+   "engagement": 28
+  },
+  {
+   "ticker": "BTC",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 1,
+   "engagement": 396
+  },
+  {
    "ticker": "BLZE",
    "mentions": 1,
    "bull": 0,
@@ -65,7 +86,7 @@
    "mentions": 1,
    "bull": 0,
    "bear": 0,
-   "engagement": 2389
+   "engagement": 2393
   },
   {
    "ticker": "SNDK",
@@ -117,48 +138,27 @@
    "engagement": 1
   },
   {
-   "ticker": "SPCX",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 1,
-   "engagement": 1
-  },
-  {
    "ticker": "GME",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
    "engagement": 1
-  },
-  {
-   "ticker": "GOOG",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 2046
-  },
-  {
-   "ticker": "META",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 2046
   }
  ],
  "top_posts": [
+  {
+   "title": "Me and the boys trying to survive another week in Nasdaqistan",
+   "score": 26487,
+   "num_comments": 557,
+   "created_utc": 1795806726,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1y71f8e/"
+  },
   {
    "title": "Jensen said he spends 90 minutes a day in therapy. NVDA board asks if his therapist is a woman.",
    "score": 25527,
    "num_comments": 556,
    "created_utc": 1795685524,
    "url": "https://www.reddit.com/r/wallstreetbets/comments/1y5x3ba/"
-  },
-  {
-   "title": "Me and the boys trying to survive another week in Nasdaqistan",
-   "score": 24708,
-   "num_comments": 534,
-   "created_utc": 1795806726,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1y71f8e/"
   },
   {
    "title": "Billionaire Carl Icahn loses 93% of his multi-billion-dollar fortune in 5 years, Icahn Enterprises down to $2.57 from a high of $113",
@@ -168,23 +168,9 @@
    "url": "https://www.reddit.com/r/wallstreetbets/comments/1y67rne/"
   },
   {
-   "title": "Korean news anchor tears up over Nasdaq losses on live tv. \"It\u2019s a very difficult market, and you must overcome it well.\"",
-   "score": 16442,
-   "num_comments": 1555,
-   "created_utc": 1795647592,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1y5ld21/"
-  },
-  {
-   "title": "S&P warns Nvidia's board may be compromised, puts chipmaker's rating on downgrade watch",
-   "score": 14230,
-   "num_comments": 932,
-   "created_utc": 1795644869,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1y5kdvf/"
-  },
-  {
    "title": "United Fidelity Bank, a bank with $5.4 billion in deposits, fails. Largest bank failure since SVB",
-   "score": 10005,
-   "num_comments": 728,
+   "score": 14420,
+   "num_comments": 894,
    "created_utc": 1795875486,
    "url": "https://www.reddit.com/r/wallstreetbets/comments/1y7n4eu/"
   },
@@ -211,10 +197,17 @@
   },
   {
    "title": "Nvidia Blackwell chips surface at China site linked to Megaspeed",
-   "score": 5300,
-   "num_comments": 400,
+   "score": 5495,
+   "num_comments": 404,
    "created_utc": 1795781164,
    "url": "https://www.reddit.com/r/wallstreetbets/comments/1y6rom6/"
+  },
+  {
+   "title": "When will it stop",
+   "score": 4485,
+   "num_comments": 132,
+   "created_utc": 1795880909,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1y7p4ok/"
   },
   {
    "title": "\ud83d\ude2e",
@@ -231,6 +224,13 @@
    "url": "https://www.reddit.com/r/wallstreetbets/comments/1y64emj/"
   },
   {
+   "title": "Nvidia over the past 2 years",
+   "score": 3176,
+   "num_comments": 270,
+   "created_utc": 1795974713,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1y8ks0u/"
+  },
+  {
    "title": "Happy Thanksgiving folks",
    "score": 2961,
    "num_comments": 73,
@@ -245,11 +245,11 @@
    "url": "https://www.reddit.com/r/wallstreetbets/comments/1y5yyb0/"
   },
   {
-   "title": "Nvidia halts chip shipments to south-east Asia",
-   "score": 2615,
-   "num_comments": 374,
-   "created_utc": 1795671438,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1y5t5hu/"
+   "title": "Federal regulators shut $6 billion Indiana lender in biggest bank failure in over two years",
+   "score": 2632,
+   "num_comments": 168,
+   "created_utc": 1795842644,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1y7dsmj/"
   }
  ]
 }

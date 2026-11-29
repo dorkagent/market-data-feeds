@@ -1,8 +1,8 @@
 {
  "subreddit": "investing",
- "generated_at": "2026-11-28T20:20:09.137803+00:00",
+ "generated_at": "2026-11-29T20:41:56.728035+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-11-10T22:50:33+00:00",
+ "window_start": "2026-11-12T00:35:43+00:00",
  "top_tickers": [
   {
    "ticker": "NVDA",
@@ -31,6 +31,20 @@
    "bull": 1,
    "bear": 0,
    "engagement": 7
+  },
+  {
+   "ticker": "DDD",
+   "mentions": 1,
+   "bull": 1,
+   "bear": 0,
+   "engagement": 5
+  },
+  {
+   "ticker": "UTHR",
+   "mentions": 1,
+   "bull": 1,
+   "bear": 0,
+   "engagement": 5
   },
   {
    "ticker": "AMAT",
@@ -82,14 +96,14 @@
    "engagement": 48
   },
   {
-   "ticker": "RGNA",
+   "ticker": "MDXG",
    "mentions": 1,
    "bull": 1,
    "bear": 0,
    "engagement": 1
   },
   {
-   "ticker": "MDXG",
+   "ticker": "RGNA",
    "mentions": 1,
    "bull": 1,
    "bear": 0,
@@ -101,6 +115,13 @@
    "bull": 1,
    "bear": 1,
    "engagement": 2
+  },
+  {
+   "ticker": "BRK",
+   "mentions": 1,
+   "bull": 1,
+   "bear": 0,
+   "engagement": 9
   },
   {
    "ticker": "RSP",
@@ -122,27 +143,6 @@
    "bull": 1,
    "bear": 0,
    "engagement": 9
-  },
-  {
-   "ticker": "BRK",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 9
-  },
-  {
-   "ticker": "SPY",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 31
-  },
-  {
-   "ticker": "BKNG",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 4
   }
  ],
  "top_posts": [
@@ -187,13 +187,6 @@
    "num_comments": 378,
    "created_utc": 1794451942,
    "url": "https://www.reddit.com/r/investing/comments/1xu1gvt/"
-  },
-  {
-   "title": "WSJ: Nvidia's board is preparing to oust Jensen Huang. Stock down 8% after hours",
-   "score": 1064,
-   "num_comments": 389,
-   "created_utc": 1794438382,
-   "url": "https://www.reddit.com/r/investing/comments/1xtwlta/"
   },
   {
    "title": "Former SEC chair Gary Gensler warns AI bubble is likely to cause recession before 2028 election",
@@ -243,6 +236,13 @@
    "num_comments": 75,
    "created_utc": 1794668988,
    "url": "https://www.reddit.com/r/investing/comments/1xw4o4d/"
+  },
+  {
+   "title": "Not good for Jensen Huang and Nvidia",
+   "score": 396,
+   "num_comments": 183,
+   "created_utc": 1795794210,
+   "url": "https://www.reddit.com/r/investing/comments/1y6wcfg/"
   },
   {
    "title": "Legendary investor Druckenmiller moves to cash: \"we're in capital preservation\"",

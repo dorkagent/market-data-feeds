@@ -1,8 +1,8 @@
 {
  "subreddit": "stocks",
- "generated_at": "2026-11-28T20:20:19.167552+00:00",
+ "generated_at": "2026-11-29T20:42:02.693336+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-11-21T02:34:02+00:00",
+ "window_start": "2026-11-21T13:04:15+00:00",
  "top_tickers": [
   {
    "ticker": "NVDA",
@@ -13,10 +13,17 @@
   },
   {
    "ticker": "TSLA",
-   "mentions": 3,
+   "mentions": 4,
    "bull": 0,
    "bear": 0,
-   "engagement": 3
+   "engagement": 4
+  },
+  {
+   "ticker": "AMD",
+   "mentions": 3,
+   "bull": 1,
+   "bear": 0,
+   "engagement": 37
   },
   {
    "ticker": "TTWO",
@@ -26,25 +33,11 @@
    "engagement": 4
   },
   {
-   "ticker": "AMD",
-   "mentions": 2,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 2
-  },
-  {
    "ticker": "APLD",
    "mentions": 2,
    "bull": 0,
    "bear": 0,
-   "engagement": 20
-  },
-  {
-   "ticker": "QQQ",
-   "mentions": 2,
-   "bull": 1,
-   "bear": 1,
-   "engagement": 35
+   "engagement": 23
   },
   {
    "ticker": "MSFT",
@@ -61,88 +54,95 @@
    "engagement": 4
   },
   {
+   "ticker": "WIX",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 1
+  },
+  {
+   "ticker": "SOFI",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 1
+  },
+  {
+   "ticker": "TT",
+   "mentions": 1,
+   "bull": 1,
+   "bear": 0,
+   "engagement": 10
+  },
+  {
+   "ticker": "IDCC",
+   "mentions": 1,
+   "bull": 1,
+   "bear": 0,
+   "engagement": 10
+  },
+  {
+   "ticker": "LIN",
+   "mentions": 1,
+   "bull": 1,
+   "bear": 0,
+   "engagement": 10
+  },
+  {
+   "ticker": "IESC",
+   "mentions": 1,
+   "bull": 1,
+   "bear": 0,
+   "engagement": 10
+  },
+  {
+   "ticker": "DXCM",
+   "mentions": 1,
+   "bull": 1,
+   "bear": 0,
+   "engagement": 10
+  },
+  {
+   "ticker": "APH",
+   "mentions": 1,
+   "bull": 1,
+   "bear": 0,
+   "engagement": 10
+  },
+  {
+   "ticker": "FIX",
+   "mentions": 1,
+   "bull": 1,
+   "bear": 0,
+   "engagement": 10
+  },
+  {
+   "ticker": "AOS",
+   "mentions": 1,
+   "bull": 1,
+   "bear": 0,
+   "engagement": 10
+  },
+  {
+   "ticker": "HWM",
+   "mentions": 1,
+   "bull": 1,
+   "bear": 0,
+   "engagement": 10
+  },
+  {
+   "ticker": "RMD",
+   "mentions": 1,
+   "bull": 1,
+   "bear": 0,
+   "engagement": 10
+  },
+  {
    "ticker": "BTC",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
    "engagement": 1
-  },
-  {
-   "ticker": "BLZE",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 1
-  },
-  {
-   "ticker": "KBTY",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 36
-  },
-  {
-   "ticker": "SPCX",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 93
-  },
-  {
-   "ticker": "NFLX",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 1
-  },
-  {
-   "ticker": "ICON",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 0
-  },
-  {
-   "ticker": "PLTR",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 1,
-   "engagement": 1035
-  },
-  {
-   "ticker": "JD",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 1,
-   "engagement": 1035
-  },
-  {
-   "ticker": "ZTS",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 1,
-   "engagement": 1035
-  },
-  {
-   "ticker": "SFM",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 1,
-   "engagement": 1035
-  },
-  {
-   "ticker": "NDX",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 1,
-   "engagement": 1035
-  },
-  {
-   "ticker": "ERO",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 1,
-   "engagement": 1035
   }
  ],
  "top_posts": [
@@ -161,16 +161,16 @@
    "url": "https://www.reddit.com/r/stocks/comments/1y4kt7q/"
   },
   {
-   "title": "Is NVIDIA a legitimate red flag now?",
-   "score": 3656,
-   "num_comments": 2076,
-   "created_utc": 1795228442,
-   "url": "https://www.reddit.com/r/stocks/comments/1y1lvsy/"
+   "title": "US stock markets will start trading 23 hours a day, 5 days a week, from December 6.",
+   "score": 4904,
+   "num_comments": 812,
+   "created_utc": 1795891928,
+   "url": "https://www.reddit.com/r/stocks/comments/1y7tges/"
   },
   {
    "title": "Breaking : Texas lifts freeze on 1,800+ data center projects in Greg Abbott U-turn as companies rush for permits",
-   "score": 2808,
-   "num_comments": 268,
+   "score": 3805,
+   "num_comments": 353,
    "created_utc": 1795835732,
    "url": "https://www.reddit.com/r/stocks/comments/1y7bopc/"
   },
@@ -190,8 +190,8 @@
   },
   {
    "title": "GameStop CEO Ryan Cohen says digital-only GTA 6 'hurts consumers,' defends right to sell, trade or lend physical game copies",
-   "score": 1440,
-   "num_comments": 281,
+   "score": 1509,
+   "num_comments": 283,
    "created_utc": 1795783741,
    "url": "https://www.reddit.com/r/stocks/comments/1y6sgeg/"
   },
@@ -231,6 +231,13 @@
    "url": "https://www.reddit.com/r/stocks/comments/1y4gfuh/"
   },
   {
+   "title": "Intel faced a choice: Give Trump 10% or face the consequences",
+   "score": 1032,
+   "num_comments": 211,
+   "created_utc": 1795882470,
+   "url": "https://www.reddit.com/r/stocks/comments/1y7pqqw/"
+  },
+  {
    "title": "US announces new tariffs of up to 20% on China, the EU, and 12 other nations",
    "score": 976,
    "num_comments": 466,
@@ -243,13 +250,6 @@
    "num_comments": 477,
    "created_utc": 1795448937,
    "url": "https://www.reddit.com/r/stocks/comments/1y3lpls/"
-  },
-  {
-   "title": "Is this what they mean by a free market?",
-   "score": 812,
-   "num_comments": 218,
-   "created_utc": 1795458017,
-   "url": "https://www.reddit.com/r/stocks/comments/1y3ps1r/"
   }
  ]
 }

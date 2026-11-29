@@ -1,29 +1,29 @@
 {
  "subreddit": "options",
- "generated_at": "2026-11-28T20:20:45.068967+00:00",
+ "generated_at": "2026-11-29T20:42:41.055499+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-10-22T01:13:18+00:00",
+ "window_start": "2026-10-23T02:05:34+00:00",
  "top_tickers": [
   {
    "ticker": "SPY",
-   "mentions": 18,
-   "bull": 12,
-   "bear": 11,
-   "engagement": 936
+   "mentions": 20,
+   "bull": 14,
+   "bear": 13,
+   "engagement": 949
   },
   {
    "ticker": "NVDA",
    "mentions": 16,
    "bull": 6,
    "bear": 11,
-   "engagement": 1852
+   "engagement": 1871
   },
   {
    "ticker": "TSLA",
-   "mentions": 5,
-   "bull": 2,
-   "bear": 4,
-   "engagement": 169
+   "mentions": 4,
+   "bull": 1,
+   "bear": 3,
+   "engagement": 127
   },
   {
    "ticker": "QQQ",
@@ -129,23 +129,9 @@
    "bull": 0,
    "bear": 1,
    "engagement": 15
-  },
-  {
-   "ticker": "EDV",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 2
   }
  ],
  "top_posts": [
-  {
-   "title": "A year of selling boring SPX options",
-   "score": 651,
-   "num_comments": 292,
-   "created_utc": 1792700868,
-   "url": "https://www.reddit.com/r/options/comments/1xctuna/"
-  },
   {
    "title": "Boyfriend lost all money to trading options. Again. Our relationship is in deep dookie.",
    "score": 461,
@@ -215,6 +201,13 @@
    "num_comments": 126,
    "created_utc": 1792784830,
    "url": "https://www.reddit.com/r/options/comments/1xdo2w2/"
+  },
+  {
+   "title": "Are we actually generating income selling options, or just getting paid to take on risk?",
+   "score": 117,
+   "num_comments": 126,
+   "created_utc": 1795807460,
+   "url": "https://www.reddit.com/r/options/comments/1y71pm0/"
   },
   {
    "title": "PFOF should be banned",
