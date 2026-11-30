@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-11-29T03:06:33.423278+00:00",
+  "generated_utc": "2026-11-30T03:33:53.084498+00:00",
   "note": "Context layer \u2014 informs, never triggers trades alone. GDELT news tone/volume; throttled from this VM \u2014 cache-first, degrades silently on 429.",
   "source": "GDELT DOC 2.1 API (keyless, cache-first, 15s pacing)",
   "status": "ok",
@@ -30,13 +30,12 @@
     },
     "NVDA": {
       "timelinetone": {
-        "points": 43,
-        "latest": -0.63,
-        "avg_7d": -0.82,
-        "min_7d": -4.86,
-        "max_7d": 2.29,
-        "from_cache": true,
-        "stale": true
+        "points": 91,
+        "latest": -0.5,
+        "avg_7d": -1.07,
+        "min_7d": -3.14,
+        "max_7d": 0.79,
+        "from_cache": false
       },
       "timelinevol": {
         "points": 55,
@@ -75,7 +74,8 @@
         "avg_7d": -1.38,
         "min_7d": -5.29,
         "max_7d": 1.16,
-        "from_cache": true
+        "from_cache": true,
+        "stale": true
       },
       "timelinevol": {
         "points": 73,
@@ -83,7 +83,8 @@
         "avg_7d": 0.53,
         "min_7d": 0.0,
         "max_7d": 1.74,
-        "from_cache": true
+        "from_cache": true,
+        "stale": true
       }
     }
   },
