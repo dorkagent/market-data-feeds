@@ -1,8 +1,8 @@
 {
  "subreddit": "StockMarket",
- "generated_at": "2026-11-29T20:42:08.795995+00:00",
+ "generated_at": "2026-12-01T02:37:36.231290+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-11-03T21:26:37+00:00",
+ "window_start": "2026-11-04T19:52:22+00:00",
  "top_tickers": [
   {
    "ticker": "NVDA",
@@ -17,13 +17,6 @@
    "bull": 0,
    "bear": 0,
    "engagement": 19
-  },
-  {
-   "ticker": "AMD",
-   "mentions": 3,
-   "bull": 0,
-   "bear": 1,
-   "engagement": 587
   },
   {
    "ticker": "QQQ",
@@ -75,14 +68,14 @@
    "engagement": 41
   },
   {
-   "ticker": "WMT",
+   "ticker": "TGT",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
    "engagement": 6
   },
   {
-   "ticker": "TGT",
+   "ticker": "WMT",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
@@ -115,6 +108,13 @@
    "bull": 0,
    "bear": 0,
    "engagement": 10
+  },
+  {
+   "ticker": "AMD",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 1
   },
   {
    "ticker": "AMZN",
@@ -176,15 +176,15 @@
   },
   {
    "title": "God bless america",
-   "score": 4775,
-   "num_comments": 681,
+   "score": 4981,
+   "num_comments": 711,
    "created_utc": 1795453317,
    "url": "https://www.reddit.com/r/StockMarket/comments/1y3nn5l/"
   },
   {
    "title": "Just a reminder Jensen Huang donated over 25 million to the White House Ballroom. Trumps calling for him to be reinstated is insider trading",
-   "score": 4015,
-   "num_comments": 412,
+   "score": 4601,
+   "num_comments": 435,
    "created_utc": 1795447188,
    "url": "https://www.reddit.com/r/StockMarket/comments/1y3kyxh/"
   },
@@ -217,18 +217,18 @@
    "url": "https://www.reddit.com/r/StockMarket/comments/1xoxi47/"
   },
   {
+   "title": "The markets are Broken and you should be worried",
+   "score": 3114,
+   "num_comments": 650,
+   "created_utc": 1795451764,
+   "url": "https://www.reddit.com/r/StockMarket/comments/1y3mxrf/"
+  },
+  {
    "title": "4 all the new ones: Trading in a nutshell",
    "score": 2991,
    "num_comments": 111,
    "created_utc": 1793947463,
    "url": "https://www.reddit.com/r/StockMarket/comments/1xp64cy/"
-  },
-  {
-   "title": "The markets are Broken and you should be worried",
-   "score": 2982,
-   "num_comments": 614,
-   "created_utc": 1795451764,
-   "url": "https://www.reddit.com/r/StockMarket/comments/1y3mxrf/"
   },
   {
    "title": "It\u2019s only the first day, and already so many stocks have crashed. What a bloodbath.",
@@ -245,11 +245,11 @@
    "url": "https://www.reddit.com/r/StockMarket/comments/1y2fml6/"
   },
   {
-   "title": "Americans overwhelmingly voted against data centers in the midterms",
-   "score": 2337,
-   "num_comments": 318,
-   "created_utc": 1793807059,
-   "url": "https://www.reddit.com/r/StockMarket/comments/1xnri1d/"
+   "title": "Name a better investor than Jensen Huang's wife.",
+   "score": 2323,
+   "num_comments": 170,
+   "created_utc": 1794250581,
+   "url": "https://www.reddit.com/r/StockMarket/comments/1xs09zz/"
   }
  ]
 }

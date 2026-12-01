@@ -1,29 +1,29 @@
 {
  "subreddit": "ValueInvesting",
- "generated_at": "2026-11-29T20:42:23.589529+00:00",
+ "generated_at": "2026-12-01T02:37:43.871096+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-11-18T12:17:12+00:00",
+ "window_start": "2026-11-18T22:09:23+00:00",
  "top_tickers": [
   {
    "ticker": "NVDA",
-   "mentions": 19,
-   "bull": 6,
-   "bear": 9,
-   "engagement": 949
+   "mentions": 17,
+   "bull": 4,
+   "bear": 8,
+   "engagement": 775
   },
   {
    "ticker": "NFLX",
    "mentions": 4,
    "bull": 1,
    "bear": 1,
-   "engagement": 342
+   "engagement": 368
   },
   {
    "ticker": "RDDT",
    "mentions": 3,
    "bull": 3,
    "bear": 0,
-   "engagement": 316
+   "engagement": 367
   },
   {
    "ticker": "AMD",
@@ -47,11 +47,18 @@
    "engagement": 86
   },
   {
+   "ticker": "CRWD",
+   "mentions": 2,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 11
+  },
+  {
    "ticker": "BLZE",
    "mentions": 2,
    "bull": 0,
    "bear": 0,
-   "engagement": 2
+   "engagement": 0
   },
   {
    "ticker": "CRWV",
@@ -68,13 +75,6 @@
    "engagement": 587
   },
   {
-   "ticker": "UBER",
-   "mentions": 2,
-   "bull": 0,
-   "bear": 1,
-   "engagement": 289
-  },
-  {
    "ticker": "MELI",
    "mentions": 2,
    "bull": 1,
@@ -89,18 +89,18 @@
    "engagement": 9
   },
   {
-   "ticker": "CRWD",
+   "ticker": "ZS",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
-   "engagement": 1
+   "engagement": 10
   },
   {
    "ticker": "AAPL",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
-   "engagement": 8
+   "engagement": 12
   },
   {
    "ticker": "SHAK",
@@ -138,7 +138,7 @@
    "engagement": 1
   },
   {
-   "ticker": "GEV",
+   "ticker": "SPY",
    "mentions": 1,
    "bull": 1,
    "bear": 0,
@@ -196,6 +196,13 @@
    "url": "https://www.reddit.com/r/ValueInvesting/comments/1y46v6e/"
   },
   {
+   "title": "NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director",
+   "score": 240,
+   "num_comments": 322,
+   "created_utc": 1795443380,
+   "url": "https://www.reddit.com/r/ValueInvesting/comments/1y3jd6c/"
+  },
+  {
    "title": "This is a correction, not a bear market.",
    "score": 235,
    "num_comments": 234,
@@ -210,11 +217,11 @@
    "url": "https://www.reddit.com/r/ValueInvesting/comments/1y0doo9/"
   },
   {
-   "title": "NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director",
+   "title": "Nvidia is really a perfect example of how human psychology works in the stock market",
    "score": 231,
-   "num_comments": 320,
-   "created_utc": 1795443380,
-   "url": "https://www.reddit.com/r/ValueInvesting/comments/1y3jd6c/"
+   "num_comments": 215,
+   "created_utc": 1795426381,
+   "url": "https://www.reddit.com/r/ValueInvesting/comments/1y3e21g/"
   },
   {
    "title": "Berkshire owns Google which owns 13.7% of Anthropic. What has the world come to?",
@@ -243,13 +250,6 @@
    "num_comments": 366,
    "created_utc": 1795291085,
    "url": "https://www.reddit.com/r/ValueInvesting/comments/1y25zcd/"
-  },
-  {
-   "title": "Dead Cat Bounce Today?",
-   "score": 192,
-   "num_comments": 264,
-   "created_utc": 1795424807,
-   "url": "https://www.reddit.com/r/ValueInvesting/comments/1y3dni3/"
   }
  ]
 }

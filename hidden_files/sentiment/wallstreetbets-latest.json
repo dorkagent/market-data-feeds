@@ -1,43 +1,71 @@
 {
  "subreddit": "wallstreetbets",
- "generated_at": "2026-11-29T20:41:51.130714+00:00",
+ "generated_at": "2026-12-01T02:37:16.194891+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-11-25T23:31:32+00:00",
+ "window_start": "2026-11-26T20:55:16+00:00",
  "top_tickers": [
   {
-   "ticker": "NVDA",
-   "mentions": 6,
-   "bull": 0,
-   "bear": 1,
-   "engagement": 28263
-  },
-  {
-   "ticker": "QQQ",
-   "mentions": 4,
+   "ticker": "BTC",
+   "mentions": 3,
    "bull": 1,
    "bear": 1,
-   "engagement": 260
+   "engagement": 518
+  },
+  {
+   "ticker": "NVDA",
+   "mentions": 3,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 40
+  },
+  {
+   "ticker": "HOOD",
+   "mentions": 3,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 158
+  },
+  {
+   "ticker": "MSTR",
+   "mentions": 3,
+   "bull": 1,
+   "bear": 2,
+   "engagement": 3
   },
   {
    "ticker": "SPY",
-   "mentions": 4,
+   "mentions": 3,
    "bull": 1,
    "bear": 1,
-   "engagement": 410
+   "engagement": 528
+  },
+  {
+   "ticker": "ANT",
+   "mentions": 2,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 3
+  },
+  {
+   "ticker": "GME",
+   "mentions": 2,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 2
   },
   {
    "ticker": "SPCX",
    "mentions": 2,
    "bull": 0,
    "bear": 1,
-   "engagement": 2
+   "engagement": 500
   },
   {
-   "ticker": "MSFT",
+   "ticker": "QQQ",
    "mentions": 2,
-   "bull": 0,
+   "bull": 1,
    "bear": 1,
-   "engagement": 2166
+   "engagement": 517
   },
   {
    "ticker": "AMC",
@@ -47,18 +75,60 @@
    "engagement": 2
   },
   {
-   "ticker": "AMD",
-   "mentions": 2,
+   "ticker": "AMTM",
+   "mentions": 1,
    "bull": 1,
-   "bear": 1,
-   "engagement": 35
+   "bear": 0,
+   "engagement": 1
   },
   {
-   "ticker": "UPST",
-   "mentions": 2,
-   "bull": 2,
+   "ticker": "BE",
+   "mentions": 1,
+   "bull": 0,
    "bear": 0,
-   "engagement": 4
+   "engagement": 67
+  },
+  {
+   "ticker": "TSLA",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 19
+  },
+  {
+   "ticker": "LAES",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 2
+  },
+  {
+   "ticker": "INFQ",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 2
+  },
+  {
+   "ticker": "WQEY",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 2
+  },
+  {
+   "ticker": "COIN",
+   "mentions": 1,
+   "bull": 1,
+   "bear": 1,
+   "engagement": 16
+  },
+  {
+   "ticker": "AVGO",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 2
   },
   {
    "ticker": "DJT",
@@ -68,81 +138,11 @@
    "engagement": 28
   },
   {
-   "ticker": "BTC",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 1,
-   "engagement": 396
-  },
-  {
    "ticker": "BLZE",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
-   "engagement": 1
-  },
-  {
-   "ticker": "WLFI",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 2393
-  },
-  {
-   "ticker": "SNDK",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 23
-  },
-  {
-   "ticker": "NTR",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 1
-  },
-  {
-   "ticker": "RKLB",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 2
-  },
-  {
-   "ticker": "TTWO",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 114
-  },
-  {
-   "ticker": "CRWV",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 7
-  },
-  {
-   "ticker": "HOOD",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 1
-  },
-  {
-   "ticker": "SPYM",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 1,
-   "engagement": 1
-  },
-  {
-   "ticker": "GME",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 1
+   "engagement": 0
   }
  ],
  "top_posts": [
@@ -154,39 +154,18 @@
    "url": "https://www.reddit.com/r/wallstreetbets/comments/1y71f8e/"
   },
   {
-   "title": "Jensen said he spends 90 minutes a day in therapy. NVDA board asks if his therapist is a woman.",
-   "score": 25527,
-   "num_comments": 556,
-   "created_utc": 1795685524,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1y5x3ba/"
-  },
-  {
-   "title": "Billionaire Carl Icahn loses 93% of his multi-billion-dollar fortune in 5 years, Icahn Enterprises down to $2.57 from a high of $113",
-   "score": 16710,
-   "num_comments": 1209,
-   "created_utc": 1795716520,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1y67rne/"
-  },
-  {
    "title": "United Fidelity Bank, a bank with $5.4 billion in deposits, fails. Largest bank failure since SVB",
-   "score": 14420,
-   "num_comments": 894,
+   "score": 15296,
+   "num_comments": 915,
    "created_utc": 1795875486,
    "url": "https://www.reddit.com/r/wallstreetbets/comments/1y7n4eu/"
   },
   {
-   "title": "Average day in this sub",
-   "score": 9034,
-   "num_comments": 145,
-   "created_utc": 1795672492,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1y5tgh2/"
-  },
-  {
-   "title": "Checking my portfolio during the thanksgiving dinner",
-   "score": 8687,
-   "num_comments": 177,
-   "created_utc": 1795723839,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1y6akpy/"
+   "title": "Nvidia over the past 2 years",
+   "score": 10306,
+   "num_comments": 572,
+   "created_utc": 1795974713,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1y8ks0u/"
   },
   {
    "title": "\u2018GTA VI\u2019 Sold 47 Million Copies By End Of Launch Weekend\u2014And Siphoned Players From \u2018Call Of Duty,\u2019 \u2018Fortnite\u2019 $ttwo",
@@ -204,45 +183,31 @@
   },
   {
    "title": "When will it stop",
-   "score": 4485,
-   "num_comments": 132,
+   "score": 5209,
+   "num_comments": 150,
    "created_utc": 1795880909,
    "url": "https://www.reddit.com/r/wallstreetbets/comments/1y7p4ok/"
   },
   {
-   "title": "\ud83d\ude2e",
-   "score": 3513,
-   "num_comments": 521,
-   "created_utc": 1795652562,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1y5n5l0/"
+   "title": "Nvidia is considering replacing of board members after the Jensen Huang Drama",
+   "score": 5135,
+   "num_comments": 463,
+   "created_utc": 1796059729,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1y9e47d/"
   },
   {
-   "title": "Former Disney Boss Bob Iger Got Employee Pregnant During Extramarital Affair, New Book Claims",
-   "score": 3229,
-   "num_comments": 302,
-   "created_utc": 1795708224,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1y64emj/"
+   "title": "SpaceX and Tesla Close In on Merger (WSJ)",
+   "score": 4178,
+   "num_comments": 872,
+   "created_utc": 1795999009,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1y8u69k/"
   },
   {
-   "title": "Nvidia over the past 2 years",
-   "score": 3176,
-   "num_comments": 270,
-   "created_utc": 1795974713,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1y8ks0u/"
-  },
-  {
-   "title": "Happy Thanksgiving folks",
-   "score": 2961,
-   "num_comments": 73,
-   "created_utc": 1795699850,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1y619jz/"
-  },
-  {
-   "title": "Inevitable massive bulls run imminent based on historical data.",
-   "score": 2890,
-   "num_comments": 421,
-   "created_utc": 1795692387,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1y5yyb0/"
+   "title": "Fixed that guy's chart",
+   "score": 3319,
+   "num_comments": 71,
+   "created_utc": 1795997335,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1y8tkqv/"
   },
   {
    "title": "Federal regulators shut $6 billion Indiana lender in biggest bank failure in over two years",
@@ -250,6 +215,41 @@
    "num_comments": 168,
    "created_utc": 1795842644,
    "url": "https://www.reddit.com/r/wallstreetbets/comments/1y7dsmj/"
+  },
+  {
+   "title": "U.S. takes aim at Korea\u2019s chip expansion, threatens tariffs of up to 25%",
+   "score": 2586,
+   "num_comments": 325,
+   "created_utc": 1795955635,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1y8do0x/"
+  },
+  {
+   "title": "NVIDIA and Partners to Deploy 200,000 GPUs in Israel through 2030",
+   "score": 2326,
+   "num_comments": 605,
+   "created_utc": 1796058693,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1y9dnei/"
+  },
+  {
+   "title": "Priorities",
+   "score": 2146,
+   "num_comments": 25,
+   "created_utc": 1796078274,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1y9m6yy/"
+  },
+  {
+   "title": "I am just a small man",
+   "score": 2128,
+   "num_comments": 34,
+   "created_utc": 1795800537,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1y6yxnq/"
+  },
+  {
+   "title": "JUST IN: Trump family's World Liberty Financial $WLFI cryptocurrency crashes over 35% in 15 minutes.",
+   "score": 2105,
+   "num_comments": 288,
+   "created_utc": 1795844278,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1y7ealn/"
   }
  ]
 }

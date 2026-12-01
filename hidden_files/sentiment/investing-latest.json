@@ -1,22 +1,15 @@
 {
  "subreddit": "investing",
- "generated_at": "2026-11-29T20:41:56.728035+00:00",
+ "generated_at": "2026-12-01T02:37:23.558425+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-11-12T00:35:43+00:00",
+ "window_start": "2026-11-13T04:54:03+00:00",
  "top_tickers": [
   {
    "ticker": "NVDA",
-   "mentions": 12,
-   "bull": 3,
-   "bear": 4,
-   "engagement": 197
-  },
-  {
-   "ticker": "AMD",
-   "mentions": 2,
-   "bull": 0,
-   "bear": 2,
-   "engagement": 18
+   "mentions": 10,
+   "bull": 2,
+   "bear": 3,
+   "engagement": 139
   },
   {
    "ticker": "ANT",
@@ -26,11 +19,11 @@
    "engagement": 54
   },
   {
-   "ticker": "VATE",
-   "mentions": 2,
+   "ticker": "UTHR",
+   "mentions": 1,
    "bull": 1,
    "bear": 0,
-   "engagement": 7
+   "engagement": 5
   },
   {
    "ticker": "DDD",
@@ -40,21 +33,21 @@
    "engagement": 5
   },
   {
-   "ticker": "UTHR",
+   "ticker": "AMD",
    "mentions": 1,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 5
+   "bull": 0,
+   "bear": 1,
+   "engagement": 16
   },
   {
-   "ticker": "AMAT",
+   "ticker": "MSFT",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
    "engagement": 5
   },
   {
-   "ticker": "MSFT",
+   "ticker": "AMAT",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
@@ -96,14 +89,14 @@
    "engagement": 48
   },
   {
-   "ticker": "MDXG",
+   "ticker": "RGNA",
    "mentions": 1,
    "bull": 1,
    "bear": 0,
    "engagement": 1
   },
   {
-   "ticker": "RGNA",
+   "ticker": "MDXG",
    "mentions": 1,
    "bull": 1,
    "bear": 0,
@@ -115,6 +108,13 @@
    "bull": 1,
    "bear": 1,
    "engagement": 2
+  },
+  {
+   "ticker": "IQQ",
+   "mentions": 1,
+   "bull": 1,
+   "bear": 0,
+   "engagement": 9
   },
   {
    "ticker": "BRK",
@@ -136,20 +136,13 @@
    "bull": 1,
    "bear": 0,
    "engagement": 9
-  },
-  {
-   "ticker": "IQQ",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 9
   }
  ],
  "top_posts": [
   {
    "title": "Nvidia just reinstated Jensen Huang 12 days after he \"resigned.\" Is this the most chaotic board in mega-cap history?",
-   "score": 4534,
-   "num_comments": 1194,
+   "score": 4551,
+   "num_comments": 1163,
    "created_utc": 1795442699,
    "url": "https://www.reddit.com/r/investing/comments/1y3j30o/"
   },
@@ -175,20 +168,6 @@
    "url": "https://www.reddit.com/r/investing/comments/1y1su5g/"
   },
   {
-   "title": "Jensen Huang resigns as Nvidia CEO, effective immediately. CFO Colette Kress named interim CEO",
-   "score": 1161,
-   "num_comments": 294,
-   "created_utc": 1794492875,
-   "url": "https://www.reddit.com/r/investing/comments/1xudu95/"
-  },
-  {
-   "title": "Nvidia CFO Favored to Replace Jensen Huang as Board Meets",
-   "score": 1136,
-   "num_comments": 378,
-   "created_utc": 1794451942,
-   "url": "https://www.reddit.com/r/investing/comments/1xu1gvt/"
-  },
-  {
    "title": "Former SEC chair Gary Gensler warns AI bubble is likely to cause recession before 2028 election",
    "score": 652,
    "num_comments": 183,
@@ -203,6 +182,13 @@
    "url": "https://www.reddit.com/r/investing/comments/1y1jvyc/"
   },
   {
+   "title": "If I invested about 160-200k in the s&p 500 by the time Im 35 (28 now), wouldnt that essentially be enough to retire on at age 65?",
+   "score": 578,
+   "num_comments": 275,
+   "created_utc": 1795390659,
+   "url": "https://www.reddit.com/r/investing/comments/1y33a0c/"
+  },
+  {
    "title": "Nasdaq-100 has in the premarket now erased the bounce from returning Nvidia CEO Jensen. -WSJ",
    "score": 532,
    "num_comments": 149,
@@ -210,16 +196,9 @@
    "url": "https://www.reddit.com/r/investing/comments/1y55zm3/"
   },
   {
-   "title": "NVIDIA - Buy the dip or wait?",
-   "score": 524,
-   "num_comments": 397,
-   "created_utc": 1794541507,
-   "url": "https://www.reddit.com/r/investing/comments/1xuxkvf/"
-  },
-  {
    "title": "Jensen Huang is back as Nvidia CEO, and the stock is up about 31% premarket",
-   "score": 461,
-   "num_comments": 163,
+   "score": 464,
+   "num_comments": 167,
    "created_utc": 1795444260,
    "url": "https://www.reddit.com/r/investing/comments/1y3jqez/"
   },
@@ -250,6 +229,20 @@
    "num_comments": 101,
    "created_utc": 1794938158,
    "url": "https://www.reddit.com/r/investing/comments/1xyraab/"
+  },
+  {
+   "title": "What is everyone buying during this pullback?",
+   "score": 357,
+   "num_comments": 410,
+   "created_utc": 1795180612,
+   "url": "https://www.reddit.com/r/investing/comments/1y137w6/"
+  },
+  {
+   "title": "Isn't this a great sign of markets getting back to realistic levels?",
+   "score": 329,
+   "num_comments": 183,
+   "created_utc": 1795210534,
+   "url": "https://www.reddit.com/r/investing/comments/1y1fjl7/"
   }
  ]
 }

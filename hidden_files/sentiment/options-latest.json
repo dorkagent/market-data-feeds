@@ -1,15 +1,15 @@
 {
  "subreddit": "options",
- "generated_at": "2026-11-29T20:42:41.055499+00:00",
+ "generated_at": "2026-12-01T02:38:01.708315+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-10-23T02:05:34+00:00",
+ "window_start": "2026-10-23T16:48:54+00:00",
  "top_tickers": [
   {
    "ticker": "SPY",
    "mentions": 20,
    "bull": 14,
    "bear": 13,
-   "engagement": 949
+   "engagement": 952
   },
   {
    "ticker": "NVDA",
@@ -52,6 +52,13 @@
    "bull": 2,
    "bear": 2,
    "engagement": 339
+  },
+  {
+   "ticker": "INTC",
+   "mentions": 1,
+   "bull": 1,
+   "bear": 0,
+   "engagement": 16
   },
   {
    "ticker": "MRVL",
@@ -132,6 +139,13 @@
   }
  ],
  "top_posts": [
+  {
+   "title": "My uncle is selling uncovered options to pay for his mortgage. Is this concerning?",
+   "score": 680,
+   "num_comments": 709,
+   "created_utc": 1795978398,
+   "url": "https://www.reddit.com/r/options/comments/1y8mah2/"
+  },
   {
    "title": "Boyfriend lost all money to trading options. Again. Our relationship is in deep dookie.",
    "score": 461,
@@ -229,13 +243,6 @@
    "num_comments": 85,
    "created_utc": 1793294489,
    "url": "https://www.reddit.com/r/options/comments/1xiq83v/"
-  },
-  {
-   "title": "Are there any consistently profitable retail options traders who trade for a living?",
-   "score": 107,
-   "num_comments": 250,
-   "created_utc": 1792964033,
-   "url": "https://www.reddit.com/r/options/comments/1xfei16/"
   }
  ]
 }

@@ -1,29 +1,29 @@
 {
  "subreddit": "stocks",
- "generated_at": "2026-11-29T20:42:02.693336+00:00",
+ "generated_at": "2026-12-01T02:37:29.057507+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-11-21T13:04:15+00:00",
+ "window_start": "2026-11-22T14:38:26+00:00",
  "top_tickers": [
   {
    "ticker": "NVDA",
-   "mentions": 21,
-   "bull": 7,
-   "bear": 5,
-   "engagement": 4441
+   "mentions": 18,
+   "bull": 5,
+   "bear": 4,
+   "engagement": 4403
   },
   {
    "ticker": "TSLA",
-   "mentions": 4,
+   "mentions": 6,
    "bull": 0,
    "bear": 0,
-   "engagement": 4
+   "engagement": 6
   },
   {
    "ticker": "AMD",
    "mentions": 3,
    "bull": 1,
    "bear": 0,
-   "engagement": 37
+   "engagement": 72
   },
   {
    "ticker": "TTWO",
@@ -31,6 +31,13 @@
    "bull": 0,
    "bear": 2,
    "engagement": 4
+  },
+  {
+   "ticker": "ANT",
+   "mentions": 2,
+   "bull": 2,
+   "bear": 0,
+   "engagement": 305
   },
   {
    "ticker": "APLD",
@@ -54,11 +61,18 @@
    "engagement": 4
   },
   {
+   "ticker": "AMTM",
+   "mentions": 1,
+   "bull": 1,
+   "bear": 0,
+   "engagement": 37
+  },
+  {
    "ticker": "WIX",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
-   "engagement": 1
+   "engagement": 124
   },
   {
    "ticker": "SOFI",
@@ -68,88 +82,74 @@
    "engagement": 1
   },
   {
-   "ticker": "TT",
+   "ticker": "HWM",
    "mentions": 1,
    "bull": 1,
    "bear": 0,
-   "engagement": 10
-  },
-  {
-   "ticker": "IDCC",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 10
-  },
-  {
-   "ticker": "LIN",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 10
-  },
-  {
-   "ticker": "IESC",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 10
-  },
-  {
-   "ticker": "DXCM",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 10
+   "engagement": 42
   },
   {
    "ticker": "APH",
    "mentions": 1,
    "bull": 1,
    "bear": 0,
-   "engagement": 10
+   "engagement": 42
   },
   {
    "ticker": "FIX",
    "mentions": 1,
    "bull": 1,
    "bear": 0,
-   "engagement": 10
+   "engagement": 42
   },
   {
-   "ticker": "AOS",
+   "ticker": "IESC",
    "mentions": 1,
    "bull": 1,
    "bear": 0,
-   "engagement": 10
-  },
-  {
-   "ticker": "HWM",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 10
+   "engagement": 42
   },
   {
    "ticker": "RMD",
    "mentions": 1,
    "bull": 1,
    "bear": 0,
-   "engagement": 10
+   "engagement": 42
   },
   {
-   "ticker": "BTC",
+   "ticker": "IDCC",
    "mentions": 1,
-   "bull": 0,
+   "bull": 1,
    "bear": 0,
-   "engagement": 1
+   "engagement": 42
+  },
+  {
+   "ticker": "DXCM",
+   "mentions": 1,
+   "bull": 1,
+   "bear": 0,
+   "engagement": 42
+  },
+  {
+   "ticker": "AOS",
+   "mentions": 1,
+   "bull": 1,
+   "bear": 0,
+   "engagement": 42
+  },
+  {
+   "ticker": "LIN",
+   "mentions": 1,
+   "bull": 1,
+   "bear": 0,
+   "engagement": 42
   }
  ],
  "top_posts": [
   {
    "title": "NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director",
-   "score": 9431,
-   "num_comments": 2560,
+   "score": 9410,
+   "num_comments": 2549,
    "created_utc": 1795442351,
    "url": "https://www.reddit.com/r/stocks/comments/1y3ix82/"
   },
@@ -162,22 +162,22 @@
   },
   {
    "title": "US stock markets will start trading 23 hours a day, 5 days a week, from December 6.",
-   "score": 4904,
-   "num_comments": 812,
+   "score": 5186,
+   "num_comments": 862,
    "created_utc": 1795891928,
    "url": "https://www.reddit.com/r/stocks/comments/1y7tges/"
   },
   {
    "title": "Breaking : Texas lifts freeze on 1,800+ data center projects in Greg Abbott U-turn as companies rush for permits",
-   "score": 3805,
-   "num_comments": 353,
+   "score": 4268,
+   "num_comments": 384,
    "created_utc": 1795835732,
    "url": "https://www.reddit.com/r/stocks/comments/1y7bopc/"
   },
   {
    "title": "Admin insiders get Jensen fired. POTUS rehires Jensen. Resolved a self-initiated crisis. Market down big, then up. Starting to be a pattern.",
-   "score": 2179,
-   "num_comments": 208,
+   "score": 2227,
+   "num_comments": 207,
    "created_utc": 1795447761,
    "url": "https://www.reddit.com/r/stocks/comments/1y3l7sg/"
   },
@@ -224,18 +224,18 @@
    "url": "https://www.reddit.com/r/stocks/comments/1y4n5jf/"
   },
   {
+   "title": "Intel faced a choice: Give Trump 10% or face the consequences",
+   "score": 1121,
+   "num_comments": 231,
+   "created_utc": 1795882470,
+   "url": "https://www.reddit.com/r/stocks/comments/1y7pqqw/"
+  },
+  {
    "title": "Did you miss the Anthropic IPO? Worry not, it's now about 5% cheaper!",
    "score": 1110,
    "num_comments": 271,
    "created_utc": 1795534832,
    "url": "https://www.reddit.com/r/stocks/comments/1y4gfuh/"
-  },
-  {
-   "title": "Intel faced a choice: Give Trump 10% or face the consequences",
-   "score": 1032,
-   "num_comments": 211,
-   "created_utc": 1795882470,
-   "url": "https://www.reddit.com/r/stocks/comments/1y7pqqw/"
   },
   {
    "title": "US announces new tariffs of up to 20% on China, the EU, and 12 other nations",
@@ -245,11 +245,11 @@
    "url": "https://www.reddit.com/r/stocks/comments/1y59jnm/"
   },
   {
-   "title": "Jensen\u2019s back, Nvidia +30% - but nothing that tanked the stock got fixed",
-   "score": 827,
-   "num_comments": 477,
-   "created_utc": 1795448937,
-   "url": "https://www.reddit.com/r/stocks/comments/1y3lpls/"
+   "title": "Is this what they mean by a free market?",
+   "score": 835,
+   "num_comments": 223,
+   "created_utc": 1795458017,
+   "url": "https://www.reddit.com/r/stocks/comments/1y3ps1r/"
   }
  ]
 }
