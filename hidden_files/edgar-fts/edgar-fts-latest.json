@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2026-11-16T23:49:01.835440+00:00",
+  "generated_utc": "2026-12-01T06:01:55.295113+00:00",
   "note": "Context layer \u2014 informs, never triggers trades alone. Weekly 8-K/10-K/10-Q keyword radar; a hit is a flag for the news pass, not a trade signal.",
   "source": "SEC EDGAR full-text search (efts.sec.gov, keyless)",
   "status": "ok",
   "window": {
-    "startdt": "2026-11-09",
-    "enddt": "2026-11-16",
+    "startdt": "2026-11-24",
+    "enddt": "2026-12-01",
     "forms": "8-K,10-K,10-Q"
   },
   "keywords": {
@@ -20,124 +20,124 @@
       "other_sample": []
     },
     "going concern": {
-      "total_hits": 1376,
+      "total_hits": 88,
       "watchlist_hits": [],
       "other_sample": [
         {
           "ticker": null,
-          "company": "THEGLOBE COM INC  (TGLO)  (CIK 0001066684)",
-          "form": "10-Q",
-          "file_date": "2026-11-13",
+          "company": "BriaCell Therapeutics Corp.  (BCTX, BCTXL, BCTXZ)  (CIK 0001610820)",
+          "form": "8-K",
+          "file_date": "2026-11-30",
           "watchlist": false
         },
         {
           "ticker": null,
-          "company": "Guru App Factory Corp  (GAFC)  (CIK 0001989788)",
-          "form": "10-K",
-          "file_date": "2026-11-13",
+          "company": "Algorhythm Holdings, Inc.  (RIME)  (CIK 0000923601)",
+          "form": "8-K/A",
+          "file_date": "2026-11-30",
           "watchlist": false
         },
         {
           "ticker": null,
-          "company": "YAN CHUANG GROUP INC.  (CIK 0002086503)",
+          "company": "Minerva Gold Inc.  (MINR)  (CIK 0001854816)",
           "form": "10-Q",
-          "file_date": "2026-11-16",
+          "file_date": "2026-11-27",
           "watchlist": false
         },
         {
           "ticker": null,
-          "company": "NaturalShrimp Inc  (SHMP)  (CIK 0001465470)",
-          "form": "10-Q",
-          "file_date": "2026-11-10",
+          "company": "ORIGIN TEA INC.  (CIK 0001681769)",
+          "form": "10-K/A",
+          "file_date": "2026-11-30",
           "watchlist": false
         },
         {
           "ticker": null,
-          "company": "Yale Transaction Finders, Inc.  (YTFD)  (CIK 0001311673)",
-          "form": "10-Q",
-          "file_date": "2026-11-12",
+          "company": "CANNAPHARMARX, INC.  (CPMD)  (CIK 0001081938)",
+          "form": "8-K",
+          "file_date": "2026-11-25",
           "watchlist": false
         }
       ]
     },
     "restatement": {
-      "total_hits": 486,
+      "total_hits": 115,
       "watchlist_hits": [],
       "other_sample": [
         {
           "ticker": null,
-          "company": "APEX Tech Acquisition Inc.  (TRAD, TRAD-RI, TRAD-UN)  (CIK 0002085485)",
+          "company": "CENTRAL GARDEN & PET CO  (CENT, CENTA)  (CIK 0000887733)",
           "form": "10-K",
-          "file_date": "2026-11-09",
+          "file_date": "2026-11-25",
           "watchlist": false
         },
         {
           "ticker": null,
-          "company": "FRANKLIN TEMPLETON INC  (BEN)  (CIK 0000038777)",
+          "company": "TFS Financial CORP  (TFSL)  (CIK 0001381668)",
           "form": "10-K",
-          "file_date": "2026-11-09",
+          "file_date": "2026-11-24",
           "watchlist": false
         },
         {
           "ticker": null,
-          "company": "FRANKLIN TEMPLETON INC  (BEN)  (CIK 0000038777)",
+          "company": "Magnera Corp  (MAGN)  (CIK 0000041719)",
           "form": "10-K",
-          "file_date": "2026-11-09",
+          "file_date": "2026-11-25",
           "watchlist": false
         },
         {
           "ticker": null,
-          "company": "EZCORP INC  (EZPW)  (CIK 0000876523)",
-          "form": "10-K",
-          "file_date": "2026-11-12",
+          "company": "American Resources Corp  (AREC)  (CIK 0001590715)",
+          "form": "8-K/A",
+          "file_date": "2026-11-25",
           "watchlist": false
         },
         {
           "ticker": null,
-          "company": "Goosehead Insurance, Inc.  (GSHD)  (CIK 0001726978)",
+          "company": "American Resources Corp  (AREC)  (CIK 0001590715)",
           "form": "8-K",
-          "file_date": "2026-11-09",
+          "file_date": "2026-11-24",
           "watchlist": false
         }
       ]
     },
     "Chapter 11": {
-      "total_hits": 93,
+      "total_hits": 20,
       "watchlist_hits": [],
       "other_sample": [
         {
           "ticker": null,
-          "company": "MERCER INTERNATIONAL INC.  (MERC)  (CIK 0001333274)",
+          "company": "SANGAMO THERAPEUTICS, INC  (SGMOQ)  (CIK 0001001233)",
           "form": "8-K",
-          "file_date": "2026-11-10",
+          "file_date": "2026-11-30",
           "watchlist": false
         },
         {
           "ticker": null,
-          "company": "Getty Images Holdings, Inc.  (GETYQ)  (CIK 0001898496)",
-          "form": "10-Q",
-          "file_date": "2026-11-16",
-          "watchlist": false
-        },
-        {
-          "ticker": null,
-          "company": "MERCER INTERNATIONAL INC.  (MERC)  (CIK 0001333274)",
+          "company": "AMERICAS CARMART INC  (CRMT)  (CIK 0000799850)",
           "form": "8-K",
-          "file_date": "2026-11-10",
+          "file_date": "2026-11-24",
           "watchlist": false
         },
         {
           "ticker": null,
-          "company": "National CineMedia, Inc.  (NCMI)  (CIK 0001377630)",
+          "company": "SANGAMO THERAPEUTICS, INC  (SGMOQ)  (CIK 0001001233)",
           "form": "8-K",
-          "file_date": "2026-11-10",
+          "file_date": "2026-11-30",
           "watchlist": false
         },
         {
           "ticker": null,
-          "company": "Trinseo PLC  (TSEOQ)  (CIK 0001519061)",
-          "form": "10-Q",
-          "file_date": "2026-11-09",
+          "company": "AMERICAS CARMART INC  (CRMT)  (CIK 0000799850)",
+          "form": "8-K/A",
+          "file_date": "2026-11-25",
+          "watchlist": false
+        },
+        {
+          "ticker": null,
+          "company": "AMERICAS CARMART INC  (CRMT)  (CIK 0000799850)",
+          "form": "8-K",
+          "file_date": "2026-11-24",
           "watchlist": false
         }
       ]
