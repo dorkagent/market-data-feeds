@@ -1,99 +1,174 @@
 {
- "generated_at": "2026-11-27T20:05:26.170133+00:00",
+ "generated_at": "2026-12-01T00:11:15.981896+00:00",
  "universe": "US-listed, price >= $5, |move| >= 3% (premarket: no volume filter)",
  "top_movers": [
   {
-   "symbol": "LRCX",
-   "pct_change": -5.7,
-   "price": 185.01,
-   "market_cap": "231,109,126,710",
-   "direction": "down"
-  },
-  {
-   "symbol": "ORCL",
-   "pct_change": -5.1,
-   "price": 103.87,
-   "market_cap": "314,075,458,320",
-   "direction": "down"
+   "symbol": "ANT",
+   "pct_change": 11.0,
+   "price": 91.88,
+   "market_cap": "1,214,620,732,319",
+   "direction": "up"
   },
   {
    "symbol": "MU",
-   "pct_change": -4.5,
-   "price": 601.25,
-   "market_cap": "681,065,310,998",
-   "direction": "down"
+   "pct_change": 7.6,
+   "price": 646.95,
+   "market_cap": "732,831,938,378",
+   "direction": "up"
+  },
+  {
+   "symbol": "SKHY",
+   "pct_change": 7.5,
+   "price": 119.5,
+   "market_cap": "870,994,272,500",
+   "direction": "up"
+  },
+  {
+   "symbol": "ANET",
+   "pct_change": 6.7,
+   "price": 174.96,
+   "market_cap": "221,044,872,532",
+   "direction": "up"
+  },
+  {
+   "symbol": "DELL",
+   "pct_change": 6.7,
+   "price": 316.96,
+   "market_cap": "201,527,209,240",
+   "direction": "up"
+  },
+  {
+   "symbol": "QCOM",
+   "pct_change": 6.3,
+   "price": 179.27,
+   "market_cap": "191,818,900,000",
+   "direction": "up"
+  },
+  {
+   "symbol": "SHOP",
+   "pct_change": 6.3,
+   "price": 141.78,
+   "market_cap": "182,403,091,003",
+   "direction": "up"
+  },
+  {
+   "symbol": "ARM",
+   "pct_change": 6.2,
+   "price": 171.57,
+   "market_cap": "182,559,959,586",
+   "direction": "up"
+  },
+  {
+   "symbol": "INTC",
+   "pct_change": 5.4,
+   "price": 57.4,
+   "market_cap": "305,081,000,000",
+   "direction": "up"
+  },
+  {
+   "symbol": "TSLA",
+   "pct_change": 5.2,
+   "price": 400.0,
+   "market_cap": "1,581,103,178,400",
+   "direction": "up"
+  },
+  {
+   "symbol": "PLTR",
+   "pct_change": 5.2,
+   "price": 172.17,
+   "market_cap": "414,843,180,099",
+   "direction": "up"
+  },
+  {
+   "symbol": "SAN",
+   "pct_change": 5.1,
+   "price": 11.91,
+   "market_cap": "172,393,777,461",
+   "direction": "up"
+  },
+  {
+   "symbol": "KLAC",
+   "pct_change": 5.0,
+   "price": 140.86,
+   "market_cap": "183,535,288,594",
+   "direction": "up"
+  },
+  {
+   "symbol": "SPCX",
+   "pct_change": 4.8,
+   "price": 133.59,
+   "market_cap": "1,814,294,300,885",
+   "direction": "up"
+  },
+  {
+   "symbol": "AMD",
+   "pct_change": 4.6,
+   "price": 424.54,
+   "market_cap": "703,173,035,271",
+   "direction": "up"
   },
   {
    "symbol": "TXN",
-   "pct_change": 4.5,
-   "price": 270.19,
-   "market_cap": "246,891,601,680",
+   "pct_change": 4.3,
+   "price": 281.85,
+   "market_cap": "257,546,163,565",
    "direction": "up"
   },
   {
-   "symbol": "DE",
-   "pct_change": 4.5,
-   "price": 641.61,
-   "market_cap": "172,994,360,593",
+   "symbol": "LRCX",
+   "pct_change": 4.2,
+   "price": 192.69,
+   "market_cap": "240,702,759,990",
    "direction": "up"
   },
   {
-   "symbol": "NVDA",
-   "pct_change": -3.9,
-   "price": 149.3,
-   "market_cap": "3,598,130,000,000",
-   "direction": "down"
-  },
-  {
-   "symbol": "AMAT",
-   "pct_change": -3.9,
-   "price": 311.18,
-   "market_cap": "246,951,652,313",
-   "direction": "down"
-  },
-  {
-   "symbol": "META",
-   "pct_change": 3.4,
-   "price": 609.89,
-   "market_cap": "1,559,025,977,792",
+   "symbol": "BHP",
+   "pct_change": 4.2,
+   "price": 73.74,
+   "market_cap": "187,453,805,457",
    "direction": "up"
   },
   {
-   "symbol": "IBM",
-   "pct_change": 3.3,
-   "price": 243.31,
-   "market_cap": "229,957,343,065",
+   "symbol": "BABA",
+   "pct_change": 4.1,
+   "price": 89.78,
+   "market_cap": "217,490,794,696",
    "direction": "up"
   },
   {
    "symbol": "AMZN",
-   "pct_change": -3.1,
-   "price": 244.43,
-   "market_cap": "2,643,055,396,136",
-   "direction": "down"
+   "pct_change": 4.0,
+   "price": 254.12,
+   "market_cap": "2,747,834,706,321",
+   "direction": "up"
   }
  ],
  "setup_routing": {
   "setup_a_candidates": [
-   "TXN",
-   "DE",
-   "META",
-   "IBM"
+   "ANT",
+   "MU",
+   "SKHY",
+   "ANET",
+   "DELL",
+   "QCOM",
+   "SHOP",
+   "ARM",
+   "INTC",
+   "TSLA"
   ],
   "setup_b_candidates": [
-   "TXN",
-   "DE",
-   "META",
-   "IBM"
-  ],
-  "setup_c_candidates": [
-   "LRCX",
-   "ORCL",
+   "ANT",
    "MU",
-   "NVDA",
-   "AMAT",
-   "AMZN"
-  ]
+   "SKHY",
+   "ANET",
+   "DELL",
+   "QCOM",
+   "SHOP",
+   "ARM",
+   "INTC",
+   "TSLA"
+  ],
+  "setup_c_candidates": []
  },
- "count": 10
+ "count": 20
 }
