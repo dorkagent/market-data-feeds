@@ -1,44 +1,44 @@
 {
-  "generated_utc": "2026-11-24T02:59:02.795877+00:00",
-  "note": "Context layer \u2014 informs, never triggers trades alone. Biweekly FTD levels; ~2-week lag; settlement-stress gauge. Latest available file 202610b already processed.",
+  "generated_utc": "2026-12-01T07:09:01.492051+00:00",
+  "note": "Context layer \u2014 informs, never triggers trades alone. Biweekly FTD levels; ~2-week lag; settlement-stress gauge.",
   "source": "SEC fails-to-deliver (sec.gov, keyless ZIP)",
-  "status": "no_new_data",
+  "status": "ok",
   "tickers": {
     "SPY": {
-      "settlement_date": "20261030",
-      "fails_qty": 437108,
-      "price": "769.36",
-      "delta_vs_prior_half": 437106,
-      "prior_half_file": "202610a"
+      "settlement_date": "20261113",
+      "fails_qty": 428,
+      "price": "757.12",
+      "delta_vs_prior_half": -436680,
+      "prior_half_file": "202610b"
     },
     "QQQ": {
-      "settlement_date": "20261029",
-      "fails_qty": 22255,
-      "price": "725.61",
-      "delta_vs_prior_half": 22245,
-      "prior_half_file": "202610a"
+      "settlement_date": "20261113",
+      "fails_qty": 12814,
+      "price": "688.17",
+      "delta_vs_prior_half": -9441,
+      "prior_half_file": "202610b"
     },
     "NVDA": {
-      "settlement_date": "20261030",
-      "fails_qty": 3106,
-      "price": "213.66",
-      "delta_vs_prior_half": 2230,
-      "prior_half_file": "202610a"
+      "settlement_date": "20261113",
+      "fails_qty": 305593,
+      "price": "166.19",
+      "delta_vs_prior_half": 302487,
+      "prior_half_file": "202610b"
     },
     "AAPL": {
-      "settlement_date": "20261030",
-      "fails_qty": 8,
-      "price": "348.91",
-      "delta_vs_prior_half": 3,
-      "prior_half_file": "202610a"
+      "settlement_date": "20261113",
+      "fails_qty": 134357,
+      "price": "354.88",
+      "delta_vs_prior_half": 134349,
+      "prior_half_file": "202610b"
     },
     "MSFT": {
-      "settlement_date": "20261027",
-      "fails_qty": 1600,
-      "price": "532.60",
-      "delta_vs_prior_half": 1482,
-      "prior_half_file": "202610a"
+      "settlement_date": "20261113",
+      "fails_qty": 33799,
+      "price": "523.00",
+      "delta_vs_prior_half": 32199,
+      "prior_half_file": "202610b"
     }
   },
-  "file": "202610b"
+  "file": "202611a"
 }
