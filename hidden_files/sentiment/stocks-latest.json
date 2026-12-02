@@ -1,15 +1,15 @@
 {
  "subreddit": "stocks",
- "generated_at": "2026-12-01T02:37:29.057507+00:00",
+ "generated_at": "2026-12-02T10:59:47.258628+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-11-22T14:38:26+00:00",
+ "window_start": "2026-11-23T16:04:40+00:00",
  "top_tickers": [
   {
    "ticker": "NVDA",
-   "mentions": 18,
+   "mentions": 17,
    "bull": 5,
-   "bear": 4,
-   "engagement": 4403
+   "bear": 3,
+   "engagement": 4507
   },
   {
    "ticker": "TSLA",
@@ -20,24 +20,24 @@
   },
   {
    "ticker": "AMD",
-   "mentions": 3,
+   "mentions": 4,
    "bull": 1,
    "bear": 0,
-   "engagement": 72
+   "engagement": 73
   },
   {
-   "ticker": "TTWO",
-   "mentions": 3,
-   "bull": 0,
-   "bear": 2,
-   "engagement": 4
+   "ticker": "PLTR",
+   "mentions": 2,
+   "bull": 1,
+   "bear": 1,
+   "engagement": 1035
   },
   {
    "ticker": "ANT",
    "mentions": 2,
    "bull": 2,
    "bear": 0,
-   "engagement": 305
+   "engagement": 321
   },
   {
    "ticker": "APLD",
@@ -51,7 +51,7 @@
    "mentions": 2,
    "bull": 1,
    "bear": 0,
-   "engagement": 7750
+   "engagement": 8563
   },
   {
    "ticker": "DJT",
@@ -61,18 +61,67 @@
    "engagement": 4
   },
   {
+   "ticker": "NLST",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 1
+  },
+  {
+   "ticker": "MRVL",
+   "mentions": 1,
+   "bull": 1,
+   "bear": 0,
+   "engagement": 29
+  },
+  {
+   "ticker": "MU",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 1,
+   "engagement": 1
+  },
+  {
+   "ticker": "TBCH",
+   "mentions": 1,
+   "bull": 1,
+   "bear": 1,
+   "engagement": 7
+  },
+  {
+   "ticker": "CBRS",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 0
+  },
+  {
+   "ticker": "AMZN",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 920
+  },
+  {
+   "ticker": "MOD",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 1
+  },
+  {
    "ticker": "AMTM",
    "mentions": 1,
    "bull": 1,
    "bear": 0,
-   "engagement": 37
+   "engagement": 67
   },
   {
    "ticker": "WIX",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
-   "engagement": 124
+   "engagement": 137
   },
   {
    "ticker": "SOFI",
@@ -82,7 +131,7 @@
    "engagement": 1
   },
   {
-   "ticker": "HWM",
+   "ticker": "IESC",
    "mentions": 1,
    "bull": 1,
    "bear": 0,
@@ -94,69 +143,13 @@
    "bull": 1,
    "bear": 0,
    "engagement": 42
-  },
-  {
-   "ticker": "FIX",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 42
-  },
-  {
-   "ticker": "IESC",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 42
-  },
-  {
-   "ticker": "RMD",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 42
-  },
-  {
-   "ticker": "IDCC",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 42
-  },
-  {
-   "ticker": "DXCM",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 42
-  },
-  {
-   "ticker": "AOS",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 42
-  },
-  {
-   "ticker": "LIN",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 42
   }
  ],
  "top_posts": [
   {
-   "title": "NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director",
-   "score": 9410,
-   "num_comments": 2549,
-   "created_utc": 1795442351,
-   "url": "https://www.reddit.com/r/stocks/comments/1y3ix82/"
-  },
-  {
    "title": "BREAKING: Microsoft ($MSFT) declares 'Code Red,' its most severe alert, following its historic global outage.",
-   "score": 7114,
-   "num_comments": 634,
+   "score": 7910,
+   "num_comments": 651,
    "created_utc": 1795544889,
    "url": "https://www.reddit.com/r/stocks/comments/1y4kt7q/"
   },
@@ -175,16 +168,9 @@
    "url": "https://www.reddit.com/r/stocks/comments/1y7bopc/"
   },
   {
-   "title": "Admin insiders get Jensen fired. POTUS rehires Jensen. Resolved a self-initiated crisis. Market down big, then up. Starting to be a pattern.",
-   "score": 2227,
-   "num_comments": 207,
-   "created_utc": 1795447761,
-   "url": "https://www.reddit.com/r/stocks/comments/1y3l7sg/"
-  },
-  {
    "title": "WSJ now says Alice Huang was not a spy and NVDA/Jensen Huang was not breaking any espionage laws",
-   "score": 1759,
-   "num_comments": 650,
+   "score": 1827,
+   "num_comments": 687,
    "created_utc": 1795523569,
    "url": "https://www.reddit.com/r/stocks/comments/1y4c5nd/"
   },
@@ -197,8 +183,8 @@
   },
   {
    "title": "Can someone explain to me what the actual fuck is going on?",
-   "score": 1406,
-   "num_comments": 539,
+   "score": 1447,
+   "num_comments": 545,
    "created_utc": 1795538465,
    "url": "https://www.reddit.com/r/stocks/comments/1y4i023/"
   },
@@ -218,10 +204,17 @@
   },
   {
    "title": "Jensen Huang tells staff that Nvidia doesn\u2019t need a succession plan",
-   "score": 1163,
-   "num_comments": 415,
+   "score": 1176,
+   "num_comments": 416,
    "created_utc": 1795550407,
    "url": "https://www.reddit.com/r/stocks/comments/1y4n5jf/"
+  },
+  {
+   "title": "Did you miss the Anthropic IPO? Worry not, it's now about 5% cheaper!",
+   "score": 1155,
+   "num_comments": 271,
+   "created_utc": 1795534832,
+   "url": "https://www.reddit.com/r/stocks/comments/1y4gfuh/"
   },
   {
    "title": "Intel faced a choice: Give Trump 10% or face the consequences",
@@ -231,13 +224,6 @@
    "url": "https://www.reddit.com/r/stocks/comments/1y7pqqw/"
   },
   {
-   "title": "Did you miss the Anthropic IPO? Worry not, it's now about 5% cheaper!",
-   "score": 1110,
-   "num_comments": 271,
-   "created_utc": 1795534832,
-   "url": "https://www.reddit.com/r/stocks/comments/1y4gfuh/"
-  },
-  {
    "title": "US announces new tariffs of up to 20% on China, the EU, and 12 other nations",
    "score": 976,
    "num_comments": 466,
@@ -245,11 +231,25 @@
    "url": "https://www.reddit.com/r/stocks/comments/1y59jnm/"
   },
   {
+   "title": "Berkshire Hathaway Announces the Passing of Warren E. Buffett, its Chairman Emeritus",
+   "score": 892,
+   "num_comments": 80,
+   "created_utc": 1796167172,
+   "url": "https://www.reddit.com/r/stocks/comments/1yaif9k/"
+  },
+  {
    "title": "Is this what they mean by a free market?",
    "score": 835,
    "num_comments": 223,
    "created_utc": 1795458017,
    "url": "https://www.reddit.com/r/stocks/comments/1y3ps1r/"
+  },
+  {
+   "title": "Trump tells CNBC \u2018I convinced\u2019 Nvidia board to reinstate Jensen Huang",
+   "score": 782,
+   "num_comments": 272,
+   "created_utc": 1795449981,
+   "url": "https://www.reddit.com/r/stocks/comments/1y3m63u/"
   }
  ]
 }

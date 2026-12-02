@@ -1,15 +1,29 @@
 {
  "subreddit": "investing",
- "generated_at": "2026-12-01T02:37:23.558425+00:00",
+ "generated_at": "2026-12-02T10:59:40.636606+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-11-13T04:54:03+00:00",
+ "window_start": "2026-11-16T09:00:25+00:00",
  "top_tickers": [
   {
    "ticker": "NVDA",
-   "mentions": 10,
-   "bull": 2,
-   "bear": 3,
-   "engagement": 139
+   "mentions": 6,
+   "bull": 1,
+   "bear": 0,
+   "engagement": 39
+  },
+  {
+   "ticker": "QQQ",
+   "mentions": 2,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 54
+  },
+  {
+   "ticker": "AMD",
+   "mentions": 2,
+   "bull": 0,
+   "bear": 1,
+   "engagement": 39
   },
   {
    "ticker": "ANT",
@@ -17,6 +31,13 @@
    "bull": 2,
    "bear": 0,
    "engagement": 54
+  },
+  {
+   "ticker": "NDA",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 23
   },
   {
    "ticker": "UTHR",
@@ -31,13 +52,6 @@
    "bull": 1,
    "bear": 0,
    "engagement": 5
-  },
-  {
-   "ticker": "AMD",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 1,
-   "engagement": 16
   },
   {
    "ticker": "MSFT",
@@ -75,13 +89,6 @@
    "engagement": 2
   },
   {
-   "ticker": "QQQ",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 53
-  },
-  {
    "ticker": "TTWO",
    "mentions": 1,
    "bull": 1,
@@ -101,41 +108,6 @@
    "bull": 1,
    "bear": 0,
    "engagement": 1
-  },
-  {
-   "ticker": "HTZ",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 1,
-   "engagement": 2
-  },
-  {
-   "ticker": "IQQ",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 9
-  },
-  {
-   "ticker": "BRK",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 9
-  },
-  {
-   "ticker": "RSP",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 9
-  },
-  {
-   "ticker": "VT",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 9
   }
  ],
  "top_posts": [
@@ -147,9 +119,16 @@
    "url": "https://www.reddit.com/r/investing/comments/1y3j30o/"
   },
   {
+   "title": "Warren Buffett has passed away at the age of 96.",
+   "score": 2957,
+   "num_comments": 364,
+   "created_utc": 1796166559,
+   "url": "https://www.reddit.com/r/investing/comments/1yai6p7/"
+  },
+  {
    "title": "Michael Burry cut 75% of his Nvidia puts and bought calls right before Monday's +31.48% jump",
-   "score": 2446,
-   "num_comments": 260,
+   "score": 2627,
+   "num_comments": 277,
    "created_utc": 1795507007,
    "url": "https://www.reddit.com/r/investing/comments/1y47ick/"
   },
@@ -208,13 +187,6 @@
    "num_comments": 475,
    "created_utc": 1795190714,
    "url": "https://www.reddit.com/r/investing/comments/1y179ig/"
-  },
-  {
-   "title": "Berkshire breaks out to record high with fourth-quarter rally reaching 19%",
-   "score": 403,
-   "num_comments": 75,
-   "created_utc": 1794668988,
-   "url": "https://www.reddit.com/r/investing/comments/1xw4o4d/"
   },
   {
    "title": "Not good for Jensen Huang and Nvidia",

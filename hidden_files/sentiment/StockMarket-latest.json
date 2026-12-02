@@ -1,15 +1,15 @@
 {
  "subreddit": "StockMarket",
- "generated_at": "2026-12-01T02:37:36.231290+00:00",
+ "generated_at": "2026-12-02T10:59:53.222204+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-11-04T19:52:22+00:00",
+ "window_start": "2026-11-06T06:44:23+00:00",
  "top_tickers": [
   {
    "ticker": "NVDA",
-   "mentions": 13,
+   "mentions": 10,
    "bull": 3,
-   "bear": 3,
-   "engagement": 5542
+   "bear": 2,
+   "engagement": 5530
   },
   {
    "ticker": "SPY",
@@ -20,10 +20,10 @@
   },
   {
    "ticker": "QQQ",
-   "mentions": 2,
+   "mentions": 3,
    "bull": 0,
    "bear": 1,
-   "engagement": 3
+   "engagement": 4
   },
   {
    "ticker": "GOAI",
@@ -40,18 +40,25 @@
    "engagement": 2494
   },
   {
+   "ticker": "MRVL",
+   "mentions": 1,
+   "bull": 1,
+   "bear": 1,
+   "engagement": 1
+  },
+  {
    "ticker": "ETN",
    "mentions": 1,
    "bull": 0,
    "bear": 1,
-   "engagement": 10
+   "engagement": 15
   },
   {
    "ticker": "HPE",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
-   "engagement": 6
+   "engagement": 8
   },
   {
    "ticker": "GME",
@@ -75,14 +82,14 @@
    "engagement": 6
   },
   {
-   "ticker": "WMT",
+   "ticker": "COST",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
    "engagement": 6
   },
   {
-   "ticker": "COST",
+   "ticker": "WMT",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
@@ -122,44 +129,9 @@
    "bull": 0,
    "bear": 0,
    "engagement": 2493
-  },
-  {
-   "ticker": "CLS",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 1,
-   "engagement": 10
-  },
-  {
-   "ticker": "MU",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 1,
-   "engagement": 10
-  },
-  {
-   "ticker": "APP",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 1,
-   "engagement": 9354
   }
  ],
  "top_posts": [
-  {
-   "title": "$2.5 TRILLION has been wiped from US stocks.",
-   "score": 36076,
-   "num_comments": 4543,
-   "created_utc": 1793901645,
-   "url": "https://www.reddit.com/r/StockMarket/comments/1xopjao/"
-  },
-  {
-   "title": "NASDAQ futures down 4.5%. What the actual F is happening to this market?",
-   "score": 6238,
-   "num_comments": 3116,
-   "created_utc": 1793892168,
-   "url": "https://www.reddit.com/r/StockMarket/comments/1xolejn/"
-  },
   {
    "title": "Nvidia stock fell 12% because of election and another 10% because of erection",
    "score": 5947,
@@ -210,13 +182,6 @@
    "url": "https://www.reddit.com/r/StockMarket/comments/1xxqkww/"
   },
   {
-   "title": "Sorry for crashing the market. I Just moved 150k over.",
-   "score": 3125,
-   "num_comments": 187,
-   "created_utc": 1793920873,
-   "url": "https://www.reddit.com/r/StockMarket/comments/1xoxi47/"
-  },
-  {
    "title": "The markets are Broken and you should be worried",
    "score": 3114,
    "num_comments": 650,
@@ -229,6 +194,13 @@
    "num_comments": 111,
    "created_utc": 1793947463,
    "url": "https://www.reddit.com/r/StockMarket/comments/1xp64cy/"
+  },
+  {
+   "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
+   "score": 2956,
+   "num_comments": 297,
+   "created_utc": 1796166236,
+   "url": "https://www.reddit.com/r/StockMarket/comments/1yai20n/"
   },
   {
    "title": "It\u2019s only the first day, and already so many stocks have crashed. What a bloodbath.",
@@ -250,6 +222,20 @@
    "num_comments": 170,
    "created_utc": 1794250581,
    "url": "https://www.reddit.com/r/StockMarket/comments/1xs09zz/"
+  },
+  {
+   "title": "Did he have sex with the girl in the bottom-left corner?",
+   "score": 2282,
+   "num_comments": 663,
+   "created_utc": 1794181721,
+   "url": "https://www.reddit.com/r/StockMarket/comments/1xrcr1u/"
+  },
+  {
+   "title": "Nvidia CEO Jensen Huang resigns: Live updates",
+   "score": 2226,
+   "num_comments": 568,
+   "created_utc": 1794491676,
+   "url": "https://www.reddit.com/r/StockMarket/comments/1xudcge/"
   }
  ]
 }

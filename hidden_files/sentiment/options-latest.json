@@ -1,15 +1,15 @@
 {
  "subreddit": "options",
- "generated_at": "2026-12-01T02:38:01.708315+00:00",
+ "generated_at": "2026-12-02T11:00:31.275434+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-10-23T16:48:54+00:00",
+ "window_start": "2026-10-26T05:45:11+00:00",
  "top_tickers": [
   {
    "ticker": "SPY",
-   "mentions": 20,
-   "bull": 14,
+   "mentions": 19,
+   "bull": 13,
    "bear": 13,
-   "engagement": 952
+   "engagement": 839
   },
   {
    "ticker": "NVDA",
@@ -19,6 +19,13 @@
    "engagement": 1871
   },
   {
+   "ticker": "QQQ",
+   "mentions": 4,
+   "bull": 2,
+   "bear": 2,
+   "engagement": 30
+  },
+  {
    "ticker": "TSLA",
    "mentions": 4,
    "bull": 1,
@@ -26,11 +33,11 @@
    "engagement": 127
   },
   {
-   "ticker": "QQQ",
-   "mentions": 4,
-   "bull": 2,
-   "bear": 2,
-   "engagement": 169
+   "ticker": "MRVL",
+   "mentions": 3,
+   "bull": 1,
+   "bear": 1,
+   "engagement": 14
   },
   {
    "ticker": "ANT",
@@ -54,18 +61,39 @@
    "engagement": 339
   },
   {
-   "ticker": "INTC",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 16
-  },
-  {
-   "ticker": "MRVL",
+   "ticker": "MDB",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
    "engagement": 2
+  },
+  {
+   "ticker": "CRM",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 2
+  },
+  {
+   "ticker": "SNOW",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 2
+  },
+  {
+   "ticker": "OKTA",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 2
+  },
+  {
+   "ticker": "INTC",
+   "mentions": 1,
+   "bull": 1,
+   "bear": 0,
+   "engagement": 40
   },
   {
    "ticker": "AAPL",
@@ -115,34 +143,13 @@
    "bull": 0,
    "bear": 0,
    "engagement": 1
-  },
-  {
-   "ticker": "AMZN",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 1,
-   "engagement": 1
-  },
-  {
-   "ticker": "NFLX",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 1,
-   "engagement": 18
-  },
-  {
-   "ticker": "BROS",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 1,
-   "engagement": 15
   }
  ],
  "top_posts": [
   {
    "title": "My uncle is selling uncovered options to pay for his mortgage. Is this concerning?",
-   "score": 680,
-   "num_comments": 709,
+   "score": 762,
+   "num_comments": 761,
    "created_utc": 1795978398,
    "url": "https://www.reddit.com/r/options/comments/1y8mah2/"
   },
@@ -210,13 +217,6 @@
    "url": "https://www.reddit.com/r/options/comments/1y1xh28/"
   },
   {
-   "title": "Weeklies beat monthlies for selling premium and it\u2019s not close. Prove me wrong.",
-   "score": 131,
-   "num_comments": 126,
-   "created_utc": 1792784830,
-   "url": "https://www.reddit.com/r/options/comments/1xdo2w2/"
-  },
-  {
    "title": "Are we actually generating income selling options, or just getting paid to take on risk?",
    "score": 117,
    "num_comments": 126,
@@ -243,6 +243,13 @@
    "num_comments": 85,
    "created_utc": 1793294489,
    "url": "https://www.reddit.com/r/options/comments/1xiq83v/"
+  },
+  {
+   "title": "If your goal is to collect premium, the short strangle is the best way to do it. Prove me wrong",
+   "score": 103,
+   "num_comments": 117,
+   "created_utc": 1794253354,
+   "url": "https://www.reddit.com/r/options/comments/1xs1jtp/"
   }
  ]
 }
