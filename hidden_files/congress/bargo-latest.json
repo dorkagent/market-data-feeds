@@ -1,114 +1,44 @@
 {
-  "as_of": "2026-11-01T14:50:59",
+  "as_of": "2026-12-02T12:30:11",
   "source": "bargo.ai (House + Senate)",
-  "trades_scanned": 87,
-  "trades_last_45d": 87,
+  "trades_scanned": 18,
+  "trades_last_45d": 18,
   "tickers": {
-    "AAPL": {
-      "buys": 0,
-      "sells": 0,
-      "buy_members": [],
-      "sell_members": []
-    },
-    "ABT": {
-      "buys": 1,
-      "sells": 0,
-      "buy_members": [
-        "Gilbert Cisneros"
-      ],
-      "sell_members": []
-    },
-    "AMGN": {
-      "buys": 1,
-      "sells": 0,
-      "buy_members": [
-        "David J. Taylor"
-      ],
-      "sell_members": []
-    },
     "APP": {
+      "buys": 0,
+      "sells": 0,
+      "buy_members": [],
+      "sell_members": []
+    },
+    "CF": {
       "buys": 1,
       "sells": 0,
       "buy_members": [
         "Gilbert Cisneros"
       ],
-      "sell_members": []
-    },
-    "AZO": {
-      "buys": 0,
-      "sells": 0,
-      "buy_members": [],
-      "sell_members": []
-    },
-    "BA": {
-      "buys": 0,
-      "sells": 0,
-      "buy_members": [],
-      "sell_members": []
-    },
-    "BCPC": {
-      "buys": 1,
-      "sells": 0,
-      "buy_members": [
-        "Gilbert Cisneros"
-      ],
-      "sell_members": []
-    },
-    "BEPH": {
-      "buys": 0,
-      "sells": 0,
-      "buy_members": [],
-      "sell_members": []
-    },
-    "BIIB": {
-      "buys": 0,
-      "sells": 0,
-      "buy_members": [],
-      "sell_members": []
-    },
-    "C": {
-      "buys": 0,
-      "sells": 0,
-      "buy_members": [],
-      "sell_members": []
-    },
-    "CB": {
-      "buys": 0,
-      "sells": 0,
-      "buy_members": [],
       "sell_members": []
     },
     "CINF": {
-      "buys": 1,
-      "sells": 0,
-      "buy_members": [
-        "Gilbert Cisneros"
-      ],
-      "sell_members": []
-    },
-    "CMG": {
-      "buys": 1,
-      "sells": 0,
-      "buy_members": [
-        "Rohit Khanna"
-      ],
-      "sell_members": []
-    },
-    "COCO": {
-      "buys": 1,
-      "sells": 0,
-      "buy_members": [
-        "Gilbert Cisneros"
-      ],
-      "sell_members": []
-    },
-    "COST": {
       "buys": 0,
       "sells": 0,
       "buy_members": [],
       "sell_members": []
     },
-    "CRM": {
+    "CMG": {
+      "buys": 0,
+      "sells": 0,
+      "buy_members": [],
+      "sell_members": []
+    },
+    "CMS": {
+      "buys": 1,
+      "sells": 0,
+      "buy_members": [
+        "Gilbert Cisneros"
+      ],
+      "sell_members": []
+    },
+    "CPB": {
       "buys": 0,
       "sells": 0,
       "buy_members": [],
@@ -118,73 +48,19 @@
       "buys": 1,
       "sells": 0,
       "buy_members": [
-        "John Boozman"
+        "Gilbert Cisneros"
       ],
       "sell_members": []
     },
-    "CTVA": {
-      "buys": 0,
-      "sells": 0,
-      "buy_members": [],
-      "sell_members": []
-    },
-    "CVX": {
-      "buys": 0,
-      "sells": 0,
-      "buy_members": [],
-      "sell_members": []
-    },
-    "DDOG": {
-      "buys": 0,
-      "sells": 0,
-      "buy_members": [],
-      "sell_members": []
-    },
-    "DECK": {
-      "buys": 0,
-      "sells": 0,
-      "buy_members": [],
-      "sell_members": []
-    },
-    "DPZ": {
-      "buys": 0,
-      "sells": 0,
-      "buy_members": [],
-      "sell_members": []
-    },
-    "DVN": {
-      "buys": 0,
-      "sells": 0,
-      "buy_members": [],
-      "sell_members": []
-    },
-    "EMR": {
-      "buys": 0,
-      "sells": 0,
-      "buy_members": [],
-      "sell_members": []
-    },
-    "EPAC": {
+    "EIX": {
       "buys": 1,
       "sells": 0,
       "buy_members": [
         "Gilbert Cisneros"
       ],
-      "sell_members": []
-    },
-    "FDX": {
-      "buys": 0,
-      "sells": 0,
-      "buy_members": [],
       "sell_members": []
     },
     "FIS": {
-      "buys": 0,
-      "sells": 0,
-      "buy_members": [],
-      "sell_members": []
-    },
-    "FSS": {
       "buys": 1,
       "sells": 0,
       "buy_members": [
@@ -192,90 +68,21 @@
       ],
       "sell_members": []
     },
-    "GE": {
-      "buys": 0,
-      "sells": 0,
-      "buy_members": [],
-      "sell_members": []
-    },
-    "GLW": {
-      "buys": 0,
-      "sells": 0,
-      "buy_members": [],
-      "sell_members": []
-    },
-    "GS": {
-      "buys": 0,
-      "sells": 0,
-      "buy_members": [],
-      "sell_members": []
-    },
-    "HD": {
-      "buys": 3,
+    "FMAO": {
+      "buys": 1,
       "sells": 0,
       "buy_members": [
-        "David J. Taylor",
-        "Lloyd Doggett"
+        "Robert E. Latta"
       ],
       "sell_members": []
     },
-    "HON": {
+    "IBM": {
       "buys": 0,
       "sells": 0,
       "buy_members": [],
       "sell_members": []
     },
-    "HONA": {
-      "buys": 0,
-      "sells": 0,
-      "buy_members": [],
-      "sell_members": []
-    },
-    "INTU": {
-      "buys": 0,
-      "sells": 0,
-      "buy_members": [],
-      "sell_members": []
-    },
-    "ITT": {
-      "buys": 0,
-      "sells": 0,
-      "buy_members": [],
-      "sell_members": []
-    },
-    "LIN": {
-      "buys": 0,
-      "sells": 0,
-      "buy_members": [],
-      "sell_members": []
-    },
-    "LMT": {
-      "buys": 0,
-      "sells": 0,
-      "buy_members": [],
-      "sell_members": []
-    },
-    "LOW": {
-      "buys": 0,
-      "sells": 0,
-      "buy_members": [],
-      "sell_members": []
-    },
-    "MCD": {
-      "buys": 0,
-      "sells": 0,
-      "buy_members": [],
-      "sell_members": []
-    },
-    "META": {
-      "buys": 2,
-      "sells": 0,
-      "buy_members": [
-        "Maria Elvira Salazar"
-      ],
-      "sell_members": []
-    },
-    "MOG.A": {
+    "LITE": {
       "buys": 1,
       "sells": 0,
       "buy_members": [
@@ -283,186 +90,48 @@
       ],
       "sell_members": []
     },
-    "MPC": {
-      "buys": 0,
+    "LLY": {
+      "buys": 1,
       "sells": 0,
-      "buy_members": [],
+      "buy_members": [
+        "Gilbert Cisneros"
+      ],
       "sell_members": []
     },
-    "MRK": {
-      "buys": 0,
+    "LNT": {
+      "buys": 1,
       "sells": 0,
-      "buy_members": [],
+      "buy_members": [
+        "Gilbert Cisneros"
+      ],
       "sell_members": []
     },
     "MRNA": {
-      "buys": 0,
-      "sells": 0,
-      "buy_members": [],
-      "sell_members": []
-    },
-    "MRVL": {
-      "buys": 0,
-      "sells": 0,
-      "buy_members": [],
-      "sell_members": []
-    },
-    "MSFT": {
-      "buys": 0,
-      "sells": 0,
-      "buy_members": [],
-      "sell_members": []
-    },
-    "MTSI": {
-      "buys": 0,
-      "sells": 0,
-      "buy_members": [],
-      "sell_members": []
-    },
-    "MU": {
-      "buys": 0,
-      "sells": 0,
-      "buy_members": [],
-      "sell_members": []
-    },
-    "NOW": {
-      "buys": 0,
-      "sells": 0,
-      "buy_members": [],
-      "sell_members": []
-    },
-    "NXPI": {
       "buys": 1,
       "sells": 0,
       "buy_members": [
         "Gilbert Cisneros"
       ],
+      "sell_members": []
+    },
+    "NCLH": {
+      "buys": 1,
+      "sells": 0,
+      "buy_members": [
+        "Gilbert Cisneros"
+      ],
+      "sell_members": []
+    },
+    "NVDA": {
+      "buys": 0,
+      "sells": 0,
+      "buy_members": [],
       "sell_members": []
     },
     "O": {
-      "buys": 1,
-      "sells": 0,
-      "buy_members": [
-        "John Boozman"
-      ],
-      "sell_members": []
-    },
-    "OKTA": {
       "buys": 0,
       "sells": 0,
       "buy_members": [],
-      "sell_members": []
-    },
-    "ON": {
-      "buys": 1,
-      "sells": 0,
-      "buy_members": [
-        "Rohit Khanna"
-      ],
-      "sell_members": []
-    },
-    "PODD": {
-      "buys": 0,
-      "sells": 0,
-      "buy_members": [],
-      "sell_members": []
-    },
-    "PTON": {
-      "buys": 0,
-      "sells": 0,
-      "buy_members": [],
-      "sell_members": []
-    },
-    "RH": {
-      "buys": 0,
-      "sells": 0,
-      "buy_members": [],
-      "sell_members": []
-    },
-    "ROK": {
-      "buys": 0,
-      "sells": 0,
-      "buy_members": [],
-      "sell_members": []
-    },
-    "SBUX": {
-      "buys": 0,
-      "sells": 0,
-      "buy_members": [],
-      "sell_members": []
-    },
-    "SNOW": {
-      "buys": 0,
-      "sells": 0,
-      "buy_members": [],
-      "sell_members": []
-    },
-    "SPCX": {
-      "buys": 0,
-      "sells": 0,
-      "buy_members": [],
-      "sell_members": []
-    },
-    "STAG": {
-      "buys": 1,
-      "sells": 0,
-      "buy_members": [
-        "Gilbert Cisneros"
-      ],
-      "sell_members": []
-    },
-    "TSM": {
-      "buys": 1,
-      "sells": 0,
-      "buy_members": [
-        "Gilbert Cisneros"
-      ],
-      "sell_members": []
-    },
-    "TTD": {
-      "buys": 0,
-      "sells": 0,
-      "buy_members": [],
-      "sell_members": []
-    },
-    "UNH": {
-      "buys": 0,
-      "sells": 0,
-      "buy_members": [],
-      "sell_members": []
-    },
-    "UPST": {
-      "buys": 0,
-      "sells": 0,
-      "buy_members": [],
-      "sell_members": []
-    },
-    "URI": {
-      "buys": 0,
-      "sells": 0,
-      "buy_members": [],
-      "sell_members": []
-    },
-    "VZ": {
-      "buys": 1,
-      "sells": 0,
-      "buy_members": [
-        "Gilbert Cisneros"
-      ],
-      "sell_members": []
-    },
-    "WDC": {
-      "buys": 0,
-      "sells": 0,
-      "buy_members": [],
-      "sell_members": []
-    },
-    "ZTS": {
-      "buys": 1,
-      "sells": 0,
-      "buy_members": [
-        "Gilbert Cisneros"
-      ],
       "sell_members": []
     }
   },
