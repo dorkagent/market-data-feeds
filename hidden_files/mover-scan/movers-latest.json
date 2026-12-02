@@ -1,174 +1,177 @@
 {
- "generated_at": "2026-12-01T00:11:15.981896+00:00",
+ "generated_at": "2026-12-02T09:13:37.323590+00:00",
  "universe": "US-listed, price >= $5, |move| >= 3% (premarket: no volume filter)",
  "top_movers": [
   {
    "symbol": "ANT",
-   "pct_change": 11.0,
-   "price": 91.88,
-   "market_cap": "1,214,620,732,319",
+   "pct_change": 15.9,
+   "price": 106.45,
+   "market_cap": "1,407,230,920,280",
    "direction": "up"
   },
   {
-   "symbol": "MU",
-   "pct_change": 7.6,
-   "price": 646.95,
-   "market_cap": "732,831,938,378",
+   "symbol": "PANW",
+   "pct_change": 10.1,
+   "price": 403.96,
+   "market_cap": "331,651,160,000",
+   "direction": "up"
+  },
+  {
+   "symbol": "CRWD",
+   "pct_change": 8.3,
+   "price": 235.24,
+   "market_cap": "242,437,525,600",
+   "direction": "up"
+  },
+  {
+   "symbol": "GOOGL",
+   "pct_change": 7.3,
+   "price": 295.16,
+   "market_cap": "3,628,697,040,000",
+   "direction": "up"
+  },
+  {
+   "symbol": "GOOG",
+   "pct_change": 7.1,
+   "price": 291.78,
+   "market_cap": "3,587,143,320,000",
    "direction": "up"
   },
   {
    "symbol": "SKHY",
-   "pct_change": 7.5,
-   "price": 119.5,
-   "market_cap": "870,994,272,500",
+   "pct_change": 6.7,
+   "price": 127.46,
+   "market_cap": "929,011,966,300",
    "direction": "up"
   },
   {
-   "symbol": "ANET",
+   "symbol": "MU",
    "pct_change": 6.7,
-   "price": 174.96,
-   "market_cap": "221,044,872,532",
+   "price": 690.46,
+   "market_cap": "782,117,845,541",
    "direction": "up"
   },
   {
-   "symbol": "DELL",
-   "pct_change": 6.7,
-   "price": 316.96,
-   "market_cap": "201,527,209,240",
+   "symbol": "APH",
+   "pct_change": 5.5,
+   "price": 79.25,
+   "market_cap": "195,688,949,149",
+   "direction": "up"
+  },
+  {
+   "symbol": "GEV",
+   "pct_change": 5.4,
+   "price": 775.05,
+   "market_cap": "205,137,960,003",
+   "direction": "up"
+  },
+  {
+   "symbol": "GOOGM",
+   "pct_change": 5.1,
+   "price": 42.9,
+   "market_cap": "527,412,600,000",
+   "direction": "up"
+  },
+  {
+   "symbol": "GOOGN",
+   "pct_change": 4.9,
+   "price": 42.84,
+   "market_cap": "526,674,960,000",
    "direction": "up"
   },
   {
    "symbol": "QCOM",
-   "pct_change": 6.3,
-   "price": 179.27,
-   "market_cap": "191,818,900,000",
+   "pct_change": -4.8,
+   "price": 170.73,
+   "market_cap": "182,681,100,000",
+   "direction": "down"
+  },
+  {
+   "symbol": "ANET",
+   "pct_change": 4.2,
+   "price": 182.05,
+   "market_cap": "230,002,395,087",
    "direction": "up"
   },
   {
-   "symbol": "SHOP",
-   "pct_change": 6.3,
-   "price": 141.78,
-   "market_cap": "182,403,091,003",
-   "direction": "up"
-  },
-  {
-   "symbol": "ARM",
-   "pct_change": 6.2,
-   "price": 171.57,
-   "market_cap": "182,559,959,586",
-   "direction": "up"
-  },
-  {
-   "symbol": "INTC",
-   "pct_change": 5.4,
-   "price": 57.4,
-   "market_cap": "305,081,000,000",
-   "direction": "up"
-  },
-  {
-   "symbol": "TSLA",
-   "pct_change": 5.2,
-   "price": 400.0,
-   "market_cap": "1,581,103,178,400",
-   "direction": "up"
-  },
-  {
-   "symbol": "PLTR",
-   "pct_change": 5.2,
-   "price": 172.17,
-   "market_cap": "414,843,180,099",
-   "direction": "up"
-  },
-  {
-   "symbol": "SAN",
-   "pct_change": 5.1,
-   "price": 11.91,
-   "market_cap": "172,393,777,461",
+   "symbol": "AVGO",
+   "pct_change": 3.8,
+   "price": 324.3,
+   "market_cap": "1,548,088,165,220",
    "direction": "up"
   },
   {
    "symbol": "KLAC",
-   "pct_change": 5.0,
-   "price": 140.86,
-   "market_cap": "183,535,288,594",
+   "pct_change": 3.6,
+   "price": 145.97,
+   "market_cap": "190,193,426,637",
+   "direction": "up"
+  },
+  {
+   "symbol": "DELL",
+   "pct_change": 3.5,
+   "price": 328.21,
+   "market_cap": "208,680,102,678",
+   "direction": "up"
+  },
+  {
+   "symbol": "SHOP",
+   "pct_change": -3.5,
+   "price": 136.86,
+   "market_cap": "176,073,402,699",
+   "direction": "down"
+  },
+  {
+   "symbol": "TSLA",
+   "pct_change": 3.4,
+   "price": 413.73,
+   "market_cap": "1,635,374,544,999",
+   "direction": "up"
+  },
+  {
+   "symbol": "TSM",
+   "pct_change": 3.3,
+   "price": 365.01,
+   "market_cap": "1,893,126,155,009",
    "direction": "up"
   },
   {
    "symbol": "SPCX",
-   "pct_change": 4.8,
-   "price": 133.59,
-   "market_cap": "1,814,294,300,885",
-   "direction": "up"
-  },
-  {
-   "symbol": "AMD",
-   "pct_change": 4.6,
-   "price": 424.54,
-   "market_cap": "703,173,035,271",
-   "direction": "up"
-  },
-  {
-   "symbol": "TXN",
-   "pct_change": 4.3,
-   "price": 281.85,
-   "market_cap": "257,546,163,565",
-   "direction": "up"
-  },
-  {
-   "symbol": "LRCX",
-   "pct_change": 4.2,
-   "price": 192.69,
-   "market_cap": "240,702,759,990",
-   "direction": "up"
-  },
-  {
-   "symbol": "BHP",
-   "pct_change": 4.2,
-   "price": 73.74,
-   "market_cap": "187,453,805,457",
-   "direction": "up"
-  },
-  {
-   "symbol": "BABA",
-   "pct_change": 4.1,
-   "price": 89.78,
-   "market_cap": "217,490,794,696",
-   "direction": "up"
-  },
-  {
-   "symbol": "AMZN",
-   "pct_change": 4.0,
-   "price": 254.12,
-   "market_cap": "2,747,834,706,321",
+   "pct_change": 3.2,
+   "price": 137.92,
+   "market_cap": "1,873,100,306,745",
    "direction": "up"
   }
  ],
  "setup_routing": {
   "setup_a_candidates": [
    "ANT",
-   "MU",
+   "PANW",
+   "CRWD",
+   "GOOGL",
+   "GOOG",
    "SKHY",
-   "ANET",
-   "DELL",
-   "QCOM",
-   "SHOP",
-   "ARM",
-   "INTC",
-   "TSLA"
+   "MU",
+   "APH",
+   "GEV",
+   "GOOGM"
   ],
   "setup_b_candidates": [
    "ANT",
-   "MU",
+   "PANW",
+   "CRWD",
+   "GOOGL",
+   "GOOG",
    "SKHY",
-   "ANET",
-   "DELL",
-   "QCOM",
-   "SHOP",
-   "ARM",
-   "INTC",
-   "TSLA"
+   "MU",
+   "APH",
+   "GEV",
+   "GOOGM"
   ],
-  "setup_c_candidates": []
+  "setup_c_candidates": [
+   "QCOM",
+   "SHOP"
+  ]
  },
  "count": 20
 }
