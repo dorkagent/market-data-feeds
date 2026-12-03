@@ -1,8 +1,8 @@
 {
  "subreddit": "thetagang",
- "generated_at": "2026-12-02T11:00:24.060295+00:00",
+ "generated_at": "2026-12-03T15:09:37.249427+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-09-25T14:10:58+00:00",
+ "window_start": "2026-09-26T00:53:27+00:00",
  "top_tickers": [
   {
    "ticker": "USD",
@@ -52,6 +52,27 @@
    "bull": 1,
    "bear": 2,
    "engagement": 198
+  },
+  {
+   "ticker": "CRM",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 2
+  },
+  {
+   "ticker": "AMC",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 2
+  },
+  {
+   "ticker": "SNOW",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 2
   },
   {
    "ticker": "MSTR",
@@ -117,28 +138,7 @@
    "engagement": 34
   },
   {
-   "ticker": "NVTS",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 1,
-   "engagement": 12
-  },
-  {
-   "ticker": "ROBN",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 1,
-   "engagement": 12
-  },
-  {
-   "ticker": "AMZN",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 1,
-   "engagement": 12
-  },
-  {
-   "ticker": "SPCH",
+   "ticker": "VST",
    "mentions": 1,
    "bull": 1,
    "bear": 1,
@@ -161,18 +161,18 @@
    "url": "https://www.reddit.com/r/thetagang/comments/1xjxe4x/"
   },
   {
+   "title": "Even the greatest call option has an expiration date",
+   "score": 855,
+   "num_comments": 26,
+   "created_utc": 1796169456,
+   "url": "https://www.reddit.com/r/thetagang/comments/1yajakx/"
+  },
+  {
    "title": "When market goes so low that rolling down no longer works.",
    "score": 389,
    "num_comments": 121,
    "created_utc": 1795032173,
    "url": "https://www.reddit.com/r/thetagang/comments/1xzp8w1/"
-  },
-  {
-   "title": "Even the greatest call option has an expiration date",
-   "score": 378,
-   "num_comments": 16,
-   "created_utc": 1796169456,
-   "url": "https://www.reddit.com/r/thetagang/comments/1yajakx/"
   },
   {
    "title": "Never put all your eggs in one basket",

@@ -1,15 +1,22 @@
 {
  "subreddit": "investing",
- "generated_at": "2026-12-02T10:59:40.636606+00:00",
+ "generated_at": "2026-12-03T15:08:34.497757+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-11-16T09:00:25+00:00",
+ "window_start": "2026-11-17T14:29:00+00:00",
  "top_tickers": [
   {
    "ticker": "NVDA",
-   "mentions": 6,
+   "mentions": 4,
    "bull": 1,
    "bear": 0,
-   "engagement": 39
+   "engagement": 34
+  },
+  {
+   "ticker": "GGGOF",
+   "mentions": 2,
+   "bull": 1,
+   "bear": 0,
+   "engagement": 5
   },
   {
    "ticker": "QQQ",
@@ -23,7 +30,7 @@
    "mentions": 2,
    "bull": 0,
    "bear": 1,
-   "engagement": 39
+   "engagement": 42
   },
   {
    "ticker": "ANT",
@@ -33,11 +40,18 @@
    "engagement": 54
   },
   {
+   "ticker": "BTC",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 1
+  },
+  {
    "ticker": "NDA",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
-   "engagement": 23
+   "engagement": 26
   },
   {
    "ticker": "UTHR",
@@ -54,14 +68,14 @@
    "engagement": 5
   },
   {
-   "ticker": "MSFT",
+   "ticker": "AMAT",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
    "engagement": 5
   },
   {
-   "ticker": "AMAT",
+   "ticker": "MSFT",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
@@ -120,8 +134,8 @@
   },
   {
    "title": "Warren Buffett has passed away at the age of 96.",
-   "score": 2957,
-   "num_comments": 364,
+   "score": 3036,
+   "num_comments": 379,
    "created_utc": 1796166559,
    "url": "https://www.reddit.com/r/investing/comments/1yai6p7/"
   },
@@ -147,11 +161,11 @@
    "url": "https://www.reddit.com/r/investing/comments/1y1su5g/"
   },
   {
-   "title": "Former SEC chair Gary Gensler warns AI bubble is likely to cause recession before 2028 election",
-   "score": 652,
-   "num_comments": 183,
-   "created_utc": 1794847576,
-   "url": "https://www.reddit.com/r/investing/comments/1xxuagk/"
+   "title": "Thank you, Warren Buffett.",
+   "score": 699,
+   "num_comments": 74,
+   "created_utc": 1796181217,
+   "url": "https://www.reddit.com/r/investing/comments/1yanl80/"
   },
   {
    "title": "Ed Zitron, who called the bubble very vocally with detailed analysis, is now speaking on CNBC with further concerns after hours",
@@ -169,8 +183,8 @@
   },
   {
    "title": "Nasdaq-100 has in the premarket now erased the bounce from returning Nvidia CEO Jensen. -WSJ",
-   "score": 532,
-   "num_comments": 149,
+   "score": 536,
+   "num_comments": 147,
    "created_utc": 1795609201,
    "url": "https://www.reddit.com/r/investing/comments/1y55zm3/"
   },

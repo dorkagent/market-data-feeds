@@ -1,8 +1,8 @@
 {
  "subreddit": "StockMarket",
- "generated_at": "2026-12-02T10:59:53.222204+00:00",
+ "generated_at": "2026-12-03T15:09:12.494473+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-11-06T06:44:23+00:00",
+ "window_start": "2026-11-09T08:43:41+00:00",
  "top_tickers": [
   {
    "ticker": "NVDA",
@@ -19,18 +19,18 @@
    "engagement": 19
   },
   {
+   "ticker": "GOAI",
+   "mentions": 3,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 3
+  },
+  {
    "ticker": "QQQ",
    "mentions": 3,
    "bull": 0,
    "bear": 1,
-   "engagement": 4
-  },
-  {
-   "ticker": "GOAI",
-   "mentions": 2,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 2
+   "engagement": 3
   },
   {
    "ticker": "MSFT",
@@ -82,14 +82,14 @@
    "engagement": 6
   },
   {
-   "ticker": "COST",
+   "ticker": "WMT",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
    "engagement": 6
   },
   {
-   "ticker": "WMT",
+   "ticker": "COST",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
@@ -133,6 +133,13 @@
  ],
  "top_posts": [
   {
+   "title": "\u270c\ufe0f",
+   "score": 6288,
+   "num_comments": 52,
+   "created_utc": 1796224865,
+   "url": "https://www.reddit.com/r/StockMarket/comments/1yb1bkp/"
+  },
+  {
    "title": "Nvidia stock fell 12% because of election and another 10% because of erection",
    "score": 5947,
    "num_comments": 173,
@@ -175,6 +182,13 @@
    "url": "https://www.reddit.com/r/StockMarket/comments/1y1jspj/"
   },
   {
+   "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
+   "score": 3541,
+   "num_comments": 316,
+   "created_utc": 1796166236,
+   "url": "https://www.reddit.com/r/StockMarket/comments/1yai20n/"
+  },
+  {
    "title": "Nvidia deliberately kept GPU prices high through circular financing deals, report claims",
    "score": 3526,
    "num_comments": 211,
@@ -187,20 +201,6 @@
    "num_comments": 650,
    "created_utc": 1795451764,
    "url": "https://www.reddit.com/r/StockMarket/comments/1y3mxrf/"
-  },
-  {
-   "title": "4 all the new ones: Trading in a nutshell",
-   "score": 2991,
-   "num_comments": 111,
-   "created_utc": 1793947463,
-   "url": "https://www.reddit.com/r/StockMarket/comments/1xp64cy/"
-  },
-  {
-   "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
-   "score": 2956,
-   "num_comments": 297,
-   "created_utc": 1796166236,
-   "url": "https://www.reddit.com/r/StockMarket/comments/1yai20n/"
   },
   {
    "title": "It\u2019s only the first day, and already so many stocks have crashed. What a bloodbath.",
@@ -224,11 +224,11 @@
    "url": "https://www.reddit.com/r/StockMarket/comments/1xs09zz/"
   },
   {
-   "title": "Did he have sex with the girl in the bottom-left corner?",
-   "score": 2282,
-   "num_comments": 663,
-   "created_utc": 1794181721,
-   "url": "https://www.reddit.com/r/StockMarket/comments/1xrcr1u/"
+   "title": "Warren Buffett's warning to the world in final interview before death at age 96",
+   "score": 2276,
+   "num_comments": 276,
+   "created_utc": 1796168208,
+   "url": "https://www.reddit.com/r/StockMarket/comments/1yaitsi/"
   },
   {
    "title": "Nvidia CEO Jensen Huang resigns: Live updates",

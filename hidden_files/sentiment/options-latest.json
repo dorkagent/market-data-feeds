@@ -1,15 +1,15 @@
 {
  "subreddit": "options",
- "generated_at": "2026-12-02T11:00:31.275434+00:00",
+ "generated_at": "2026-12-03T15:09:47.885076+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-10-26T05:45:11+00:00",
+ "window_start": "2026-10-26T15:50:28+00:00",
  "top_tickers": [
   {
    "ticker": "SPY",
-   "mentions": 19,
+   "mentions": 20,
    "bull": 13,
-   "bear": 13,
-   "engagement": 839
+   "bear": 14,
+   "engagement": 961
   },
   {
    "ticker": "NVDA",
@@ -23,7 +23,7 @@
    "mentions": 4,
    "bull": 2,
    "bear": 2,
-   "engagement": 30
+   "engagement": 33
   },
   {
    "ticker": "TSLA",
@@ -37,7 +37,7 @@
    "mentions": 3,
    "bull": 1,
    "bear": 1,
-   "engagement": 14
+   "engagement": 13
   },
   {
    "ticker": "ANT",
@@ -61,14 +61,14 @@
    "engagement": 339
   },
   {
-   "ticker": "MDB",
+   "ticker": "CRM",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
    "engagement": 2
   },
   {
-   "ticker": "CRM",
+   "ticker": "OKTA",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
@@ -82,7 +82,7 @@
    "engagement": 2
   },
   {
-   "ticker": "OKTA",
+   "ticker": "MDB",
    "mentions": 1,
    "bull": 0,
    "bear": 0,

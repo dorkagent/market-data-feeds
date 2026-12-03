@@ -1,15 +1,15 @@
 {
  "subreddit": "stocks",
- "generated_at": "2026-12-02T10:59:47.258628+00:00",
+ "generated_at": "2026-12-03T15:08:48.330519+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-11-23T16:04:40+00:00",
+ "window_start": "2026-11-24T08:57:48+00:00",
  "top_tickers": [
   {
    "ticker": "NVDA",
-   "mentions": 17,
+   "mentions": 14,
    "bull": 5,
-   "bear": 3,
-   "engagement": 4507
+   "bear": 2,
+   "engagement": 4546
   },
   {
    "ticker": "TSLA",
@@ -54,11 +54,25 @@
    "engagement": 8563
   },
   {
-   "ticker": "DJT",
-   "mentions": 2,
+   "ticker": "BBW",
+   "mentions": 1,
    "bull": 1,
    "bear": 0,
-   "engagement": 4
+   "engagement": 1
+  },
+  {
+   "ticker": "CELH",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 236
+  },
+  {
+   "ticker": "AVGO",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 1
   },
   {
    "ticker": "NLST",
@@ -72,7 +86,7 @@
    "mentions": 1,
    "bull": 1,
    "bear": 0,
-   "engagement": 29
+   "engagement": 64
   },
   {
    "ticker": "MU",
@@ -100,7 +114,7 @@
    "mentions": 1,
    "bull": 0,
    "bear": 0,
-   "engagement": 920
+   "engagement": 1073
   },
   {
    "ticker": "MOD",
@@ -129,20 +143,6 @@
    "bull": 0,
    "bear": 0,
    "engagement": 1
-  },
-  {
-   "ticker": "IESC",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 42
-  },
-  {
-   "ticker": "APH",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 42
   }
  ],
  "top_posts": [
@@ -152,6 +152,13 @@
    "num_comments": 651,
    "created_utc": 1795544889,
    "url": "https://www.reddit.com/r/stocks/comments/1y4kt7q/"
+  },
+  {
+   "title": "Senator Bernie Sanders will declare AI a national emergency on the Senate floor. He'll call for an immediate pause on advanced AI",
+   "score": 5461,
+   "num_comments": 1227,
+   "created_utc": 1796223907,
+   "url": "https://www.reddit.com/r/stocks/comments/1yb0wt2/"
   },
   {
    "title": "US stock markets will start trading 23 hours a day, 5 days a week, from December 6.",
@@ -190,8 +197,8 @@
   },
   {
    "title": "S&P warns Nvidia's board may be compromised, puts chipmaker's rating on downgrade watch",
-   "score": 1339,
-   "num_comments": 231,
+   "score": 1368,
+   "num_comments": 235,
    "created_utc": 1795657155,
    "url": "https://www.reddit.com/r/stocks/comments/1y5op88/"
   },
@@ -225,31 +232,24 @@
   },
   {
    "title": "US announces new tariffs of up to 20% on China, the EU, and 12 other nations",
-   "score": 976,
-   "num_comments": 466,
+   "score": 987,
+   "num_comments": 480,
    "created_utc": 1795619018,
    "url": "https://www.reddit.com/r/stocks/comments/1y59jnm/"
   },
   {
    "title": "Berkshire Hathaway Announces the Passing of Warren E. Buffett, its Chairman Emeritus",
-   "score": 892,
+   "score": 909,
    "num_comments": 80,
    "created_utc": 1796167172,
    "url": "https://www.reddit.com/r/stocks/comments/1yaif9k/"
   },
   {
-   "title": "Is this what they mean by a free market?",
-   "score": 835,
-   "num_comments": 223,
-   "created_utc": 1795458017,
-   "url": "https://www.reddit.com/r/stocks/comments/1y3ps1r/"
-  },
-  {
-   "title": "Trump tells CNBC \u2018I convinced\u2019 Nvidia board to reinstate Jensen Huang",
-   "score": 782,
-   "num_comments": 272,
-   "created_utc": 1795449981,
-   "url": "https://www.reddit.com/r/stocks/comments/1y3m63u/"
+   "title": "Coding Gets Cheaper as Amazon ($AMZN) Enters the AI Race With an Open-Weight Model Up to 85% Cheaper Than Claude Opus 5.5",
+   "score": 852,
+   "num_comments": 221,
+   "created_utc": 1796149372,
+   "url": "https://www.reddit.com/r/stocks/comments/1yaav3x/"
   }
  ]
 }

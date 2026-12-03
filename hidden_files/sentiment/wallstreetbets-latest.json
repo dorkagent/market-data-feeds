@@ -1,255 +1,206 @@
 {
  "subreddit": "wallstreetbets",
- "generated_at": "2026-12-02T10:59:32.829087+00:00",
+ "generated_at": "2026-12-03T15:08:27.632717+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-11-30T12:23:48+00:00",
+ "window_start": "2026-12-01T23:13:03+00:00",
  "top_tickers": [
   {
-   "ticker": "NVDA",
-   "mentions": 5,
-   "bull": 1,
-   "bear": 1,
-   "engagement": 470
-  },
-  {
    "ticker": "TSLA",
-   "mentions": 4,
+   "mentions": 5,
    "bull": 0,
    "bear": 0,
-   "engagement": 22
+   "engagement": 5
   },
   {
-   "ticker": "HOOD",
+   "ticker": "BTC",
    "mentions": 3,
    "bull": 1,
-   "bear": 1,
-   "engagement": 817
+   "bear": 0,
+   "engagement": 236
   },
   {
-   "ticker": "ANT",
+   "ticker": "NVDA",
    "mentions": 2,
    "bull": 0,
    "bear": 0,
-   "engagement": 3
+   "engagement": 922
   },
   {
-   "ticker": "MSTR",
-   "mentions": 2,
+   "ticker": "LAES",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 1
+  },
+  {
+   "ticker": "WOLF",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 1
+  },
+  {
+   "ticker": "ASPI",
+   "mentions": 1,
    "bull": 1,
    "bear": 1,
    "engagement": 2
   },
   {
-   "ticker": "NFLX",
+   "ticker": "BBBYQ",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
    "engagement": 1
   },
   {
-   "ticker": "DJT",
+   "ticker": "RDDT",
    "mentions": 1,
    "bull": 1,
-   "bear": 1,
-   "engagement": 61
+   "bear": 0,
+   "engagement": 2
   },
   {
-   "ticker": "NKTR",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 1,
-   "engagement": 353
-  },
-  {
-   "ticker": "BWEN",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 1,
-   "engagement": 353
-  },
-  {
-   "ticker": "SMRT",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 1,
-   "engagement": 353
-  },
-  {
-   "ticker": "CBRS",
+   "ticker": "QQQ",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
    "engagement": 1
   },
   {
-   "ticker": "MRVL",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 1
-  },
-  {
-   "ticker": "AMZN",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 13
-  },
-  {
-   "ticker": "SHAZ",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 1
-  },
-  {
-   "ticker": "COIN",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 1,
-   "engagement": 19
-  },
-  {
-   "ticker": "AAPL",
+   "ticker": "OPEN",
    "mentions": 1,
    "bull": 0,
    "bear": 1,
    "engagement": 1
   },
   {
-   "ticker": "AMC",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 11
-  },
-  {
-   "ticker": "BTC",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 1
-  },
-  {
-   "ticker": "AMTM",
+   "ticker": "JACK",
    "mentions": 1,
    "bull": 1,
-   "bear": 0,
-   "engagement": 1
+   "bear": 1,
+   "engagement": 2
   },
   {
-   "ticker": "BE",
+   "ticker": "SPY",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
-   "engagement": 245
+   "engagement": 7
+  },
+  {
+   "ticker": "BRK",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 1
   }
  ],
  "top_posts": [
   {
-   "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
-   "score": 60387,
-   "num_comments": 5136,
-   "created_utc": 1796166160,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1yai0xz/"
-  },
-  {
-   "title": "Rest in Peace to a Legend",
-   "score": 19711,
-   "num_comments": 364,
-   "created_utc": 1796166470,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1yai5cm/"
-  },
-  {
    "title": "\"You wanna see it? Most women do. You're not unusual\" - Warren Buffet",
-   "score": 9941,
-   "num_comments": 272,
+   "score": 23575,
+   "num_comments": 624,
    "created_utc": 1796181578,
    "url": "https://www.reddit.com/r/wallstreetbets/comments/1yanpt6/"
   },
   {
-   "title": "Nvidia is considering replacing of board members after the Jensen Huang Drama",
-   "score": 9642,
-   "num_comments": 684,
-   "created_utc": 1796059729,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1y9e47d/"
-  },
-  {
-   "title": "McDonald's has just lost its biggest customer",
-   "score": 6830,
-   "num_comments": 375,
-   "created_utc": 1796175046,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1yalf8e/"
+   "title": "Buffett\u2019s morning commute routine. Pass by McDonald\u2019s and pick a breakfast sandwhich based on how the market opened. RIP GOAT.",
+   "score": 17514,
+   "num_comments": 1941,
+   "created_utc": 1796223366,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1yb0oco/"
   },
   {
    "title": "Farewell",
-   "score": 6662,
-   "num_comments": 86,
+   "score": 17234,
+   "num_comments": 137,
    "created_utc": 1796175518,
    "url": "https://www.reddit.com/r/wallstreetbets/comments/1yall4l/"
   },
   {
+   "title": "McDonald's has just lost its biggest customer",
+   "score": 15686,
+   "num_comments": 657,
+   "created_utc": 1796175046,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1yalf8e/"
+  },
+  {
+   "title": "The last words of wisdom",
+   "score": 12909,
+   "num_comments": 354,
+   "created_utc": 1796167438,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1yaij33/"
+  },
+  {
    "title": "We Lost A Real Today",
-   "score": 5230,
-   "num_comments": 99,
+   "score": 9620,
+   "num_comments": 123,
    "created_utc": 1796168943,
    "url": "https://www.reddit.com/r/wallstreetbets/comments/1yaj3m6/"
   },
   {
-   "title": "Jensen Huang Says He Didn\u2019t Give Sensitive Nvidia Information to Alice Huang",
-   "score": 4323,
-   "num_comments": 796,
-   "created_utc": 1796134786,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1ya4hzl/"
-  },
-  {
-   "title": "Morgan Stanley says buy US stocks now, as the Fed won't hike rates as much as expected.\"We believe the next leg of the bull market is begin\"",
-   "score": 4283,
-   "num_comments": 527,
-   "created_utc": 1796074643,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1y9kohb/"
+   "title": "It ends with me.",
+   "score": 7453,
+   "num_comments": 95,
+   "created_utc": 1796206451,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1yauzmp/"
   },
   {
    "title": "Heaven ain't ready for these 2",
-   "score": 3869,
-   "num_comments": 160,
+   "score": 6645,
+   "num_comments": 251,
    "created_utc": 1796166998,
    "url": "https://www.reddit.com/r/wallstreetbets/comments/1yaict2/"
   },
   {
-   "title": "RIP Legend. Warren Buffet 1930-2026",
-   "score": 2868,
-   "num_comments": 110,
-   "created_utc": 1796167941,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1yaipym/"
+   "title": "Greatest of all time!",
+   "score": 5775,
+   "num_comments": 92,
+   "created_utc": 1796215760,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1yaxql0/"
   },
   {
-   "title": "Anthropic says it has cracked form of advanced data protection encryption",
-   "score": 2618,
-   "num_comments": 397,
-   "created_utc": 1796085813,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1y9p3r7/"
+   "title": "The Actual Current Website to Berkshire Hathaway",
+   "score": 5438,
+   "num_comments": 326,
+   "created_utc": 1796179084,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1yamudh/"
   },
   {
    "title": "RIP Warren \ud83d\ude4f",
-   "score": 2452,
-   "num_comments": 116,
+   "score": 4637,
+   "num_comments": 167,
    "created_utc": 1796167233,
    "url": "https://www.reddit.com/r/wallstreetbets/comments/1yaig5u/"
   },
   {
-   "title": "NVIDIA and Partners to Deploy 200,000 GPUs in Israel through 2030",
-   "score": 2326,
-   "num_comments": 605,
-   "created_utc": 1796058693,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1y9dnei/"
+   "title": "RIP Legend. Warren Buffet 1930-2026",
+   "score": 4206,
+   "num_comments": 124,
+   "created_utc": 1796167941,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1yaipym/"
   },
   {
-   "title": "The Actual Current Website to Berkshire Hathaway",
-   "score": 2158,
-   "num_comments": 184,
-   "created_utc": 1796179084,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1yamudh/"
+   "title": "The man, the myth and the legend! RIP",
+   "score": 3887,
+   "num_comments": 68,
+   "created_utc": 1796184783,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1yaosne/"
+  },
+  {
+   "title": "Goodbye to the one boomer we all loved.",
+   "score": 3814,
+   "num_comments": 87,
+   "created_utc": 1796167127,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1yaiena/"
+  },
+  {
+   "title": "\u201cI can buy anything I want, basically, but I can\u2019t buy time.\u201d \ufffc",
+   "score": 3423,
+   "num_comments": 288,
+   "created_utc": 1796169976,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1yajjqs/"
   }
  ]
 }
