@@ -1,101 +1,101 @@
 {
-  "fetched_at_utc": "2026-12-02T11:02:35+00:00",
+  "fetched_at_utc": "2026-12-03T15:10:56+00:00",
   "status": "ok",
   "note": "Context layer - informs, never triggers trades alone. Answers 'is the rally broad or narrow?' for the premarket scan.",
   "breadth": {
-    "advancers": 6,
-    "decliners": 5,
-    "avg_chg_1d_pct": 0.54,
+    "advancers": 5,
+    "decliners": 6,
+    "avg_chg_1d_pct": -0.26,
     "read": "mixed / narrow"
   },
   "ranking": [
     {
+      "symbol": "XLB",
+      "name": "Materials",
+      "price": 52.22,
+      "chg_1d_pct": 1.29,
+      "mom_5d_pct": 1.98,
+      "quote_time_utc": "2026-12-03T15:10:56+00:00"
+    },
+    {
       "symbol": "XLK",
       "name": "Technology",
-      "price": 165.54,
-      "chg_1d_pct": 2.28,
-      "mom_5d_pct": 1.95,
-      "quote_time_utc": "2026-12-01T21:00:00+00:00"
+      "price": 164.96,
+      "chg_1d_pct": 0.54,
+      "mom_5d_pct": 5.89,
+      "quote_time_utc": "2026-12-03T15:10:56+00:00"
     },
     {
       "symbol": "XLI",
       "name": "Industrials",
-      "price": 170.02,
-      "chg_1d_pct": 1.84,
-      "mom_5d_pct": 4.65,
-      "quote_time_utc": "2026-12-01T21:00:00+00:00"
-    },
-    {
-      "symbol": "XLC",
-      "name": "Communication Services",
-      "price": 110.89,
-      "chg_1d_pct": 1.49,
-      "mom_5d_pct": 7.04,
-      "quote_time_utc": "2026-12-01T21:00:00+00:00"
-    },
-    {
-      "symbol": "XLE",
-      "name": "Energy",
-      "price": 63.09,
-      "chg_1d_pct": 1.4,
-      "mom_5d_pct": 5.38,
-      "quote_time_utc": "2026-12-01T21:00:00+00:00"
-    },
-    {
-      "symbol": "XLY",
-      "name": "Consumer Discretionary",
-      "price": 121.41,
-      "chg_1d_pct": 0.93,
-      "mom_5d_pct": 3.83,
-      "quote_time_utc": "2026-12-01T21:00:00+00:00"
+      "price": 171.73,
+      "chg_1d_pct": 0.5,
+      "mom_5d_pct": 5.39,
+      "quote_time_utc": "2026-12-03T15:10:50+00:00"
     },
     {
       "symbol": "XLU",
       "name": "Utilities",
-      "price": 43.89,
-      "chg_1d_pct": 0.76,
-      "mom_5d_pct": 1.32,
-      "quote_time_utc": "2026-12-01T21:00:00+00:00"
-    },
-    {
-      "symbol": "XLF",
-      "name": "Financials",
-      "price": 56.84,
-      "chg_1d_pct": -0.05,
-      "mom_5d_pct": 2.14,
-      "quote_time_utc": "2026-12-01T21:00:00+00:00"
-    },
-    {
-      "symbol": "XLB",
-      "name": "Materials",
-      "price": 51.7,
-      "chg_1d_pct": -0.27,
-      "mom_5d_pct": 3.61,
-      "quote_time_utc": "2026-12-01T21:00:00+00:00"
+      "price": 44.65,
+      "chg_1d_pct": 0.34,
+      "mom_5d_pct": 2.38,
+      "quote_time_utc": "2026-12-03T15:10:56+00:00"
     },
     {
       "symbol": "XLRE",
       "name": "Real Estate",
-      "price": 43.56,
-      "chg_1d_pct": -0.3,
-      "mom_5d_pct": 1.54,
-      "quote_time_utc": "2026-12-01T21:00:00+00:00"
+      "price": 43.87,
+      "chg_1d_pct": 0.18,
+      "mom_5d_pct": 0.02,
+      "quote_time_utc": "2026-12-03T15:10:32+00:00"
     },
     {
       "symbol": "XLP",
       "name": "Consumer Staples",
-      "price": 90.52,
-      "chg_1d_pct": -0.76,
-      "mom_5d_pct": 0.15,
-      "quote_time_utc": "2026-12-01T21:00:00+00:00"
+      "price": 91.46,
+      "chg_1d_pct": -0.23,
+      "mom_5d_pct": -0.91,
+      "quote_time_utc": "2026-12-03T15:10:54+00:00"
     },
     {
       "symbol": "XLV",
       "name": "Health Care",
-      "price": 180.79,
-      "chg_1d_pct": -1.37,
-      "mom_5d_pct": 0.76,
-      "quote_time_utc": "2026-12-01T21:00:00+00:00"
+      "price": 182.77,
+      "chg_1d_pct": -0.58,
+      "mom_5d_pct": -0.49,
+      "quote_time_utc": "2026-12-03T15:10:54+00:00"
+    },
+    {
+      "symbol": "XLE",
+      "name": "Energy",
+      "price": 63.15,
+      "chg_1d_pct": -0.77,
+      "mom_5d_pct": 3.69,
+      "quote_time_utc": "2026-12-03T15:10:52+00:00"
+    },
+    {
+      "symbol": "XLY",
+      "name": "Consumer Discretionary",
+      "price": 120.35,
+      "chg_1d_pct": -0.83,
+      "mom_5d_pct": 2.43,
+      "quote_time_utc": "2026-12-03T15:10:55+00:00"
+    },
+    {
+      "symbol": "XLF",
+      "name": "Financials",
+      "price": 56.38,
+      "chg_1d_pct": -1.46,
+      "mom_5d_pct": -0.24,
+      "quote_time_utc": "2026-12-03T15:10:51+00:00"
+    },
+    {
+      "symbol": "XLC",
+      "name": "Communication Services",
+      "price": 108.55,
+      "chg_1d_pct": -1.83,
+      "mom_5d_pct": 3.01,
+      "quote_time_utc": "2026-12-03T15:10:55+00:00"
     }
   ]
 }
