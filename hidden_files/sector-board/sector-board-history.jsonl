@@ -38,3 +38,4 @@
 {"t": "2026-12-01T02:48:46+00:00", "status": "ok", "breadth": {"advancers": 5, "decliners": 6, "avg_chg_1d_pct": 0.01, "read": "mixed / narrow"}, "top3": ["XLC", "XLK", "XLE"], "bottom3": ["XLB", "XLRE", "XLP"]}
 {"t": "2026-12-02T11:02:35+00:00", "status": "ok", "breadth": {"advancers": 6, "decliners": 5, "avg_chg_1d_pct": 0.54, "read": "mixed / narrow"}, "top3": ["XLK", "XLI", "XLC"], "bottom3": ["XLRE", "XLP", "XLV"]}
 {"t": "2026-12-03T15:10:56+00:00", "status": "ok", "breadth": {"advancers": 5, "decliners": 6, "avg_chg_1d_pct": -0.26, "read": "mixed / narrow"}, "top3": ["XLB", "XLK", "XLI"], "bottom3": ["XLY", "XLF", "XLC"]}
+{"t": "2026-12-04T21:03:29+00:00", "status": "ok", "breadth": {"advancers": 5, "decliners": 6, "avg_chg_1d_pct": -0.22, "read": "mixed / narrow"}, "top3": ["XLV", "XLRE", "XLP"], "bottom3": ["XLY", "XLI", "XLK"]}
