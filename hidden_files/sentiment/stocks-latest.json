@@ -1,15 +1,15 @@
 {
  "subreddit": "stocks",
- "generated_at": "2026-12-03T15:08:48.330519+00:00",
+ "generated_at": "2026-12-04T21:00:18.866934+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-11-24T08:57:48+00:00",
+ "window_start": "2026-11-25T10:38:21+00:00",
  "top_tickers": [
   {
    "ticker": "NVDA",
-   "mentions": 14,
+   "mentions": 12,
    "bull": 5,
-   "bear": 2,
-   "engagement": 4546
+   "bear": 1,
+   "engagement": 1799
   },
   {
    "ticker": "TSLA",
@@ -26,18 +26,25 @@
    "engagement": 73
   },
   {
+   "ticker": "AMZN",
+   "mentions": 2,
+   "bull": 1,
+   "bear": 0,
+   "engagement": 1085
+  },
+  {
+   "ticker": "MU",
+   "mentions": 2,
+   "bull": 1,
+   "bear": 1,
+   "engagement": 13
+  },
+  {
    "ticker": "PLTR",
    "mentions": 2,
    "bull": 1,
    "bear": 1,
-   "engagement": 1035
-  },
-  {
-   "ticker": "ANT",
-   "mentions": 2,
-   "bull": 2,
-   "bear": 0,
-   "engagement": 321
+   "engagement": 1394
   },
   {
    "ticker": "APLD",
@@ -48,24 +55,45 @@
   },
   {
    "ticker": "MSFT",
-   "mentions": 2,
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 0
+  },
+  {
+   "ticker": "SNDK",
+   "mentions": 1,
    "bull": 1,
    "bear": 0,
-   "engagement": 8563
+   "engagement": 12
+  },
+  {
+   "ticker": "CVLT",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 6
+  },
+  {
+   "ticker": "ADTN",
+   "mentions": 1,
+   "bull": 1,
+   "bear": 1,
+   "engagement": 2
   },
   {
    "ticker": "BBW",
    "mentions": 1,
    "bull": 1,
    "bear": 0,
-   "engagement": 1
+   "engagement": 24
   },
   {
    "ticker": "CELH",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
-   "engagement": 236
+   "engagement": 274
   },
   {
    "ticker": "AVGO",
@@ -86,14 +114,7 @@
    "mentions": 1,
    "bull": 1,
    "bear": 0,
-   "engagement": 64
-  },
-  {
-   "ticker": "MU",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 1,
-   "engagement": 1
+   "engagement": 65
   },
   {
    "ticker": "TBCH",
@@ -110,13 +131,6 @@
    "engagement": 0
   },
   {
-   "ticker": "AMZN",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 1073
-  },
-  {
    "ticker": "MOD",
    "mentions": 1,
    "bull": 0,
@@ -129,34 +143,13 @@
    "bull": 1,
    "bear": 0,
    "engagement": 67
-  },
-  {
-   "ticker": "WIX",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 137
-  },
-  {
-   "ticker": "SOFI",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 1
   }
  ],
  "top_posts": [
   {
-   "title": "BREAKING: Microsoft ($MSFT) declares 'Code Red,' its most severe alert, following its historic global outage.",
-   "score": 7910,
-   "num_comments": 651,
-   "created_utc": 1795544889,
-   "url": "https://www.reddit.com/r/stocks/comments/1y4kt7q/"
-  },
-  {
    "title": "Senator Bernie Sanders will declare AI a national emergency on the Senate floor. He'll call for an immediate pause on advanced AI",
-   "score": 5461,
-   "num_comments": 1227,
+   "score": 5631,
+   "num_comments": 1286,
    "created_utc": 1796223907,
    "url": "https://www.reddit.com/r/stocks/comments/1yb0wt2/"
   },
@@ -175,25 +168,11 @@
    "url": "https://www.reddit.com/r/stocks/comments/1y7bopc/"
   },
   {
-   "title": "WSJ now says Alice Huang was not a spy and NVDA/Jensen Huang was not breaking any espionage laws",
-   "score": 1827,
-   "num_comments": 687,
-   "created_utc": 1795523569,
-   "url": "https://www.reddit.com/r/stocks/comments/1y4c5nd/"
-  },
-  {
    "title": "GameStop CEO Ryan Cohen says digital-only GTA 6 'hurts consumers,' defends right to sell, trade or lend physical game copies",
-   "score": 1509,
-   "num_comments": 283,
+   "score": 1805,
+   "num_comments": 301,
    "created_utc": 1795783741,
    "url": "https://www.reddit.com/r/stocks/comments/1y6sgeg/"
-  },
-  {
-   "title": "Can someone explain to me what the actual fuck is going on?",
-   "score": 1447,
-   "num_comments": 545,
-   "created_utc": 1795538465,
-   "url": "https://www.reddit.com/r/stocks/comments/1y4i023/"
   },
   {
    "title": "S&P warns Nvidia's board may be compromised, puts chipmaker's rating on downgrade watch",
@@ -210,25 +189,18 @@
    "url": "https://www.reddit.com/r/stocks/comments/1y6f2aa/"
   },
   {
-   "title": "Jensen Huang tells staff that Nvidia doesn\u2019t need a succession plan",
-   "score": 1176,
-   "num_comments": 416,
-   "created_utc": 1795550407,
-   "url": "https://www.reddit.com/r/stocks/comments/1y4n5jf/"
-  },
-  {
-   "title": "Did you miss the Anthropic IPO? Worry not, it's now about 5% cheaper!",
-   "score": 1155,
-   "num_comments": 271,
-   "created_utc": 1795534832,
-   "url": "https://www.reddit.com/r/stocks/comments/1y4gfuh/"
-  },
-  {
    "title": "Intel faced a choice: Give Trump 10% or face the consequences",
    "score": 1121,
    "num_comments": 231,
    "created_utc": 1795882470,
    "url": "https://www.reddit.com/r/stocks/comments/1y7pqqw/"
+  },
+  {
+   "title": "Michael Burry says he\u2019s now almost entirely long. Is it real?",
+   "score": 1079,
+   "num_comments": 315,
+   "created_utc": 1795707446,
+   "url": "https://www.reddit.com/r/stocks/comments/1y643tl/"
   },
   {
    "title": "US announces new tariffs of up to 20% on China, the EU, and 12 other nations",
@@ -250,6 +222,34 @@
    "num_comments": 221,
    "created_utc": 1796149372,
    "url": "https://www.reddit.com/r/stocks/comments/1yaav3x/"
+  },
+  {
+   "title": "All that pump and for what?",
+   "score": 726,
+   "num_comments": 225,
+   "created_utc": 1795626503,
+   "url": "https://www.reddit.com/r/stocks/comments/1y5crah/"
+  },
+  {
+   "title": "U.S. payrolls unexpectedly fell by 6,000 in November; unemployment rate at 4%",
+   "score": 682,
+   "num_comments": 213,
+   "created_utc": 1796391372,
+   "url": "https://www.reddit.com/r/stocks/comments/1ycob2z/"
+  },
+  {
+   "title": "Nvidia Blackwell Chips Turn Up at China Site Tied to Alice Huang - Bloomberg",
+   "score": 593,
+   "num_comments": 96,
+   "created_utc": 1795786097,
+   "url": "https://www.reddit.com/r/stocks/comments/1y6t9r3/"
+  },
+  {
+   "title": "Jensen Huang had \u2018willful blindness\u2019 on chips and national security, GOP Rep. says after Nvidia CEO testimony",
+   "score": 544,
+   "num_comments": 135,
+   "created_utc": 1796177879,
+   "url": "https://www.reddit.com/r/stocks/comments/1yamev2/"
   }
  ]
 }

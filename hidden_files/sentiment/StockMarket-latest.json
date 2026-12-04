@@ -1,29 +1,22 @@
 {
  "subreddit": "StockMarket",
- "generated_at": "2026-12-03T15:09:12.494473+00:00",
+ "generated_at": "2026-12-04T21:00:38.289611+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-11-09T08:43:41+00:00",
+ "window_start": "2026-11-10T16:16:26+00:00",
  "top_tickers": [
   {
    "ticker": "NVDA",
-   "mentions": 10,
+   "mentions": 9,
    "bull": 3,
    "bear": 2,
-   "engagement": 5530
-  },
-  {
-   "ticker": "SPY",
-   "mentions": 4,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 19
+   "engagement": 3019
   },
   {
    "ticker": "GOAI",
    "mentions": 3,
    "bull": 0,
    "bear": 0,
-   "engagement": 3
+   "engagement": 10
   },
   {
    "ticker": "QQQ",
@@ -33,11 +26,25 @@
    "engagement": 3
   },
   {
-   "ticker": "MSFT",
-   "mentions": 2,
+   "ticker": "SPY",
+   "mentions": 3,
    "bull": 0,
    "bear": 0,
-   "engagement": 2494
+   "engagement": 4
+  },
+  {
+   "ticker": "APD",
+   "mentions": 2,
+   "bull": 2,
+   "bear": 2,
+   "engagement": 8
+  },
+  {
+   "ticker": "AMZN",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 111
   },
   {
    "ticker": "MRVL",
@@ -75,14 +82,14 @@
    "engagement": 41
   },
   {
-   "ticker": "TGT",
+   "ticker": "WMT",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
    "engagement": 6
   },
   {
-   "ticker": "WMT",
+   "ticker": "TGT",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
@@ -103,13 +110,6 @@
    "engagement": 18
   },
   {
-   "ticker": "APD",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 1,
-   "engagement": 8
-  },
-  {
    "ticker": "MOD",
    "mentions": 1,
    "bull": 0,
@@ -117,34 +117,27 @@
    "engagement": 10
   },
   {
-   "ticker": "AMD",
+   "ticker": "MSFT",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
    "engagement": 1
   },
   {
-   "ticker": "AMZN",
+   "ticker": "AMD",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
-   "engagement": 2493
+   "engagement": 1
   }
  ],
  "top_posts": [
   {
    "title": "\u270c\ufe0f",
-   "score": 6288,
-   "num_comments": 52,
+   "score": 7365,
+   "num_comments": 57,
    "created_utc": 1796224865,
    "url": "https://www.reddit.com/r/StockMarket/comments/1yb1bkp/"
-  },
-  {
-   "title": "Nvidia stock fell 12% because of election and another 10% because of erection",
-   "score": 5947,
-   "num_comments": 173,
-   "created_utc": 1794248125,
-   "url": "https://www.reddit.com/r/StockMarket/comments/1xrz5yo/"
   },
   {
    "title": "Another Dip",
@@ -217,13 +210,6 @@
    "url": "https://www.reddit.com/r/StockMarket/comments/1y2fml6/"
   },
   {
-   "title": "Name a better investor than Jensen Huang's wife.",
-   "score": 2323,
-   "num_comments": 170,
-   "created_utc": 1794250581,
-   "url": "https://www.reddit.com/r/StockMarket/comments/1xs09zz/"
-  },
-  {
    "title": "Warren Buffett's warning to the world in final interview before death at age 96",
    "score": 2276,
    "num_comments": 276,
@@ -236,6 +222,20 @@
    "num_comments": 568,
    "created_utc": 1794491676,
    "url": "https://www.reddit.com/r/StockMarket/comments/1xudcge/"
+  },
+  {
+   "title": "Trump accounts traded NVIDIA stock 44 times this year, report says",
+   "score": 1908,
+   "num_comments": 82,
+   "created_utc": 1795726734,
+   "url": "https://www.reddit.com/r/StockMarket/comments/1y6bn7u/"
+  },
+  {
+   "title": "Jensen Huang says he had no idea Trump benefited from 30% gain in Nvidia shares",
+   "score": 1681,
+   "num_comments": 242,
+   "created_utc": 1796318152,
+   "url": "https://www.reddit.com/r/StockMarket/comments/1ybzl0s/"
   }
  ]
 }

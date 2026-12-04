@@ -1,8 +1,8 @@
 {
  "subreddit": "investing",
- "generated_at": "2026-12-03T15:08:34.497757+00:00",
+ "generated_at": "2026-12-04T20:59:51.580393+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-11-17T14:29:00+00:00",
+ "window_start": "2026-11-18T12:58:44+00:00",
  "top_tickers": [
   {
    "ticker": "NVDA",
@@ -12,18 +12,18 @@
    "engagement": 34
   },
   {
+   "ticker": "QQQ",
+   "mentions": 3,
+   "bull": 1,
+   "bear": 0,
+   "engagement": 75
+  },
+  {
    "ticker": "GGGOF",
    "mentions": 2,
    "bull": 1,
    "bear": 0,
-   "engagement": 5
-  },
-  {
-   "ticker": "QQQ",
-   "mentions": 2,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 54
+   "engagement": 14
   },
   {
    "ticker": "AMD",
@@ -38,6 +38,27 @@
    "bull": 2,
    "bear": 0,
    "engagement": 54
+  },
+  {
+   "ticker": "NFLX",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 2
+  },
+  {
+   "ticker": "SPY",
+   "mentions": 1,
+   "bull": 1,
+   "bear": 0,
+   "engagement": 22
+  },
+  {
+   "ticker": "GOAI",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 3
   },
   {
    "ticker": "BTC",
@@ -68,14 +89,14 @@
    "engagement": 5
   },
   {
-   "ticker": "AMAT",
+   "ticker": "MSFT",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
    "engagement": 5
   },
   {
-   "ticker": "MSFT",
+   "ticker": "AMAT",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
@@ -110,14 +131,14 @@
    "engagement": 48
   },
   {
-   "ticker": "RGNA",
+   "ticker": "MDXG",
    "mentions": 1,
    "bull": 1,
    "bear": 0,
    "engagement": 1
   },
   {
-   "ticker": "MDXG",
+   "ticker": "RGNA",
    "mentions": 1,
    "bull": 1,
    "bear": 0,
@@ -134,8 +155,8 @@
   },
   {
    "title": "Warren Buffett has passed away at the age of 96.",
-   "score": 3036,
-   "num_comments": 379,
+   "score": 3035,
+   "num_comments": 378,
    "created_utc": 1796166559,
    "url": "https://www.reddit.com/r/investing/comments/1yai6p7/"
   },
@@ -162,10 +183,17 @@
   },
   {
    "title": "Thank you, Warren Buffett.",
-   "score": 699,
-   "num_comments": 74,
+   "score": 763,
+   "num_comments": 94,
    "created_utc": 1796181217,
    "url": "https://www.reddit.com/r/investing/comments/1yanl80/"
+  },
+  {
+   "title": "Not good for Jensen Huang and Nvidia",
+   "score": 662,
+   "num_comments": 205,
+   "created_utc": 1795794210,
+   "url": "https://www.reddit.com/r/investing/comments/1y6wcfg/"
   },
   {
    "title": "Ed Zitron, who called the bubble very vocally with detailed analysis, is now speaking on CNBC with further concerns after hours",
@@ -189,6 +217,13 @@
    "url": "https://www.reddit.com/r/investing/comments/1y55zm3/"
   },
   {
+   "title": "Nvidia Fell 4.45% Premarket After Warren Warned Huang Could Face Prosecution and Floated a Breakup",
+   "score": 486,
+   "num_comments": 351,
+   "created_utc": 1796389378,
+   "url": "https://www.reddit.com/r/investing/comments/1ycnlya/"
+  },
+  {
    "title": "Jensen Huang is back as Nvidia CEO, and the stock is up about 31% premarket",
    "score": 464,
    "num_comments": 167,
@@ -203,32 +238,18 @@
    "url": "https://www.reddit.com/r/investing/comments/1y179ig/"
   },
   {
-   "title": "Not good for Jensen Huang and Nvidia",
-   "score": 396,
-   "num_comments": 183,
-   "created_utc": 1795794210,
-   "url": "https://www.reddit.com/r/investing/comments/1y6wcfg/"
+   "title": "CBS: Commerce Sec. Lutnick & deputies impeded \"50-60\" BIS investigations into potential export control evasion involving Nvidia chips. Plus ",
+   "score": 412,
+   "num_comments": 40,
+   "created_utc": 1796325282,
+   "url": "https://www.reddit.com/r/investing/comments/1yc2nws/"
   },
   {
-   "title": "Legendary investor Druckenmiller moves to cash: \"we're in capital preservation\"",
-   "score": 374,
-   "num_comments": 101,
-   "created_utc": 1794938158,
-   "url": "https://www.reddit.com/r/investing/comments/1xyraab/"
-  },
-  {
-   "title": "What is everyone buying during this pullback?",
-   "score": 357,
-   "num_comments": 410,
-   "created_utc": 1795180612,
-   "url": "https://www.reddit.com/r/investing/comments/1y137w6/"
-  },
-  {
-   "title": "Isn't this a great sign of markets getting back to realistic levels?",
-   "score": 329,
-   "num_comments": 183,
-   "created_utc": 1795210534,
-   "url": "https://www.reddit.com/r/investing/comments/1y1fjl7/"
+   "title": "Why would anyone build their portfolio in single family homes?",
+   "score": 379,
+   "num_comments": 341,
+   "created_utc": 1796249152,
+   "url": "https://www.reddit.com/r/investing/comments/1ybc68d/"
   }
  ]
 }

@@ -1,69 +1,76 @@
 {
  "subreddit": "wallstreetbets",
- "generated_at": "2026-12-03T15:08:27.632717+00:00",
+ "generated_at": "2026-12-04T20:59:43.277416+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-12-01T23:13:03+00:00",
+ "window_start": "2026-12-02T21:34:48+00:00",
  "top_tickers": [
   {
-   "ticker": "TSLA",
+   "ticker": "NVDA",
+   "mentions": 11,
+   "bull": 1,
+   "bear": 1,
+   "engagement": 1267
+  },
+  {
+   "ticker": "MSTR",
+   "mentions": 7,
+   "bull": 6,
+   "bear": 5,
+   "engagement": 729
+  },
+  {
+   "ticker": "BTC",
    "mentions": 5,
+   "bull": 2,
+   "bear": 0,
+   "engagement": 667
+  },
+  {
+   "ticker": "TSLA",
+   "mentions": 4,
    "bull": 0,
    "bear": 0,
    "engagement": 5
   },
   {
-   "ticker": "BTC",
-   "mentions": 3,
+   "ticker": "RDDT",
+   "mentions": 2,
    "bull": 1,
    "bear": 0,
-   "engagement": 236
-  },
-  {
-   "ticker": "NVDA",
-   "mentions": 2,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 922
+   "engagement": 3
   },
   {
    "ticker": "LAES",
+   "mentions": 2,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 2
+  },
+  {
+   "ticker": "ORCL",
+   "mentions": 2,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 3
+  },
+  {
+   "ticker": "GRND",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
    "engagement": 1
   },
   {
-   "ticker": "WOLF",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 1
-  },
-  {
-   "ticker": "ASPI",
+   "ticker": "GPRO",
    "mentions": 1,
    "bull": 1,
    "bear": 1,
-   "engagement": 2
+   "engagement": 9
   },
   {
-   "ticker": "BBBYQ",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 1
-  },
-  {
-   "ticker": "RDDT",
+   "ticker": "GME",
    "mentions": 1,
    "bull": 1,
-   "bear": 0,
-   "engagement": 2
-  },
-  {
-   "ticker": "QQQ",
-   "mentions": 1,
-   "bull": 0,
    "bear": 0,
    "engagement": 1
   },
@@ -71,136 +78,178 @@
    "ticker": "OPEN",
    "mentions": 1,
    "bull": 0,
-   "bear": 1,
+   "bear": 0,
    "engagement": 1
   },
   {
-   "ticker": "JACK",
+   "ticker": "ANT",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 1
+  },
+  {
+   "ticker": "DKNG",
    "mentions": 1,
    "bull": 1,
-   "bear": 1,
+   "bear": 0,
    "engagement": 2
   },
   {
-   "ticker": "SPY",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 7
-  },
-  {
-   "ticker": "BRK",
+   "ticker": "EOSE",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
    "engagement": 1
+  },
+  {
+   "ticker": "COSM",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 0
+  },
+  {
+   "ticker": "SPCX",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 5
+  },
+  {
+   "ticker": "IBIT",
+   "mentions": 1,
+   "bull": 1,
+   "bear": 0,
+   "engagement": 1
+  },
+  {
+   "ticker": "BB",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 1
+  },
+  {
+   "ticker": "ARM",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 1,
+   "engagement": 1
+  },
+  {
+   "ticker": "WOLF",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 0
   }
  ],
  "top_posts": [
   {
-   "title": "\"You wanna see it? Most women do. You're not unusual\" - Warren Buffet",
-   "score": 23575,
-   "num_comments": 624,
-   "created_utc": 1796181578,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1yanpt6/"
+   "title": "Story of crypto folks",
+   "score": 21773,
+   "num_comments": 341,
+   "created_utc": 1796310754,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1ybwhk1/"
   },
   {
-   "title": "Buffett\u2019s morning commute routine. Pass by McDonald\u2019s and pick a breakfast sandwhich based on how the market opened. RIP GOAT.",
-   "score": 17514,
-   "num_comments": 1941,
-   "created_utc": 1796223366,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1yb0oco/"
+   "title": "Like watching the Mona Lisa being painted.",
+   "score": 8238,
+   "num_comments": 234,
+   "created_utc": 1796353363,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1ycdbjw/"
   },
   {
-   "title": "Farewell",
-   "score": 17234,
-   "num_comments": 137,
-   "created_utc": 1796175518,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1yall4l/"
+   "title": "Nvidia Stock Plummets on Report It Is Delaying Its 10-Q",
+   "score": 7335,
+   "num_comments": 699,
+   "created_utc": 1796395020,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1ycppqu/"
   },
   {
-   "title": "McDonald's has just lost its biggest customer",
-   "score": 15686,
-   "num_comments": 657,
-   "created_utc": 1796175046,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1yalf8e/"
+   "title": "Saylor's new morning routine",
+   "score": 4776,
+   "num_comments": 107,
+   "created_utc": 1796302377,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1ybtcdy/"
   },
   {
-   "title": "The last words of wisdom",
-   "score": 12909,
-   "num_comments": 354,
-   "created_utc": 1796167438,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1yaij33/"
+   "title": "Tech firms and US warn of urgent encryption threat",
+   "score": 4218,
+   "num_comments": 742,
+   "created_utc": 1796290604,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1ybpy1p/"
   },
   {
-   "title": "We Lost A Real Today",
-   "score": 9620,
-   "num_comments": 123,
-   "created_utc": 1796168943,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1yaj3m6/"
+   "title": "Not a single picture to check under the table?",
+   "score": 4200,
+   "num_comments": 157,
+   "created_utc": 1796341444,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1yc94bg/"
   },
   {
-   "title": "It ends with me.",
-   "score": 7453,
-   "num_comments": 95,
-   "created_utc": 1796206451,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1yauzmp/"
+   "title": "Crypto is getting nuked",
+   "score": 3762,
+   "num_comments": 1005,
+   "created_utc": 1796300784,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1ybsu6i/"
   },
   {
-   "title": "Heaven ain't ready for these 2",
-   "score": 6645,
-   "num_comments": 251,
-   "created_utc": 1796166998,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1yaict2/"
+   "title": "I give up! Market is too manipulated! Will spend the remaining $3k on hookers",
+   "score": 2818,
+   "num_comments": 568,
+   "created_utc": 1796403872,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1yctedc/"
   },
   {
-   "title": "Greatest of all time!",
-   "score": 5775,
-   "num_comments": 92,
-   "created_utc": 1796215760,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1yaxql0/"
+   "title": "Y\u2019all got any more of them funding rounds?",
+   "score": 1893,
+   "num_comments": 115,
+   "created_utc": 1796354261,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1ycdmke/"
   },
   {
-   "title": "The Actual Current Website to Berkshire Hathaway",
-   "score": 5438,
-   "num_comments": 326,
-   "created_utc": 1796179084,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1yamudh/"
+   "title": "Anthropic will join the Nasdaq-100 on Dec. 21",
+   "score": 1862,
+   "num_comments": 323,
+   "created_utc": 1796347283,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1ycb8vi/"
   },
   {
-   "title": "RIP Warren \ud83d\ude4f",
-   "score": 4637,
-   "num_comments": 167,
-   "created_utc": 1796167233,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1yaig5u/"
+   "title": "Such a nothingburger...",
+   "score": 1448,
+   "num_comments": 53,
+   "created_utc": 1796333537,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1yc62rk/"
   },
   {
-   "title": "RIP Legend. Warren Buffet 1930-2026",
-   "score": 4206,
-   "num_comments": 124,
-   "created_utc": 1796167941,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1yaipym/"
+   "title": "Jensen at the congressional hearings",
+   "score": 1246,
+   "num_comments": 56,
+   "created_utc": 1796332889,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1yc5t9b/"
   },
   {
-   "title": "The man, the myth and the legend! RIP",
-   "score": 3887,
-   "num_comments": 68,
-   "created_utc": 1796184783,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1yaosne/"
+   "title": "Jensen Huang got raked over the coals today \ud83e\udee3",
+   "score": 1153,
+   "num_comments": 158,
+   "created_utc": 1796340490,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1yc8r72/"
   },
   {
-   "title": "Goodbye to the one boomer we all loved.",
-   "score": 3814,
-   "num_comments": 87,
-   "created_utc": 1796167127,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1yaiena/"
+   "title": "Is Jensen truly this ignorant or did he lie under oath?",
+   "score": 1120,
+   "num_comments": 425,
+   "created_utc": 1796365543,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1ych4p3/"
   },
   {
-   "title": "\u201cI can buy anything I want, basically, but I can\u2019t buy time.\u201d \ufffc",
-   "score": 3423,
-   "num_comments": 288,
-   "created_utc": 1796169976,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1yajjqs/"
+   "title": "NO RED FLAGS \ud83d\udea9\ud83d\udea9",
+   "score": 1119,
+   "num_comments": 187,
+   "created_utc": 1796350717,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1yccezv/"
   }
  ]
 }

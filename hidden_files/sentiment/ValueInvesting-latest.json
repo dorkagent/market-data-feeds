@@ -1,15 +1,15 @@
 {
  "subreddit": "ValueInvesting",
- "generated_at": "2026-12-03T15:09:26.890575+00:00",
+ "generated_at": "2026-12-04T21:00:54.867372+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-11-20T18:07:29+00:00",
+ "window_start": "2026-11-21T11:25:48+00:00",
  "top_tickers": [
   {
    "ticker": "NVDA",
-   "mentions": 16,
-   "bull": 4,
+   "mentions": 15,
+   "bull": 3,
    "bear": 7,
-   "engagement": 763
+   "engagement": 571
   },
   {
    "ticker": "TSLA",
@@ -23,21 +23,21 @@
    "mentions": 3,
    "bull": 2,
    "bear": 1,
-   "engagement": 98
+   "engagement": 103
   },
   {
    "ticker": "RDDT",
    "mentions": 3,
    "bull": 3,
    "bear": 0,
-   "engagement": 395
+   "engagement": 407
   },
   {
    "ticker": "NFLX",
    "mentions": 3,
    "bull": 1,
    "bear": 1,
-   "engagement": 367
+   "engagement": 404
   },
   {
    "ticker": "GME",
@@ -51,7 +51,7 @@
    "mentions": 2,
    "bull": 2,
    "bear": 1,
-   "engagement": 34
+   "engagement": 42
   },
   {
    "ticker": "SPY",
@@ -89,10 +89,38 @@
    "engagement": 4
   },
   {
-   "ticker": "AMC",
-   "mentions": 2,
+   "ticker": "GRND",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 1
+  },
+  {
+   "ticker": "SILC",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 1
+  },
+  {
+   "ticker": "CTLP",
+   "mentions": 1,
    "bull": 1,
-   "bear": 1,
+   "bear": 0,
+   "engagement": 8
+  },
+  {
+   "ticker": "ASTS",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 61
+  },
+  {
+   "ticker": "PEPG",
+   "mentions": 1,
+   "bull": 1,
+   "bear": 0,
    "engagement": 9
   },
   {
@@ -100,70 +128,35 @@
    "mentions": 1,
    "bull": 1,
    "bear": 0,
-   "engagement": 6
+   "engagement": 9
   },
   {
    "ticker": "COHR",
    "mentions": 1,
    "bull": 1,
    "bear": 0,
-   "engagement": 6
-  },
-  {
-   "ticker": "PEPG",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 6
+   "engagement": 9
   },
   {
    "ticker": "HOOD",
    "mentions": 1,
    "bull": 1,
    "bear": 0,
-   "engagement": 39
-  },
-  {
-   "ticker": "FLNA",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 6
-  },
-  {
-   "ticker": "ITG",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 6
-  },
-  {
-   "ticker": "GLXY",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 6
+   "engagement": 50
   }
  ],
  "top_posts": [
   {
    "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
-   "score": 1892,
+   "score": 1901,
    "num_comments": 264,
    "created_utc": 1796166558,
    "url": "https://www.reddit.com/r/ValueInvesting/comments/1yai6ot/"
   },
   {
-   "title": "I would be jealous of anyone with a lot of money who can start investing next week.",
-   "score": 1249,
-   "num_comments": 484,
-   "created_utc": 1795210543,
-   "url": "https://www.reddit.com/r/ValueInvesting/comments/1y1fjp7/"
-  },
-  {
    "title": "Buffett's $20B Japan trick",
-   "score": 911,
-   "num_comments": 92,
+   "score": 1027,
+   "num_comments": 101,
    "created_utc": 1796216842,
    "url": "https://www.reddit.com/r/ValueInvesting/comments/1yay455/"
   },
@@ -173,13 +166,6 @@
    "num_comments": 173,
    "created_utc": 1796168335,
    "url": "https://www.reddit.com/r/ValueInvesting/comments/1yaivhv/"
-  },
-  {
-   "title": "The Upside Down market: How are Walmart and Costco PE (48 and 52) trading at higher valuations than Google and NVIDIA (14 and 15?)",
-   "score": 589,
-   "num_comments": 288,
-   "created_utc": 1795256864,
-   "url": "https://www.reddit.com/r/ValueInvesting/comments/1y1txhf/"
   },
   {
    "title": "How you can you explain Walmart PE ratio 50 while Google PE 14?",
@@ -211,8 +197,8 @@
   },
   {
    "title": "Right now, Apple's home page is a tribute to Warren Buffett",
-   "score": 247,
-   "num_comments": 11,
+   "score": 253,
+   "num_comments": 12,
    "created_utc": 1796221823,
    "url": "https://www.reddit.com/r/ValueInvesting/comments/1yb01ge/"
   },
@@ -240,9 +226,16 @@
   {
    "title": "Warren Buffett, legendary investor and the 'Oracle of Omaha,' dies at 96",
    "score": 226,
-   "num_comments": 35,
+   "num_comments": 34,
    "created_utc": 1796166813,
    "url": "https://www.reddit.com/r/ValueInvesting/comments/1yaia9k/"
+  },
+  {
+   "title": "Not a single stock on my actual value list gets talked about on here",
+   "score": 208,
+   "num_comments": 122,
+   "created_utc": 1796333714,
+   "url": "https://www.reddit.com/r/ValueInvesting/comments/1yc658p/"
   },
   {
    "title": "This Is Just Fear",
@@ -250,6 +243,13 @@
    "num_comments": 366,
    "created_utc": 1795291085,
    "url": "https://www.reddit.com/r/ValueInvesting/comments/1y25zcd/"
+  },
+  {
+   "title": "Dead Cat Bounce Today?",
+   "score": 192,
+   "num_comments": 271,
+   "created_utc": 1795424807,
+   "url": "https://www.reddit.com/r/ValueInvesting/comments/1y3dni3/"
   }
  ]
 }
