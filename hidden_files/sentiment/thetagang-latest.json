@@ -1,8 +1,8 @@
 {
  "subreddit": "thetagang",
- "generated_at": "2026-12-04T21:01:14.615579+00:00",
+ "generated_at": "2026-12-05T20:42:59.328947+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-09-26T11:46:39+00:00",
+ "window_start": "2026-09-27T00:18:08+00:00",
  "top_tickers": [
   {
    "ticker": "USD",
@@ -12,18 +12,18 @@
    "engagement": 101
   },
   {
+   "ticker": "NVDA",
+   "mentions": 5,
+   "bull": 1,
+   "bear": 4,
+   "engagement": 123
+  },
+  {
    "ticker": "RDDT",
    "mentions": 5,
    "bull": 2,
    "bear": 4,
    "engagement": 1563
-  },
-  {
-   "ticker": "NVDA",
-   "mentions": 4,
-   "bull": 1,
-   "bear": 3,
-   "engagement": 79
   },
   {
    "ticker": "SPY",
@@ -54,13 +54,6 @@
    "engagement": 198
   },
   {
-   "ticker": "AMC",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 2
-  },
-  {
    "ticker": "CRM",
    "mentions": 1,
    "bull": 0,
@@ -69,6 +62,13 @@
   },
   {
    "ticker": "SNOW",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 2
+  },
+  {
+   "ticker": "AMC",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
@@ -138,7 +138,7 @@
    "engagement": 34
   },
   {
-   "ticker": "SPCH",
+   "ticker": "VST",
    "mentions": 1,
    "bull": 1,
    "bear": 1,

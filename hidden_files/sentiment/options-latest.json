@@ -1,15 +1,15 @@
 {
  "subreddit": "options",
- "generated_at": "2026-12-04T21:01:27.008629+00:00",
+ "generated_at": "2026-12-05T20:43:10.183295+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-10-29T15:30:00+00:00",
+ "window_start": "2026-10-30T07:11:19+00:00",
  "top_tickers": [
   {
    "ticker": "SPY",
-   "mentions": 20,
-   "bull": 14,
+   "mentions": 19,
+   "bull": 13,
    "bear": 14,
-   "engagement": 972
+   "engagement": 957
   },
   {
    "ticker": "NVDA",
@@ -40,18 +40,18 @@
    "engagement": 15
   },
   {
-   "ticker": "QQQ",
-   "mentions": 3,
-   "bull": 2,
-   "bear": 2,
-   "engagement": 31
-  },
-  {
    "ticker": "MSTR",
    "mentions": 2,
    "bull": 2,
    "bear": 2,
    "engagement": 7
+  },
+  {
+   "ticker": "QQQ",
+   "mentions": 2,
+   "bull": 2,
+   "bear": 2,
+   "engagement": 29
   },
   {
    "ticker": "BTC",
@@ -82,14 +82,14 @@
    "engagement": 2
   },
   {
-   "ticker": "MDB",
+   "ticker": "SNOW",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
    "engagement": 2
   },
   {
-   "ticker": "SNOW",
+   "ticker": "MDB",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
@@ -245,11 +245,11 @@
    "url": "https://www.reddit.com/r/options/comments/1xt8fjz/"
   },
   {
-   "title": "Beat The Market Selling LEAPS",
-   "score": 107,
-   "num_comments": 85,
-   "created_utc": 1793294489,
-   "url": "https://www.reddit.com/r/options/comments/1xiq83v/"
+   "title": "If your goal is to collect premium, the short strangle is the best way to do it. Prove me wrong",
+   "score": 103,
+   "num_comments": 117,
+   "created_utc": 1794253354,
+   "url": "https://www.reddit.com/r/options/comments/1xs1jtp/"
   }
  ]
 }

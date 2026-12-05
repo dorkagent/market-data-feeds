@@ -1,15 +1,29 @@
 {
  "subreddit": "ValueInvesting",
- "generated_at": "2026-12-04T21:00:54.867372+00:00",
+ "generated_at": "2026-12-05T20:42:51.175744+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-11-21T11:25:48+00:00",
+ "window_start": "2026-11-21T20:07:12+00:00",
  "top_tickers": [
   {
    "ticker": "NVDA",
-   "mentions": 15,
+   "mentions": 14,
    "bull": 3,
    "bear": 7,
-   "engagement": 571
+   "engagement": 559
+  },
+  {
+   "ticker": "NFLX",
+   "mentions": 4,
+   "bull": 1,
+   "bear": 1,
+   "engagement": 418
+  },
+  {
+   "ticker": "BLZE",
+   "mentions": 3,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 12
   },
   {
    "ticker": "TSLA",
@@ -33,13 +47,6 @@
    "engagement": 407
   },
   {
-   "ticker": "NFLX",
-   "mentions": 3,
-   "bull": 1,
-   "bear": 1,
-   "engagement": 404
-  },
-  {
    "ticker": "GME",
    "mentions": 3,
    "bull": 1,
@@ -51,7 +58,7 @@
    "mentions": 2,
    "bull": 2,
    "bear": 1,
-   "engagement": 42
+   "engagement": 43
   },
   {
    "ticker": "SPY",
@@ -75,18 +82,25 @@
    "engagement": 26
   },
   {
-   "ticker": "BLZE",
-   "mentions": 2,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 0
-  },
-  {
    "ticker": "NBIS",
    "mentions": 2,
    "bull": 0,
    "bear": 2,
    "engagement": 4
+  },
+  {
+   "ticker": "ANT",
+   "mentions": 1,
+   "bull": 1,
+   "bear": 1,
+   "engagement": 35
+  },
+  {
+   "ticker": "SMRT",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 12
   },
   {
    "ticker": "GRND",
@@ -100,7 +114,7 @@
    "mentions": 1,
    "bull": 0,
    "bear": 0,
-   "engagement": 1
+   "engagement": 3
   },
   {
    "ticker": "CTLP",
@@ -114,35 +128,21 @@
    "mentions": 1,
    "bull": 0,
    "bear": 0,
-   "engagement": 61
+   "engagement": 82
   },
   {
    "ticker": "PEPG",
    "mentions": 1,
    "bull": 1,
    "bear": 0,
-   "engagement": 9
-  },
-  {
-   "ticker": "MGM",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 9
+   "engagement": 10
   },
   {
    "ticker": "COHR",
    "mentions": 1,
    "bull": 1,
    "bear": 0,
-   "engagement": 9
-  },
-  {
-   "ticker": "HOOD",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 50
+   "engagement": 10
   }
  ],
  "top_posts": [
@@ -169,8 +169,8 @@
   },
   {
    "title": "How you can you explain Walmart PE ratio 50 while Google PE 14?",
-   "score": 403,
-   "num_comments": 479,
+   "score": 524,
+   "num_comments": 553,
    "created_utc": 1795826022,
    "url": "https://www.reddit.com/r/ValueInvesting/comments/1y78lfa/"
   },
@@ -194,6 +194,13 @@
    "num_comments": 38,
    "created_utc": 1795624291,
    "url": "https://www.reddit.com/r/ValueInvesting/comments/1y5bsll/"
+  },
+  {
+   "title": "Not a single stock on my actual value list gets talked about on here",
+   "score": 267,
+   "num_comments": 160,
+   "created_utc": 1796333714,
+   "url": "https://www.reddit.com/r/ValueInvesting/comments/1yc658p/"
   },
   {
    "title": "Right now, Apple's home page is a tribute to Warren Buffett",
@@ -231,25 +238,18 @@
    "url": "https://www.reddit.com/r/ValueInvesting/comments/1yaia9k/"
   },
   {
-   "title": "Not a single stock on my actual value list gets talked about on here",
-   "score": 208,
-   "num_comments": 122,
-   "created_utc": 1796333714,
-   "url": "https://www.reddit.com/r/ValueInvesting/comments/1yc658p/"
-  },
-  {
-   "title": "This Is Just Fear",
-   "score": 201,
-   "num_comments": 366,
-   "created_utc": 1795291085,
-   "url": "https://www.reddit.com/r/ValueInvesting/comments/1y25zcd/"
-  },
-  {
    "title": "Dead Cat Bounce Today?",
    "score": 192,
    "num_comments": 271,
    "created_utc": 1795424807,
    "url": "https://www.reddit.com/r/ValueInvesting/comments/1y3dni3/"
+  },
+  {
+   "title": "To me, the \"China is uninvestable\" cliche is true more than ever today",
+   "score": 182,
+   "num_comments": 244,
+   "created_utc": 1795698583,
+   "url": "https://www.reddit.com/r/ValueInvesting/comments/1y60tv8/"
   }
  ]
 }

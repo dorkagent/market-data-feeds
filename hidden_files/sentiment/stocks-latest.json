@@ -1,15 +1,15 @@
 {
  "subreddit": "stocks",
- "generated_at": "2026-12-04T21:00:18.866934+00:00",
+ "generated_at": "2026-12-05T20:42:34.828803+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-11-25T10:38:21+00:00",
+ "window_start": "2026-11-25T22:15:28+00:00",
  "top_tickers": [
   {
    "ticker": "NVDA",
    "mentions": 12,
    "bull": 5,
    "bear": 1,
-   "engagement": 1799
+   "engagement": 1825
   },
   {
    "ticker": "TSLA",
@@ -20,24 +20,38 @@
   },
   {
    "ticker": "AMD",
-   "mentions": 4,
+   "mentions": 3,
    "bull": 1,
    "bear": 0,
-   "engagement": 73
+   "engagement": 72
+  },
+  {
+   "ticker": "MOD",
+   "mentions": 2,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 38
+  },
+  {
+   "ticker": "CELH",
+   "mentions": 2,
+   "bull": 1,
+   "bear": 0,
+   "engagement": 297
   },
   {
    "ticker": "AMZN",
    "mentions": 2,
    "bull": 1,
    "bear": 0,
-   "engagement": 1085
+   "engagement": 1101
   },
   {
    "ticker": "MU",
    "mentions": 2,
    "bull": 1,
    "bear": 1,
-   "engagement": 13
+   "engagement": 29
   },
   {
    "ticker": "PLTR",
@@ -65,14 +79,14 @@
    "mentions": 1,
    "bull": 1,
    "bear": 0,
-   "engagement": 12
+   "engagement": 28
   },
   {
    "ticker": "CVLT",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
-   "engagement": 6
+   "engagement": 9
   },
   {
    "ticker": "ADTN",
@@ -87,13 +101,6 @@
    "bull": 1,
    "bear": 0,
    "engagement": 24
-  },
-  {
-   "ticker": "CELH",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 274
   },
   {
    "ticker": "AVGO",
@@ -131,13 +138,6 @@
    "engagement": 0
   },
   {
-   "ticker": "MOD",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 1
-  },
-  {
    "ticker": "AMTM",
    "mentions": 1,
    "bull": 1,
@@ -147,6 +147,13 @@
  ],
  "top_posts": [
   {
+   "title": "US stock markets will start trading 23 hours a day, 5 days a week, from December 6.",
+   "score": 7880,
+   "num_comments": 1019,
+   "created_utc": 1795891928,
+   "url": "https://www.reddit.com/r/stocks/comments/1y7tges/"
+  },
+  {
    "title": "Senator Bernie Sanders will declare AI a national emergency on the Senate floor. He'll call for an immediate pause on advanced AI",
    "score": 5631,
    "num_comments": 1286,
@@ -154,16 +161,9 @@
    "url": "https://www.reddit.com/r/stocks/comments/1yb0wt2/"
   },
   {
-   "title": "US stock markets will start trading 23 hours a day, 5 days a week, from December 6.",
-   "score": 5186,
-   "num_comments": 862,
-   "created_utc": 1795891928,
-   "url": "https://www.reddit.com/r/stocks/comments/1y7tges/"
-  },
-  {
    "title": "Breaking : Texas lifts freeze on 1,800+ data center projects in Greg Abbott U-turn as companies rush for permits",
-   "score": 4268,
-   "num_comments": 384,
+   "score": 4963,
+   "num_comments": 423,
    "created_utc": 1795835732,
    "url": "https://www.reddit.com/r/stocks/comments/1y7bopc/"
   },
@@ -182,18 +182,18 @@
    "url": "https://www.reddit.com/r/stocks/comments/1y5op88/"
   },
   {
+   "title": "Intel faced a choice: Give Trump 10% or face the consequences",
+   "score": 1290,
+   "num_comments": 237,
+   "created_utc": 1795882470,
+   "url": "https://www.reddit.com/r/stocks/comments/1y7pqqw/"
+  },
+  {
    "title": "Trump accounts traded NVIDIA stock 44 times this year",
    "score": 1288,
    "num_comments": 78,
    "created_utc": 1795737022,
    "url": "https://www.reddit.com/r/stocks/comments/1y6f2aa/"
-  },
-  {
-   "title": "Intel faced a choice: Give Trump 10% or face the consequences",
-   "score": 1121,
-   "num_comments": 231,
-   "created_utc": 1795882470,
-   "url": "https://www.reddit.com/r/stocks/comments/1y7pqqw/"
   },
   {
    "title": "Michael Burry says he\u2019s now almost entirely long. Is it real?",
@@ -203,11 +203,11 @@
    "url": "https://www.reddit.com/r/stocks/comments/1y643tl/"
   },
   {
-   "title": "US announces new tariffs of up to 20% on China, the EU, and 12 other nations",
-   "score": 987,
-   "num_comments": 480,
-   "created_utc": 1795619018,
-   "url": "https://www.reddit.com/r/stocks/comments/1y59jnm/"
+   "title": "U.S. payrolls unexpectedly fell by 6,000 in November; unemployment rate at 4%",
+   "score": 1022,
+   "num_comments": 273,
+   "created_utc": 1796391372,
+   "url": "https://www.reddit.com/r/stocks/comments/1ycob2z/"
   },
   {
    "title": "Berkshire Hathaway Announces the Passing of Warren E. Buffett, its Chairman Emeritus",
@@ -217,25 +217,18 @@
    "url": "https://www.reddit.com/r/stocks/comments/1yaif9k/"
   },
   {
+   "title": "Anthropic Jumps Past Meta at $1.62 Trillion, Trades at $120.85 After Hours",
+   "score": 878,
+   "num_comments": 508,
+   "created_utc": 1796340202,
+   "url": "https://www.reddit.com/r/stocks/comments/1yc8nc1/"
+  },
+  {
    "title": "Coding Gets Cheaper as Amazon ($AMZN) Enters the AI Race With an Open-Weight Model Up to 85% Cheaper Than Claude Opus 5.5",
    "score": 852,
    "num_comments": 221,
    "created_utc": 1796149372,
    "url": "https://www.reddit.com/r/stocks/comments/1yaav3x/"
-  },
-  {
-   "title": "All that pump and for what?",
-   "score": 726,
-   "num_comments": 225,
-   "created_utc": 1795626503,
-   "url": "https://www.reddit.com/r/stocks/comments/1y5crah/"
-  },
-  {
-   "title": "U.S. payrolls unexpectedly fell by 6,000 in November; unemployment rate at 4%",
-   "score": 682,
-   "num_comments": 213,
-   "created_utc": 1796391372,
-   "url": "https://www.reddit.com/r/stocks/comments/1ycob2z/"
   },
   {
    "title": "Nvidia Blackwell Chips Turn Up at China Site Tied to Alice Huang - Bloomberg",
@@ -250,6 +243,13 @@
    "num_comments": 135,
    "created_utc": 1796177879,
    "url": "https://www.reddit.com/r/stocks/comments/1yamev2/"
+  },
+  {
+   "title": "S&P 500 falls 1.5%, Nasdaq slides nearly 2.5% as investors move out of Nvidia and other AI stocks",
+   "score": 439,
+   "num_comments": 194,
+   "created_utc": 1796407638,
+   "url": "https://www.reddit.com/r/stocks/comments/1ycv0b0/"
   }
  ]
 }

@@ -1,8 +1,8 @@
 {
  "subreddit": "StockMarket",
- "generated_at": "2026-12-04T21:00:38.289611+00:00",
+ "generated_at": "2026-12-05T20:42:42.932085+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-11-10T16:16:26+00:00",
+ "window_start": "2026-11-11T23:30:03+00:00",
  "top_tickers": [
   {
    "ticker": "NVDA",
@@ -40,11 +40,18 @@
    "engagement": 8
   },
   {
+   "ticker": "TLT",
+   "mentions": 1,
+   "bull": 1,
+   "bear": 0,
+   "engagement": 8
+  },
+  {
    "ticker": "AMZN",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
-   "engagement": 111
+   "engagement": 171
   },
   {
    "ticker": "MRVL",
@@ -89,14 +96,14 @@
    "engagement": 6
   },
   {
-   "ticker": "TGT",
+   "ticker": "COST",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
    "engagement": 6
   },
   {
-   "ticker": "COST",
+   "ticker": "TGT",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
@@ -224,18 +231,18 @@
    "url": "https://www.reddit.com/r/StockMarket/comments/1xudcge/"
   },
   {
+   "title": "Jensen Huang says he had no idea Trump benefited from 30% gain in Nvidia shares",
+   "score": 1973,
+   "num_comments": 267,
+   "created_utc": 1796318152,
+   "url": "https://www.reddit.com/r/StockMarket/comments/1ybzl0s/"
+  },
+  {
    "title": "Trump accounts traded NVIDIA stock 44 times this year, report says",
    "score": 1908,
    "num_comments": 82,
    "created_utc": 1795726734,
    "url": "https://www.reddit.com/r/StockMarket/comments/1y6bn7u/"
-  },
-  {
-   "title": "Jensen Huang says he had no idea Trump benefited from 30% gain in Nvidia shares",
-   "score": 1681,
-   "num_comments": 242,
-   "created_utc": 1796318152,
-   "url": "https://www.reddit.com/r/StockMarket/comments/1ybzl0s/"
   }
  ]
 }
