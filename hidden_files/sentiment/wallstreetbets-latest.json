@@ -1,29 +1,29 @@
 {
  "subreddit": "wallstreetbets",
- "generated_at": "2026-12-05T20:42:19.858911+00:00",
+ "generated_at": "2026-12-06T20:43:41.296517+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-12-03T23:21:51+00:00",
+ "window_start": "2026-12-04T12:37:04+00:00",
  "top_tickers": [
   {
    "ticker": "NVDA",
-   "mentions": 16,
-   "bull": 1,
+   "mentions": 14,
+   "bull": 2,
    "bear": 1,
-   "engagement": 10302
+   "engagement": 25022
   },
   {
    "ticker": "BTC",
    "mentions": 12,
-   "bull": 4,
+   "bull": 3,
    "bear": 1,
-   "engagement": 9213
+   "engagement": 19760
   },
   {
    "ticker": "MSTR",
-   "mentions": 11,
-   "bull": 7,
-   "bear": 6,
-   "engagement": 843
+   "mentions": 9,
+   "bull": 5,
+   "bear": 5,
+   "engagement": 3164
   },
   {
    "ticker": "ROPE",
@@ -40,46 +40,95 @@
    "engagement": 2
   },
   {
-   "ticker": "ORCL",
-   "mentions": 2,
+   "ticker": "SPY",
+   "mentions": 1,
    "bull": 0,
    "bear": 0,
-   "engagement": 3
+   "engagement": 1
+  },
+  {
+   "ticker": "SMCI",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 1
+  },
+  {
+   "ticker": "MIRA",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 2
+  },
+  {
+   "ticker": "GME",
+   "mentions": 1,
+   "bull": 1,
+   "bear": 0,
+   "engagement": 1
+  },
+  {
+   "ticker": "BE",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 1
+  },
+  {
+   "ticker": "SPCX",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 1
+  },
+  {
+   "ticker": "TSLA",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 1
+  },
+  {
+   "ticker": "EVAA",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 0
   },
   {
    "ticker": "BUNK",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
-   "engagement": 1
+   "engagement": 0
   },
   {
    "ticker": "WOLF",
    "mentions": 1,
    "bull": 1,
    "bear": 1,
-   "engagement": 4
+   "engagement": 144
   },
   {
    "ticker": "BYND",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
-   "engagement": 1
+   "engagement": 2
   },
   {
    "ticker": "GRND",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
-   "engagement": 1
+   "engagement": 0
   },
   {
    "ticker": "RDDT",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
-   "engagement": 15566
+   "engagement": 16333
   },
   {
    "ticker": "LAES",
@@ -93,142 +142,114 @@
    "mentions": 1,
    "bull": 1,
    "bear": 1,
-   "engagement": 9
-  },
-  {
-   "ticker": "GME",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 1
-  },
-  {
-   "ticker": "ANT",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 1
-  },
-  {
-   "ticker": "OPEN",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 1
-  },
-  {
-   "ticker": "DKNG",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 2
+   "engagement": 8
   }
  ],
  "top_posts": [
   {
-   "title": "Ruined my life. 32m",
-   "score": 12201,
-   "num_comments": 3365,
-   "created_utc": 1796412282,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1ycwxto/"
-  },
-  {
-   "title": "Like watching the Mona Lisa being painted.",
-   "score": 10301,
-   "num_comments": 260,
-   "created_utc": 1796353363,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1ycdbjw/"
-  },
-  {
    "title": "NVDA \ud83d\udcc9",
-   "score": 9827,
-   "num_comments": 414,
+   "score": 24205,
+   "num_comments": 792,
    "created_utc": 1796489206,
    "url": "https://www.reddit.com/r/wallstreetbets/comments/1ydm8l6/"
   },
   {
+   "title": "\ud83c\udf3d BTC tanks -14% on the day, and is now officially underwater over the last 5 years.",
+   "score": 14398,
+   "num_comments": 2109,
+   "created_utc": 1796433064,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1yd4vc2/"
+  },
+  {
+   "title": "Ruined my life. 32m",
+   "score": 12812,
+   "num_comments": 3521,
+   "created_utc": 1796412282,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1ycwxto/"
+  },
+  {
    "title": "Nvidia Stock Plummets on Report It Is Delaying Its 10-Q",
-   "score": 9574,
-   "num_comments": 859,
+   "score": 9829,
+   "num_comments": 872,
    "created_utc": 1796395020,
    "url": "https://www.reddit.com/r/wallstreetbets/comments/1ycppqu/"
   },
   {
    "title": "I give up! Market is too manipulated! Will spend the remaining $3k on hookers",
-   "score": 8163,
-   "num_comments": 1109,
+   "score": 8787,
+   "num_comments": 1177,
    "created_utc": 1796403872,
    "url": "https://www.reddit.com/r/wallstreetbets/comments/1yctedc/"
   },
   {
-   "title": "\ud83c\udf3d BTC tanks -14% on the day, and is now officially underwater over the last 5 years.",
-   "score": 7403,
-   "num_comments": 1354,
-   "created_utc": 1796433064,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1yd4vc2/"
-  },
-  {
-   "title": "Not a single picture to check under the table?",
-   "score": 5309,
-   "num_comments": 173,
-   "created_utc": 1796341444,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1yc94bg/"
-  },
-  {
-   "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
-   "score": 5041,
-   "num_comments": 636,
-   "created_utc": 1796422072,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1yd0v3t/"
-  },
-  {
-   "title": "Outsider trading",
-   "score": 4386,
-   "num_comments": 150,
-   "created_utc": 1796424416,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1yd1qg6/"
-  },
-  {
-   "title": "\ud83d\ude22",
-   "score": 3173,
-   "num_comments": 286,
-   "created_utc": 1796434542,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1yd5cji/"
-  },
-  {
    "title": "OpenAI's CFO reveals the \"$3B ad run rate\" they fed the WSJ was literally annualized off ONE DAY(Cyber Monday)",
-   "score": 2575,
-   "num_comments": 299,
+   "score": 7053,
+   "num_comments": 627,
    "created_utc": 1796459546,
    "url": "https://www.reddit.com/r/wallstreetbets/comments/1ydcx4x/"
   },
   {
-   "title": "The Legends Warren & Charlie",
-   "score": 2515,
-   "num_comments": 56,
-   "created_utc": 1796371807,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1ycit80/"
+   "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+   "score": 5547,
+   "num_comments": 669,
+   "created_utc": 1796422072,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1yd0v3t/"
   },
   {
-   "title": "Michael Saylor and Bitcoin this week",
-   "score": 2132,
-   "num_comments": 177,
-   "created_utc": 1796400326,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1ycrwqu/"
+   "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
+   "score": 5124,
+   "num_comments": 622,
+   "created_utc": 1796505232,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1ydseio/"
   },
   {
-   "title": "Anthropic will join the Nasdaq-100 on Dec. 21",
-   "score": 2096,
-   "num_comments": 388,
-   "created_utc": 1796347283,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1ycb8vi/"
+   "title": "\ud83d\ude22",
+   "score": 4901,
+   "num_comments": 365,
+   "created_utc": 1796434542,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1yd5cji/"
   },
   {
-   "title": "Trump Media transfers $25 million to cover Blockchain.com margin call",
-   "score": 2016,
-   "num_comments": 251,
-   "created_utc": 1796431396,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1yd4b3y/"
+   "title": "Outsider trading",
+   "score": 4385,
+   "num_comments": 148,
+   "created_utc": 1796424416,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1yd1qg6/"
+  },
+  {
+   "title": "US Stock Exchanges Prepare for 23-Hour Trading as Wall Street Warns of Risks",
+   "score": 3288,
+   "num_comments": 374,
+   "created_utc": 1796527274,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1ydzu3w/"
+  },
+  {
+   "title": "I was told AI is what I should invest in",
+   "score": 3164,
+   "num_comments": 217,
+   "created_utc": 1796492545,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1ydnjzs/"
+  },
+  {
+   "title": "Now vs Then",
+   "score": 3028,
+   "num_comments": 164,
+   "created_utc": 1796419426,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1yczu1j/"
+  },
+  {
+   "title": "Blanche: Justice Department has 'absolutely' no evidence Huang, Nvidia committed crime",
+   "score": 2973,
+   "num_comments": 682,
+   "created_utc": 1796566845,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1yeb6e1/"
+  },
+  {
+   "title": "The real wolf",
+   "score": 2919,
+   "num_comments": 52,
+   "created_utc": 1796476357,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1ydhhml/"
   }
  ]
 }

@@ -1,15 +1,15 @@
 {
  "subreddit": "options",
- "generated_at": "2026-12-05T20:43:10.183295+00:00",
+ "generated_at": "2026-12-06T20:44:38.997172+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-10-30T07:11:19+00:00",
+ "window_start": "2026-10-30T14:05:33+00:00",
  "top_tickers": [
   {
    "ticker": "SPY",
    "mentions": 19,
    "bull": 13,
    "bear": 14,
-   "engagement": 957
+   "engagement": 963
   },
   {
    "ticker": "NVDA",
@@ -75,7 +75,7 @@
    "engagement": 2
   },
   {
-   "ticker": "OKTA",
+   "ticker": "MDB",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
@@ -89,7 +89,7 @@
    "engagement": 2
   },
   {
-   "ticker": "MDB",
+   "ticker": "OKTA",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
@@ -148,8 +148,8 @@
  "top_posts": [
   {
    "title": "My uncle is selling uncovered options to pay for his mortgage. Is this concerning?",
-   "score": 762,
-   "num_comments": 761,
+   "score": 949,
+   "num_comments": 851,
    "created_utc": 1795978398,
    "url": "https://www.reddit.com/r/options/comments/1y8mah2/"
   },

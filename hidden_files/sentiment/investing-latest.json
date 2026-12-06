@@ -1,8 +1,8 @@
 {
  "subreddit": "investing",
- "generated_at": "2026-12-05T20:42:27.227548+00:00",
+ "generated_at": "2026-12-06T20:43:48.583463+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-11-19T11:06:25+00:00",
+ "window_start": "2026-11-19T21:46:34+00:00",
  "top_tickers": [
   {
    "ticker": "NVDA",
@@ -12,18 +12,18 @@
    "engagement": 34
   },
   {
+   "ticker": "BTC",
+   "mentions": 3,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 5
+  },
+  {
    "ticker": "QQQ",
    "mentions": 3,
    "bull": 1,
    "bear": 0,
    "engagement": 88
-  },
-  {
-   "ticker": "BTC",
-   "mentions": 2,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 3
   },
   {
    "ticker": "GGGOF",
@@ -82,14 +82,14 @@
    "engagement": 5
   },
   {
-   "ticker": "AMAT",
+   "ticker": "MSFT",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
    "engagement": 5
   },
   {
-   "ticker": "MSFT",
+   "ticker": "AMAT",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
@@ -129,20 +129,6 @@
    "bull": 1,
    "bear": 0,
    "engagement": 48
-  },
-  {
-   "ticker": "MDXG",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 1
-  },
-  {
-   "ticker": "RGNA",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 1
   }
  ],
  "top_posts": [
@@ -218,8 +204,8 @@
   },
   {
    "title": "Nvidia Fell 4.45% Premarket After Warren Warned Huang Could Face Prosecution and Floated a Breakup",
-   "score": 488,
-   "num_comments": 350,
+   "score": 487,
+   "num_comments": 348,
    "created_utc": 1796389378,
    "url": "https://www.reddit.com/r/investing/comments/1ycnlya/"
   },

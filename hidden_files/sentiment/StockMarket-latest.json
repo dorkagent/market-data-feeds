@@ -1,15 +1,15 @@
 {
  "subreddit": "StockMarket",
- "generated_at": "2026-12-05T20:42:42.932085+00:00",
+ "generated_at": "2026-12-06T20:44:09.337266+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-11-11T23:30:03+00:00",
+ "window_start": "2026-11-12T14:00:44+00:00",
  "top_tickers": [
   {
    "ticker": "NVDA",
-   "mentions": 9,
-   "bull": 3,
+   "mentions": 8,
+   "bull": 2,
    "bear": 2,
-   "engagement": 3019
+   "engagement": 3018
   },
   {
    "ticker": "GOAI",
@@ -40,18 +40,25 @@
    "engagement": 8
   },
   {
+   "ticker": "NFLX",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 74
+  },
+  {
    "ticker": "TLT",
    "mentions": 1,
    "bull": 1,
    "bear": 0,
-   "engagement": 8
+   "engagement": 10
   },
   {
    "ticker": "AMZN",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
-   "engagement": 171
+   "engagement": 186
   },
   {
    "ticker": "MRVL",
@@ -89,6 +96,13 @@
    "engagement": 41
   },
   {
+   "ticker": "TGT",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 6
+  },
+  {
    "ticker": "WMT",
    "mentions": 1,
    "bull": 0,
@@ -97,13 +111,6 @@
   },
   {
    "ticker": "COST",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 6
-  },
-  {
-   "ticker": "TGT",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
@@ -203,6 +210,13 @@
    "url": "https://www.reddit.com/r/StockMarket/comments/1y3mxrf/"
   },
   {
+   "title": "This is so poetic for him - nana says hi",
+   "score": 2783,
+   "num_comments": 32,
+   "created_utc": 1796502133,
+   "url": "https://www.reddit.com/r/StockMarket/comments/1ydr9nk/"
+  },
+  {
    "title": "It\u2019s only the first day, and already so many stocks have crashed. What a bloodbath.",
    "score": 2547,
    "num_comments": 484,
@@ -222,13 +236,6 @@
    "num_comments": 276,
    "created_utc": 1796168208,
    "url": "https://www.reddit.com/r/StockMarket/comments/1yaitsi/"
-  },
-  {
-   "title": "Nvidia CEO Jensen Huang resigns: Live updates",
-   "score": 2226,
-   "num_comments": 568,
-   "created_utc": 1794491676,
-   "url": "https://www.reddit.com/r/StockMarket/comments/1xudcge/"
   },
   {
    "title": "Jensen Huang says he had no idea Trump benefited from 30% gain in Nvidia shares",

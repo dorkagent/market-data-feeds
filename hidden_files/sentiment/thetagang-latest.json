@@ -1,8 +1,8 @@
 {
  "subreddit": "thetagang",
- "generated_at": "2026-12-05T20:42:59.328947+00:00",
+ "generated_at": "2026-12-06T20:44:23.174845+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-09-27T00:18:08+00:00",
+ "window_start": "2026-09-28T03:00:36+00:00",
  "top_tickers": [
   {
    "ticker": "USD",
@@ -12,11 +12,18 @@
    "engagement": 101
   },
   {
+   "ticker": "SPY",
+   "mentions": 5,
+   "bull": 1,
+   "bear": 3,
+   "engagement": 12
+  },
+  {
    "ticker": "NVDA",
    "mentions": 5,
    "bull": 1,
    "bear": 4,
-   "engagement": 123
+   "engagement": 216
   },
   {
    "ticker": "RDDT",
@@ -26,9 +33,9 @@
    "engagement": 1563
   },
   {
-   "ticker": "SPY",
-   "mentions": 4,
-   "bull": 1,
+   "ticker": "QQQ",
+   "mentions": 3,
+   "bull": 0,
    "bear": 2,
    "engagement": 8
   },
@@ -38,13 +45,6 @@
    "bull": 1,
    "bear": 1,
    "engagement": 10
-  },
-  {
-   "ticker": "QQQ",
-   "mentions": 2,
-   "bull": 0,
-   "bear": 1,
-   "engagement": 4
   },
   {
    "ticker": "SOXL",
@@ -61,14 +61,14 @@
    "engagement": 2
   },
   {
-   "ticker": "SNOW",
+   "ticker": "AMC",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
    "engagement": 2
   },
   {
-   "ticker": "AMC",
+   "ticker": "SNOW",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
@@ -138,7 +138,7 @@
    "engagement": 34
   },
   {
-   "ticker": "VST",
+   "ticker": "AXTI",
    "mentions": 1,
    "bull": 1,
    "bear": 1,

@@ -1,29 +1,29 @@
 {
  "subreddit": "ValueInvesting",
- "generated_at": "2026-12-05T20:42:51.175744+00:00",
+ "generated_at": "2026-12-06T20:44:17.382295+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-11-21T20:07:12+00:00",
+ "window_start": "2026-11-22T12:25:26+00:00",
  "top_tickers": [
   {
    "ticker": "NVDA",
-   "mentions": 14,
-   "bull": 3,
-   "bear": 7,
-   "engagement": 559
+   "mentions": 13,
+   "bull": 4,
+   "bear": 6,
+   "engagement": 384
   },
   {
    "ticker": "NFLX",
-   "mentions": 4,
-   "bull": 1,
-   "bear": 1,
-   "engagement": 418
+   "mentions": 5,
+   "bull": 2,
+   "bear": 2,
+   "engagement": 485
   },
   {
    "ticker": "BLZE",
    "mentions": 3,
    "bull": 0,
    "bear": 0,
-   "engagement": 12
+   "engagement": 35
   },
   {
    "ticker": "TSLA",
@@ -44,7 +44,7 @@
    "mentions": 3,
    "bull": 3,
    "bear": 0,
-   "engagement": 407
+   "engagement": 410
   },
   {
    "ticker": "GME",
@@ -52,6 +52,13 @@
    "bull": 1,
    "bear": 0,
    "engagement": 3
+  },
+  {
+   "ticker": "AVGO",
+   "mentions": 2,
+   "bull": 2,
+   "bear": 0,
+   "engagement": 11
   },
   {
    "ticker": "PLTR",
@@ -66,13 +73,6 @@
    "bull": 2,
    "bear": 0,
    "engagement": 11
-  },
-  {
-   "ticker": "MSFT",
-   "mentions": 2,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 267
   },
   {
    "ticker": "CRWD",
@@ -93,14 +93,14 @@
    "mentions": 1,
    "bull": 1,
    "bear": 1,
-   "engagement": 35
+   "engagement": 41
   },
   {
    "ticker": "SMRT",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
-   "engagement": 12
+   "engagement": 35
   },
   {
    "ticker": "GRND",
@@ -131,14 +131,14 @@
    "engagement": 82
   },
   {
-   "ticker": "PEPG",
+   "ticker": "COHR",
    "mentions": 1,
    "bull": 1,
    "bear": 0,
    "engagement": 10
   },
   {
-   "ticker": "COHR",
+   "ticker": "MGM",
    "mentions": 1,
    "bull": 1,
    "bear": 0,
@@ -196,6 +196,13 @@
    "url": "https://www.reddit.com/r/ValueInvesting/comments/1y5bsll/"
   },
   {
+   "title": "Bitcoin dives 47% last 30 days. Mr. Buffett was right.",
+   "score": 268,
+   "num_comments": 388,
+   "created_utc": 1796476771,
+   "url": "https://www.reddit.com/r/ValueInvesting/comments/1ydhmhl/"
+  },
+  {
    "title": "Not a single stock on my actual value list gets talked about on here",
    "score": 267,
    "num_comments": 160,
@@ -217,13 +224,6 @@
    "url": "https://www.reddit.com/r/ValueInvesting/comments/1y3jd6c/"
   },
   {
-   "title": "This is a correction, not a bear market.",
-   "score": 235,
-   "num_comments": 234,
-   "created_utc": 1795309282,
-   "url": "https://www.reddit.com/r/ValueInvesting/comments/1y2ch1s/"
-  },
-  {
    "title": "Nvidia is really a perfect example of how human psychology works in the stock market",
    "score": 231,
    "num_comments": 215,
@@ -238,18 +238,18 @@
    "url": "https://www.reddit.com/r/ValueInvesting/comments/1yaia9k/"
   },
   {
+   "title": "Anthropic and OpenAI are going to end up as the Rogers, Bell, and Telus of AI",
+   "score": 202,
+   "num_comments": 103,
+   "created_utc": 1796428945,
+   "url": "https://www.reddit.com/r/ValueInvesting/comments/1yd3fjy/"
+  },
+  {
    "title": "Dead Cat Bounce Today?",
    "score": 192,
    "num_comments": 271,
    "created_utc": 1795424807,
    "url": "https://www.reddit.com/r/ValueInvesting/comments/1y3dni3/"
-  },
-  {
-   "title": "To me, the \"China is uninvestable\" cliche is true more than ever today",
-   "score": 182,
-   "num_comments": 244,
-   "created_utc": 1795698583,
-   "url": "https://www.reddit.com/r/ValueInvesting/comments/1y60tv8/"
   }
  ]
 }

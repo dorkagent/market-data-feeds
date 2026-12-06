@@ -1,15 +1,15 @@
 {
  "subreddit": "stocks",
- "generated_at": "2026-12-05T20:42:34.828803+00:00",
+ "generated_at": "2026-12-06T20:43:58.520338+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-11-25T22:15:28+00:00",
+ "window_start": "2026-11-26T02:49:17+00:00",
  "top_tickers": [
   {
    "ticker": "NVDA",
-   "mentions": 12,
-   "bull": 5,
+   "mentions": 14,
+   "bull": 6,
    "bear": 1,
-   "engagement": 1825
+   "engagement": 1837
   },
   {
    "ticker": "TSLA",
@@ -19,46 +19,46 @@
    "engagement": 6
   },
   {
+   "ticker": "PLTR",
+   "mentions": 3,
+   "bull": 1,
+   "bear": 1,
+   "engagement": 1396
+  },
+  {
    "ticker": "AMD",
    "mentions": 3,
    "bull": 1,
    "bear": 0,
-   "engagement": 72
+   "engagement": 75
   },
   {
    "ticker": "MOD",
    "mentions": 2,
    "bull": 0,
    "bear": 0,
-   "engagement": 38
+   "engagement": 48
   },
   {
    "ticker": "CELH",
    "mentions": 2,
    "bull": 1,
    "bear": 0,
-   "engagement": 297
-  },
-  {
-   "ticker": "AMZN",
-   "mentions": 2,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 1101
+   "engagement": 308
   },
   {
    "ticker": "MU",
    "mentions": 2,
    "bull": 1,
    "bear": 1,
-   "engagement": 29
+   "engagement": 34
   },
   {
-   "ticker": "PLTR",
+   "ticker": "AMZN",
    "mentions": 2,
    "bull": 1,
-   "bear": 1,
-   "engagement": 1394
+   "bear": 0,
+   "engagement": 1106
   },
   {
    "ticker": "APLD",
@@ -79,7 +79,7 @@
    "mentions": 1,
    "bull": 1,
    "bear": 0,
-   "engagement": 28
+   "engagement": 33
   },
   {
    "ticker": "CVLT",
@@ -175,13 +175,6 @@
    "url": "https://www.reddit.com/r/stocks/comments/1y6sgeg/"
   },
   {
-   "title": "S&P warns Nvidia's board may be compromised, puts chipmaker's rating on downgrade watch",
-   "score": 1368,
-   "num_comments": 235,
-   "created_utc": 1795657155,
-   "url": "https://www.reddit.com/r/stocks/comments/1y5op88/"
-  },
-  {
    "title": "Intel faced a choice: Give Trump 10% or face the consequences",
    "score": 1290,
    "num_comments": 237,
@@ -196,18 +189,18 @@
    "url": "https://www.reddit.com/r/stocks/comments/1y6f2aa/"
   },
   {
+   "title": "U.S. payrolls unexpectedly fell by 6,000 in November; unemployment rate at 4%",
+   "score": 1080,
+   "num_comments": 272,
+   "created_utc": 1796391372,
+   "url": "https://www.reddit.com/r/stocks/comments/1ycob2z/"
+  },
+  {
    "title": "Michael Burry says he\u2019s now almost entirely long. Is it real?",
    "score": 1079,
    "num_comments": 315,
    "created_utc": 1795707446,
    "url": "https://www.reddit.com/r/stocks/comments/1y643tl/"
-  },
-  {
-   "title": "U.S. payrolls unexpectedly fell by 6,000 in November; unemployment rate at 4%",
-   "score": 1022,
-   "num_comments": 273,
-   "created_utc": 1796391372,
-   "url": "https://www.reddit.com/r/stocks/comments/1ycob2z/"
   },
   {
    "title": "Berkshire Hathaway Announces the Passing of Warren E. Buffett, its Chairman Emeritus",
@@ -231,6 +224,13 @@
    "url": "https://www.reddit.com/r/stocks/comments/1yaav3x/"
   },
   {
+   "title": "Nvidia CEO Huang told House lawmakers he met up with Alice Huang during his May 2026 trip to Beijing with President Trump",
+   "score": 665,
+   "num_comments": 68,
+   "created_utc": 1796496764,
+   "url": "https://www.reddit.com/r/stocks/comments/1ydp6j3/"
+  },
+  {
    "title": "Nvidia Blackwell Chips Turn Up at China Site Tied to Alice Huang - Bloomberg",
    "score": 593,
    "num_comments": 96,
@@ -245,11 +245,11 @@
    "url": "https://www.reddit.com/r/stocks/comments/1yamev2/"
   },
   {
-   "title": "S&P 500 falls 1.5%, Nasdaq slides nearly 2.5% as investors move out of Nvidia and other AI stocks",
-   "score": 439,
-   "num_comments": 194,
-   "created_utc": 1796407638,
-   "url": "https://www.reddit.com/r/stocks/comments/1ycv0b0/"
+   "title": "Breaking: Attorney General Blanche says DOJ has no evidence Nvidia or Jensen Huang committed crimes",
+   "score": 489,
+   "num_comments": 180,
+   "created_utc": 1796572675,
+   "url": "https://www.reddit.com/r/stocks/comments/1yedcdl/"
   }
  ]
 }
