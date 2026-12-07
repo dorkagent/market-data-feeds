@@ -1,18 +1,282 @@
 {
-  "generated_utc": "2026-11-30T09:58:10.731988+00:00",
+  "generated_utc": "2026-12-07T09:56:51.064584+00:00",
   "note": "Context layer \u2014 informs, never triggers trades alone. Insider cluster buys corroborate the Form 4 feed; a cluster is context, never a trade signal.",
   "source": "OpenInsider latest-cluster-buys (keyless HTML scrape)",
   "status": "ok",
   "clusters": [
     {
+      "ticker": "FUN",
+      "company": "Six Flags Entertainment Corporation/New",
+      "insiders": 3,
+      "trade_date": "2026-12-04",
+      "filing_date": "2026-12-04 17:13:45",
+      "trade_type": "P - Purchase",
+      "price": "$11.01",
+      "value": "+$40,872,770",
+      "watchlist": false
+    },
+    {
+      "ticker": "RELY",
+      "company": "Remitly Global, Inc.",
+      "insiders": 2,
+      "trade_date": "2026-11-30",
+      "filing_date": "2026-12-04 16:58:41",
+      "trade_type": "P - Purchase",
+      "price": "$21.86",
+      "value": "+$1,188,955",
+      "watchlist": false
+    },
+    {
+      "ticker": "XRN",
+      "company": "Chiron Real Estate Inc.",
+      "insiders": 3,
+      "trade_date": "2026-12-04",
+      "filing_date": "2026-12-04 16:47:02",
+      "trade_type": "P - Purchase",
+      "price": "$32.51",
+      "value": "+$1,434,521",
+      "watchlist": false
+    },
+    {
+      "ticker": "CTEV",
+      "company": "Claritev Corp",
+      "insiders": 2,
+      "trade_date": "2026-11-11",
+      "filing_date": "2026-12-04 16:31:12",
+      "trade_type": "P - Purchase",
+      "price": "$22.80",
+      "value": "+$18,358,203",
+      "watchlist": false
+    },
+    {
+      "ticker": "RMIX",
+      "company": "Suncrete, Inc.",
+      "insiders": 5,
+      "trade_date": "2026-12-01",
+      "filing_date": "2026-12-03 17:19:25",
+      "trade_type": "P - Purchase",
+      "price": "$6.34",
+      "value": "+$1,965,837",
+      "watchlist": false
+    },
+    {
+      "ticker": "FIVN",
+      "company": "Five9, Inc.",
+      "insiders": 2,
+      "trade_date": "2026-11-27",
+      "filing_date": "2026-12-03 17:03:52",
+      "trade_type": "P - Purchase",
+      "price": "$24.45",
+      "value": "+$1,783,772",
+      "watchlist": false
+    },
+    {
+      "ticker": "CGON",
+      "company": "Cg Oncology, Inc.",
+      "insiders": 2,
+      "trade_date": "2026-12-03",
+      "filing_date": "2026-12-03 16:15:52",
+      "trade_type": "P - Purchase",
+      "price": "$81.34",
+      "value": "+$4,371,986",
+      "watchlist": false
+    },
+    {
+      "ticker": "BMNR",
+      "company": "Bitmine Immersion Technologies, Inc.",
+      "insiders": 2,
+      "trade_date": "2026-12-02",
+      "filing_date": "2026-12-03 08:45:12",
+      "trade_type": "P - Purchase",
+      "price": "$14.24",
+      "value": "+$198,767",
+      "watchlist": false
+    },
+    {
+      "ticker": "GPRE",
+      "company": "Green Plains Inc.",
+      "insiders": 5,
+      "trade_date": "2026-12-02",
+      "filing_date": "2026-12-03 08:36:11",
+      "trade_type": "P - Purchase",
+      "price": "$11.74",
+      "value": "+$437,536",
+      "watchlist": false
+    },
+    {
+      "ticker": "UVV",
+      "company": "Universal Corp /Va/",
+      "insiders": 2,
+      "trade_date": "2026-11-30",
+      "filing_date": "2026-12-02 16:15:09",
+      "trade_type": "P - Purchase",
+      "price": "$32.98",
+      "value": "+$531,483",
+      "watchlist": false
+    },
+    {
+      "ticker": "BHR",
+      "company": "Braemar Hotels &amp; Resorts Inc.",
+      "insiders": 3,
+      "trade_date": "2026-11-27",
+      "filing_date": "2026-12-01 19:03:42",
+      "trade_type": "P - Purchase",
+      "price": "$3.55",
+      "value": "+$377,814",
+      "watchlist": false
+    },
+    {
+      "ticker": "GAM",
+      "company": "General American Investors Co Inc",
+      "insiders": 5,
+      "trade_date": "2026-12-01",
+      "filing_date": "2026-12-01 17:58:06",
+      "trade_type": "P - Purchase",
+      "price": "$22.80",
+      "value": "+$980,290",
+      "watchlist": false
+    },
+    {
+      "ticker": "BANC",
+      "company": "Banc of California, Inc.",
+      "insiders": 2,
+      "trade_date": "2026-11-27",
+      "filing_date": "2026-12-01 17:40:18",
+      "trade_type": "P - Purchase",
+      "price": "$20.97",
+      "value": "+$199,784",
+      "watchlist": false
+    },
+    {
+      "ticker": "APLD",
+      "company": "Applied Digital Corp.",
+      "insiders": 2,
+      "trade_date": "2026-11-27",
+      "filing_date": "2026-12-01 17:12:26",
+      "trade_type": "P - Purchase",
+      "price": "$17.47",
+      "value": "+$6,902,050",
+      "watchlist": false
+    },
+    {
+      "ticker": "BKD",
+      "company": "Brookdale Senior Living Inc.",
+      "insiders": 3,
+      "trade_date": "2026-12-01",
+      "filing_date": "2026-12-01 17:02:25",
+      "trade_type": "P - Purchase",
+      "price": "$9.10",
+      "value": "+$914,378",
+      "watchlist": false
+    },
+    {
       "ticker": "TMS",
       "company": "Teamshares Inc",
-      "insiders": 3,
-      "trade_date": "2026-11-23",
-      "filing_date": "2026-11-25 18:36:35",
+      "insiders": 4,
+      "trade_date": "2026-11-30",
+      "filing_date": "2026-12-01 16:52:14",
       "trade_type": "P - Purchase",
-      "price": "$4.32",
-      "value": "+$1,180,461",
+      "price": "$4.29",
+      "value": "+$1,819,594",
+      "watchlist": false
+    },
+    {
+      "ticker": "MOBI",
+      "company": "Mobia Medical, Inc.",
+      "insiders": 2,
+      "trade_date": "2026-11-25",
+      "filing_date": "2026-11-30 19:04:58",
+      "trade_type": "P - Purchase",
+      "price": "$13.54",
+      "value": "+$182,841",
+      "watchlist": false
+    },
+    {
+      "ticker": "CLW",
+      "company": "Clearwater Paper Corp",
+      "insiders": 2,
+      "trade_date": "2026-11-25",
+      "filing_date": "2026-11-30 17:54:48",
+      "trade_type": "P - Purchase",
+      "price": "$16.56",
+      "value": "+$155,688",
+      "watchlist": false
+    },
+    {
+      "ticker": "COHR",
+      "company": "Coherent Corp.",
+      "insiders": 3,
+      "trade_date": "2026-11-25",
+      "filing_date": "2026-11-30 16:59:34",
+      "trade_type": "P - Purchase",
+      "price": "$198.00",
+      "value": "+$53,293,153",
+      "watchlist": false
+    },
+    {
+      "ticker": "INR",
+      "company": "Infinity Natural Resources, Inc.",
+      "insiders": 4,
+      "trade_date": "2026-11-25",
+      "filing_date": "2026-11-30 16:28:09",
+      "trade_type": "P - Purchase",
+      "price": "$12.32",
+      "value": "+$1,027,158",
+      "watchlist": false
+    },
+    {
+      "ticker": "ETN",
+      "company": "Eaton Corp Plc",
+      "insiders": 4,
+      "trade_date": "2026-11-25",
+      "filing_date": "2026-11-30 16:15:11",
+      "trade_type": "P - Purchase",
+      "price": "$315.57",
+      "value": "+$820,480",
+      "watchlist": false
+    },
+    {
+      "ticker": "OTF",
+      "company": "Blue Owl Technology Finance Corp.",
+      "insiders": 2,
+      "trade_date": "2026-11-25",
+      "filing_date": "2026-11-30 16:15:03",
+      "trade_type": "P - Purchase",
+      "price": "$9.21",
+      "value": "+$700,503",
+      "watchlist": false
+    },
+    {
+      "ticker": "BORR",
+      "company": "Borr Drilling Ltd",
+      "insiders": 2,
+      "trade_date": "2026-11-27",
+      "filing_date": "2026-11-30 10:31:28",
+      "trade_type": "P - Purchase",
+      "price": "$3.99",
+      "value": "+$84,014,700",
+      "watchlist": false
+    },
+    {
+      "ticker": "LUMN",
+      "company": "Lumen Technologies, Inc.",
+      "insiders": 3,
+      "trade_date": "2026-11-25",
+      "filing_date": "2026-11-30 08:48:26",
+      "trade_type": "P - Purchase",
+      "price": "$3.87",
+      "value": "+$599,605",
+      "watchlist": false
+    },
+    {
+      "ticker": "GNL",
+      "company": "Global Net Lease, Inc.",
+      "insiders": 8,
+      "trade_date": "2026-11-27",
+      "filing_date": "2026-11-30 06:15:11",
+      "trade_type": "P - Purchase",
+      "price": "$6.08",
+      "value": "+$701,270",
       "watchlist": false
     },
     {
@@ -46,17 +310,6 @@
       "trade_type": "P - Purchase",
       "price": "$12.42",
       "value": "+$16,327,911",
-      "watchlist": false
-    },
-    {
-      "ticker": "COHR",
-      "company": "Coherent Corp.",
-      "insiders": 3,
-      "trade_date": "2026-11-23",
-      "filing_date": "2026-11-25 16:44:57",
-      "trade_type": "P - Purchase",
-      "price": "$198.10",
-      "value": "+$51,091,859",
       "watchlist": false
     },
     {
@@ -115,17 +368,6 @@
       "watchlist": false
     },
     {
-      "ticker": "BORR",
-      "company": "Borr Drilling Ltd",
-      "insiders": 2,
-      "trade_date": "2026-11-24",
-      "filing_date": "2026-11-25 08:41:58",
-      "trade_type": "P - Purchase",
-      "price": "$3.99",
-      "value": "+$81,926,850",
-      "watchlist": false
-    },
-    {
       "ticker": "DX",
       "company": "Dynex Capital Inc",
       "insiders": 3,
@@ -137,17 +379,6 @@
       "watchlist": false
     },
     {
-      "ticker": "SCOR",
-      "company": "Comscore, Inc.",
-      "insiders": 2,
-      "trade_date": "2026-11-24",
-      "filing_date": "2026-11-25 07:49:16",
-      "trade_type": "P - Purchase",
-      "price": "$3.66",
-      "value": "+$695,262",
-      "watchlist": false
-    },
-    {
       "ticker": "CTSO",
       "company": "Cytosorbents Corp",
       "insiders": 4,
@@ -156,17 +387,6 @@
       "trade_type": "P - Purchase",
       "price": "$5.18",
       "value": "+$469,996",
-      "watchlist": false
-    },
-    {
-      "ticker": "RMIX",
-      "company": "Suncrete, Inc.",
-      "insiders": 5,
-      "trade_date": "2026-11-20",
-      "filing_date": "2026-11-24 17:24:01",
-      "trade_type": "P - Purchase",
-      "price": "$6.35",
-      "value": "+$1,934,887",
       "watchlist": false
     },
     {
@@ -216,34 +436,23 @@
     {
       "ticker": "GRNT",
       "company": "Granite Ridge Resources, Inc.",
-      "insiders": 3,
+      "insiders": 2,
       "trade_date": "2026-11-23",
       "filing_date": "2026-11-24 10:39:45",
       "trade_type": "P - Purchase",
-      "price": "$5.13",
-      "value": "+$133,250",
+      "price": "$5.15",
+      "value": "+$108,050",
       "watchlist": false
     },
     {
       "ticker": "ENOV",
       "company": "Enovis Corp",
-      "insiders": 5,
+      "insiders": 4,
       "trade_date": "2026-11-19",
       "filing_date": "2026-11-23 21:00:05",
       "trade_type": "P - Purchase",
-      "price": "$21.93",
-      "value": "+$747,635",
-      "watchlist": false
-    },
-    {
-      "ticker": "FUN",
-      "company": "Six Flags Entertainment Corporation/New",
-      "insiders": 3,
-      "trade_date": "2026-11-19",
-      "filing_date": "2026-11-23 20:22:09",
-      "trade_type": "P - Purchase",
-      "price": "$10.88",
-      "value": "+$34,952,320",
+      "price": "$25.85",
+      "value": "+$348,044",
       "watchlist": false
     },
     {
@@ -255,17 +464,6 @@
       "trade_type": "P - Purchase",
       "price": "$19.40",
       "value": "+$771,936",
-      "watchlist": false
-    },
-    {
-      "ticker": "ETN",
-      "company": "Eaton Corp Plc",
-      "insiders": 3,
-      "trade_date": "2026-11-20",
-      "filing_date": "2026-11-23 16:15:37",
-      "trade_type": "P - Purchase",
-      "price": "$332.87",
-      "value": "+$316,223",
       "watchlist": false
     },
     {
@@ -302,17 +500,6 @@
       "watchlist": false
     },
     {
-      "ticker": "AIIR",
-      "company": "Air Global Plc",
-      "insiders": 2,
-      "trade_date": "2026-11-19",
-      "filing_date": "2026-11-23 16:05:04",
-      "trade_type": "P - Purchase",
-      "price": "$6.79",
-      "value": "+$165,897",
-      "watchlist": false
-    },
-    {
       "ticker": "KYN",
       "company": "Kayne Anderson Energy Infrastructure Fund, Inc.",
       "insiders": 3,
@@ -330,8 +517,8 @@
       "trade_date": "2026-11-18",
       "filing_date": "2026-11-23 13:31:36",
       "trade_type": "P - Purchase",
-      "price": "$23.81",
-      "value": "+$69,992,330",
+      "price": "$29.60",
+      "value": "+$67,765,030",
       "watchlist": false
     },
     {
@@ -343,17 +530,6 @@
       "trade_type": "P - Purchase",
       "price": "$5.27",
       "value": "+$3,246,665",
-      "watchlist": false
-    },
-    {
-      "ticker": "GNL",
-      "company": "Global Net Lease, Inc.",
-      "insiders": 7,
-      "trade_date": "2026-11-20",
-      "filing_date": "2026-11-23 06:22:27",
-      "trade_type": "P - Purchase",
-      "price": "$6.04",
-      "value": "+$636,280",
       "watchlist": false
     },
     {
@@ -522,17 +698,6 @@
       "watchlist": false
     },
     {
-      "ticker": "ITT",
-      "company": "Itt Inc.",
-      "insiders": 2,
-      "trade_date": "2026-11-18",
-      "filing_date": "2026-11-19 16:12:26",
-      "trade_type": "P - Purchase",
-      "price": "$202.88",
-      "value": "+$1,503,153",
-      "watchlist": false
-    },
-    {
       "ticker": "HMH",
       "company": "Hmh Holding Inc",
       "insiders": 2,
@@ -585,17 +750,6 @@
       "trade_type": "P - Purchase",
       "price": "$6.67",
       "value": "+$1,146,000",
-      "watchlist": false
-    },
-    {
-      "ticker": "CGON",
-      "company": "Cg Oncology, Inc.",
-      "insiders": 2,
-      "trade_date": "2026-11-18",
-      "filing_date": "2026-11-18 16:30:07",
-      "trade_type": "P - Purchase",
-      "price": "$78.98",
-      "value": "+$2,665,586",
       "watchlist": false
     },
     {
@@ -678,12 +832,12 @@
     {
       "ticker": "BLX",
       "company": "Bladex, Inc.",
-      "insiders": 3,
+      "insiders": 2,
       "trade_date": "2026-11-17",
       "filing_date": "2026-11-17 15:39:19",
       "trade_type": "P - Purchase",
-      "price": "$51.78",
-      "value": "+$298,841",
+      "price": "$50.70",
+      "value": "+$218,871",
       "watchlist": false
     },
     {
@@ -695,17 +849,6 @@
       "trade_type": "P - Purchase",
       "price": "$28.80",
       "value": "+$192,962",
-      "watchlist": false
-    },
-    {
-      "ticker": "CTEV",
-      "company": "Claritev Corp",
-      "insiders": 2,
-      "trade_date": "2026-11-11",
-      "filing_date": "2026-11-16 19:14:19",
-      "trade_type": "P - Purchase",
-      "price": "$25.29",
-      "value": "+$10,407,867",
       "watchlist": false
     },
     {
@@ -786,17 +929,6 @@
       "watchlist": false
     },
     {
-      "ticker": "GAM",
-      "company": "General American Investors Co Inc",
-      "insiders": 5,
-      "trade_date": "2026-11-13",
-      "filing_date": "2026-11-13 16:33:56",
-      "trade_type": "P - Purchase",
-      "price": "$23.04",
-      "value": "+$760,290",
-      "watchlist": false
-    },
-    {
       "ticker": "OBIO",
       "company": "Orchestra Biomed Holdings, Inc.",
       "insiders": 4,
@@ -810,12 +942,12 @@
     {
       "ticker": "LUCK",
       "company": "Lucky Strike Entertainment Corp",
-      "insiders": 3,
+      "insiders": 2,
       "trade_date": "2026-11-10",
       "filing_date": "2026-11-12 16:14:24",
       "trade_type": "P - Purchase",
-      "price": "$13.74",
-      "value": "+$965,695",
+      "price": "$4.79",
+      "value": "+$271,794",
       "watchlist": false
     },
     {
@@ -891,8 +1023,8 @@
       "trade_date": "2026-11-05",
       "filing_date": "2026-11-09 17:15:58",
       "trade_type": "P - Purchase",
-      "price": "$53.21",
-      "value": "+$442,465",
+      "price": "$51.74",
+      "value": "+$300,865",
       "watchlist": false
     },
     {
@@ -904,17 +1036,6 @@
       "trade_type": "P - Purchase",
       "price": "$292.08",
       "value": "+$603,431",
-      "watchlist": false
-    },
-    {
-      "ticker": "LUMN",
-      "company": "Lumen Technologies, Inc.",
-      "insiders": 2,
-      "trade_date": "2026-11-06",
-      "filing_date": "2026-11-09 16:20:11",
-      "trade_type": "P - Purchase",
-      "price": "$3.96",
-      "value": "+$494,605",
       "watchlist": false
     },
     {
@@ -981,127 +1102,6 @@
       "trade_type": "P - Purchase",
       "price": "$41.03",
       "value": "+$603,099",
-      "watchlist": false
-    },
-    {
-      "ticker": "PRLB",
-      "company": "Proto Labs Inc",
-      "insiders": 2,
-      "trade_date": "2026-11-02",
-      "filing_date": "2026-11-04 16:39:51",
-      "trade_type": "P - Purchase",
-      "price": "$68.86",
-      "value": "+$101,230",
-      "watchlist": false
-    },
-    {
-      "ticker": "ENPH",
-      "company": "Enphase Energy, Inc.",
-      "insiders": 2,
-      "trade_date": "2026-11-02",
-      "filing_date": "2026-11-03 17:04:19",
-      "trade_type": "P - Purchase",
-      "price": "$27.10",
-      "value": "+$298,104",
-      "watchlist": false
-    },
-    {
-      "ticker": "STRZ",
-      "company": "Starz Entertainment Corp /Cn/",
-      "insiders": 2,
-      "trade_date": "2026-11-02",
-      "filing_date": "2026-11-03 16:33:59",
-      "trade_type": "P - Purchase",
-      "price": "$22.16",
-      "value": "+$166,200",
-      "watchlist": false
-    },
-    {
-      "ticker": "SEVN",
-      "company": "Seven Hills Realty Trust",
-      "insiders": 2,
-      "trade_date": "2026-10-30",
-      "filing_date": "2026-11-02 16:13:23",
-      "trade_type": "P - Purchase",
-      "price": "$6.57",
-      "value": "+$98,550",
-      "watchlist": false
-    },
-    {
-      "ticker": "OCFC",
-      "company": "Oceanfirst Financial Corp",
-      "insiders": 2,
-      "trade_date": "2026-10-30",
-      "filing_date": "2026-11-02 11:49:49",
-      "trade_type": "P - Purchase",
-      "price": "$17.85",
-      "value": "+$267,777",
-      "watchlist": false
-    },
-    {
-      "ticker": "RAPP",
-      "company": "Rapport Therapeutics, Inc.",
-      "insiders": 7,
-      "trade_date": "2026-10-23",
-      "filing_date": "2026-10-30 19:32:45",
-      "trade_type": "P - Purchase",
-      "price": "$21.36",
-      "value": "+$22,023,905",
-      "watchlist": false
-    },
-    {
-      "ticker": "PNFP",
-      "company": "Pinnacle Financial Partners, Inc.",
-      "insiders": 3,
-      "trade_date": "2026-09-01",
-      "filing_date": "2026-10-29 16:41:11",
-      "trade_type": "P - Purchase",
-      "price": "$98.81",
-      "value": "+$1,290,941",
-      "watchlist": false
-    },
-    {
-      "ticker": "NPB",
-      "company": "Northpointe Bancshares Inc",
-      "insiders": 4,
-      "trade_date": "2026-09-01",
-      "filing_date": "2026-10-29 16:05:19",
-      "trade_type": "P - Purchase",
-      "price": "$15.95",
-      "value": "+$3,242,276",
-      "watchlist": false
-    },
-    {
-      "ticker": "ACN",
-      "company": "Accenture Plc",
-      "insiders": 2,
-      "trade_date": "2026-10-26",
-      "filing_date": "2026-10-28 06:45:40",
-      "trade_type": "P - Purchase",
-      "price": "$246.22",
-      "value": "+$3,200,889",
-      "watchlist": false
-    },
-    {
-      "ticker": "STC",
-      "company": "Stewart Information Services Corp",
-      "insiders": 5,
-      "trade_date": "2026-10-23",
-      "filing_date": "2026-10-27 16:35:46",
-      "trade_type": "P - Purchase",
-      "price": "$46.10",
-      "value": "+$460,970",
-      "watchlist": false
-    },
-    {
-      "ticker": "THRM",
-      "company": "Gentherm Inc",
-      "insiders": 2,
-      "trade_date": "2026-10-23",
-      "filing_date": "2026-10-26 17:43:38",
-      "trade_type": "P - Purchase",
-      "price": "$26.50",
-      "value": "+$662,600",
       "watchlist": false
     }
   ]
