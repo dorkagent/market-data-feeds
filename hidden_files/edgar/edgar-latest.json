@@ -15,8 +15,8 @@
     "BTCUSD"
   ],
   "window": {
-    "startdt": "2026-11-24",
-    "enddt": "2026-12-01"
+    "startdt": "2026-12-01",
+    "enddt": "2026-12-08"
   },
   "days": 7,
   "companies": [
@@ -69,9 +69,45 @@
       "ticker": "OKTA",
       "cik": "0001660134",
       "title": "Okta, Inc.",
-      "filings_8k": [],
-      "filings_8k_count": 0,
-      "notable": []
+      "filings_8k": [
+        {
+          "company": "Okta, Inc.  (OKTA)  (CIK 0001660134)",
+          "form": "8-K",
+          "file_date": "2026-12-01",
+          "items": [
+            "2.02",
+            "9.01"
+          ],
+          "event_tags": [
+            "earnings",
+            "other"
+          ],
+          "ciks": [
+            "0001660134"
+          ],
+          "ticker": "OKTA"
+        }
+      ],
+      "filings_8k_count": 1,
+      "notable": [
+        {
+          "company": "Okta, Inc.  (OKTA)  (CIK 0001660134)",
+          "form": "8-K",
+          "file_date": "2026-12-01",
+          "items": [
+            "2.02",
+            "9.01"
+          ],
+          "event_tags": [
+            "earnings",
+            "other"
+          ],
+          "ciks": [
+            "0001660134"
+          ],
+          "ticker": "OKTA"
+        }
+      ]
     },
     {
       "ticker": "SNPS",
@@ -85,9 +121,45 @@
       "ticker": "ACN",
       "cik": "0001467373",
       "title": "Accenture plc",
-      "filings_8k": [],
-      "filings_8k_count": 0,
-      "notable": []
+      "filings_8k": [
+        {
+          "company": "Accenture plc  (ACN)  (CIK 0001467373)",
+          "form": "8-K",
+          "file_date": "2026-12-07",
+          "items": [
+            "5.02",
+            "9.01"
+          ],
+          "event_tags": [
+            "leadership",
+            "other"
+          ],
+          "ciks": [
+            "0001467373"
+          ],
+          "ticker": "ACN"
+        }
+      ],
+      "filings_8k_count": 1,
+      "notable": [
+        {
+          "company": "Accenture plc  (ACN)  (CIK 0001467373)",
+          "form": "8-K",
+          "file_date": "2026-12-07",
+          "items": [
+            "5.02",
+            "9.01"
+          ],
+          "event_tags": [
+            "leadership",
+            "other"
+          ],
+          "ciks": [
+            "0001467373"
+          ],
+          "ticker": "ACN"
+        }
+      ]
     },
     {
       "ticker": "AMAT",
@@ -119,8 +191,97 @@
       "error": "ticker BTCUSD not found in SEC company_tickers.json"
     }
   ],
-  "flagged": [],
+  "flagged": [
+    {
+      "ticker": "OKTA",
+      "cik": "0001660134",
+      "title": "Okta, Inc.",
+      "filings_8k": [
+        {
+          "company": "Okta, Inc.  (OKTA)  (CIK 0001660134)",
+          "form": "8-K",
+          "file_date": "2026-12-01",
+          "items": [
+            "2.02",
+            "9.01"
+          ],
+          "event_tags": [
+            "earnings",
+            "other"
+          ],
+          "ciks": [
+            "0001660134"
+          ],
+          "ticker": "OKTA"
+        }
+      ],
+      "filings_8k_count": 1,
+      "notable": [
+        {
+          "company": "Okta, Inc.  (OKTA)  (CIK 0001660134)",
+          "form": "8-K",
+          "file_date": "2026-12-01",
+          "items": [
+            "2.02",
+            "9.01"
+          ],
+          "event_tags": [
+            "earnings",
+            "other"
+          ],
+          "ciks": [
+            "0001660134"
+          ],
+          "ticker": "OKTA"
+        }
+      ]
+    },
+    {
+      "ticker": "ACN",
+      "cik": "0001467373",
+      "title": "Accenture plc",
+      "filings_8k": [
+        {
+          "company": "Accenture plc  (ACN)  (CIK 0001467373)",
+          "form": "8-K",
+          "file_date": "2026-12-07",
+          "items": [
+            "5.02",
+            "9.01"
+          ],
+          "event_tags": [
+            "leadership",
+            "other"
+          ],
+          "ciks": [
+            "0001467373"
+          ],
+          "ticker": "ACN"
+        }
+      ],
+      "filings_8k_count": 1,
+      "notable": [
+        {
+          "company": "Accenture plc  (ACN)  (CIK 0001467373)",
+          "form": "8-K",
+          "file_date": "2026-12-07",
+          "items": [
+            "5.02",
+            "9.01"
+          ],
+          "event_tags": [
+            "leadership",
+            "other"
+          ],
+          "ciks": [
+            "0001467373"
+          ],
+          "ticker": "ACN"
+        }
+      ]
+    }
+  ],
   "source": "SEC EDGAR full-text search (efts.sec.gov, keyless)",
-  "generated_utc": "2026-12-01T06:59:29.360971+00:00",
+  "generated_utc": "2026-12-08T05:08:23.619203+00:00",
   "note": "Data feed only \u2014 context layer, never a trade trigger. 8-K/Form-4 event trigger informs the Monday rotation and the premarket brief; it never fires a trade alone."
 }
