@@ -1,22 +1,29 @@
 {
  "subreddit": "ValueInvesting",
- "generated_at": "2026-12-06T20:44:17.382295+00:00",
+ "generated_at": "2026-12-08T02:20:05.652727+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-11-22T12:25:26+00:00",
+ "window_start": "2026-11-23T13:26:49+00:00",
  "top_tickers": [
   {
    "ticker": "NVDA",
-   "mentions": 13,
+   "mentions": 12,
    "bull": 4,
    "bear": 6,
-   "engagement": 384
+   "engagement": 387
   },
   {
    "ticker": "NFLX",
    "mentions": 5,
    "bull": 2,
    "bear": 2,
-   "engagement": 485
+   "engagement": 512
+  },
+  {
+   "ticker": "RDDT",
+   "mentions": 4,
+   "bull": 4,
+   "bear": 1,
+   "engagement": 411
   },
   {
    "ticker": "BLZE",
@@ -40,25 +47,18 @@
    "engagement": 103
   },
   {
-   "ticker": "RDDT",
-   "mentions": 3,
-   "bull": 3,
-   "bear": 0,
-   "engagement": 410
-  },
-  {
-   "ticker": "GME",
-   "mentions": 3,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 3
+   "ticker": "ASTS",
+   "mentions": 2,
+   "bull": 0,
+   "bear": 1,
+   "engagement": 99
   },
   {
    "ticker": "AVGO",
    "mentions": 2,
    "bull": 2,
    "bear": 0,
-   "engagement": 11
+   "engagement": 15
   },
   {
    "ticker": "PLTR",
@@ -79,7 +79,14 @@
    "mentions": 2,
    "bull": 0,
    "bear": 0,
-   "engagement": 26
+   "engagement": 29
+  },
+  {
+   "ticker": "GME",
+   "mentions": 2,
+   "bull": 1,
+   "bear": 0,
+   "engagement": 2
   },
   {
    "ticker": "NBIS",
@@ -87,6 +94,27 @@
    "bull": 0,
    "bear": 2,
    "engagement": 4
+  },
+  {
+   "ticker": "XE",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 1
+  },
+  {
+   "ticker": "CRDO",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 18
+  },
+  {
+   "ticker": "IONQ",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 1
   },
   {
    "ticker": "ANT",
@@ -114,35 +142,7 @@
    "mentions": 1,
    "bull": 0,
    "bear": 0,
-   "engagement": 3
-  },
-  {
-   "ticker": "CTLP",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 8
-  },
-  {
-   "ticker": "ASTS",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 82
-  },
-  {
-   "ticker": "COHR",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 10
-  },
-  {
-   "ticker": "MGM",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 10
+   "engagement": 4
   }
  ],
  "top_posts": [
@@ -182,6 +182,13 @@
    "url": "https://www.reddit.com/r/ValueInvesting/comments/1y46v6e/"
   },
   {
+   "title": "Bitcoin dives 47% last 30 days. Mr. Buffett was right.",
+   "score": 300,
+   "num_comments": 435,
+   "created_utc": 1796476771,
+   "url": "https://www.reddit.com/r/ValueInvesting/comments/1ydhmhl/"
+  },
+  {
    "title": "23hr stock market trading is a bad thing for retail investors",
    "score": 289,
    "num_comments": 119,
@@ -194,13 +201,6 @@
    "num_comments": 38,
    "created_utc": 1795624291,
    "url": "https://www.reddit.com/r/ValueInvesting/comments/1y5bsll/"
-  },
-  {
-   "title": "Bitcoin dives 47% last 30 days. Mr. Buffett was right.",
-   "score": 268,
-   "num_comments": 388,
-   "created_utc": 1796476771,
-   "url": "https://www.reddit.com/r/ValueInvesting/comments/1ydhmhl/"
   },
   {
    "title": "Not a single stock on my actual value list gets talked about on here",
@@ -224,18 +224,18 @@
    "url": "https://www.reddit.com/r/ValueInvesting/comments/1y3jd6c/"
   },
   {
-   "title": "Nvidia is really a perfect example of how human psychology works in the stock market",
-   "score": 231,
-   "num_comments": 215,
-   "created_utc": 1795426381,
-   "url": "https://www.reddit.com/r/ValueInvesting/comments/1y3e21g/"
-  },
-  {
    "title": "Warren Buffett, legendary investor and the 'Oracle of Omaha,' dies at 96",
    "score": 226,
    "num_comments": 34,
    "created_utc": 1796166813,
    "url": "https://www.reddit.com/r/ValueInvesting/comments/1yaia9k/"
+  },
+  {
+   "title": "GOOG PE IS NOT 14!!!",
+   "score": 214,
+   "num_comments": 106,
+   "created_utc": 1796494208,
+   "url": "https://www.reddit.com/r/ValueInvesting/comments/1ydo725/"
   },
   {
    "title": "Anthropic and OpenAI are going to end up as the Rogers, Bell, and Telus of AI",
@@ -245,11 +245,11 @@
    "url": "https://www.reddit.com/r/ValueInvesting/comments/1yd3fjy/"
   },
   {
-   "title": "Dead Cat Bounce Today?",
-   "score": 192,
-   "num_comments": 271,
-   "created_utc": 1795424807,
-   "url": "https://www.reddit.com/r/ValueInvesting/comments/1y3dni3/"
+   "title": "To me, the \"China is uninvestable\" cliche is true more than ever today",
+   "score": 182,
+   "num_comments": 244,
+   "created_utc": 1795698583,
+   "url": "https://www.reddit.com/r/ValueInvesting/comments/1y60tv8/"
   }
  ]
 }

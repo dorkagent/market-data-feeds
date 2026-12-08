@@ -1,29 +1,22 @@
 {
  "subreddit": "stocks",
- "generated_at": "2026-12-06T20:43:58.520338+00:00",
+ "generated_at": "2026-12-08T02:19:44.217525+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-11-26T02:49:17+00:00",
+ "window_start": "2026-11-27T02:52:08+00:00",
  "top_tickers": [
   {
    "ticker": "NVDA",
    "mentions": 14,
    "bull": 6,
    "bear": 1,
-   "engagement": 1837
+   "engagement": 438
   },
   {
    "ticker": "TSLA",
-   "mentions": 6,
+   "mentions": 5,
    "bull": 0,
    "bear": 0,
-   "engagement": 6
-  },
-  {
-   "ticker": "PLTR",
-   "mentions": 3,
-   "bull": 1,
-   "bear": 1,
-   "engagement": 1396
+   "engagement": 5
   },
   {
    "ticker": "AMD",
@@ -33,25 +26,25 @@
    "engagement": 75
   },
   {
+   "ticker": "PLTR",
+   "mentions": 2,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 2
+  },
+  {
    "ticker": "MOD",
    "mentions": 2,
    "bull": 0,
    "bear": 0,
-   "engagement": 48
+   "engagement": 52
   },
   {
    "ticker": "CELH",
    "mentions": 2,
    "bull": 1,
    "bear": 0,
-   "engagement": 308
-  },
-  {
-   "ticker": "MU",
-   "mentions": 2,
-   "bull": 1,
-   "bear": 1,
-   "engagement": 34
+   "engagement": 311
   },
   {
    "ticker": "AMZN",
@@ -61,11 +54,46 @@
    "engagement": 1106
   },
   {
+   "ticker": "MU",
+   "mentions": 2,
+   "bull": 1,
+   "bear": 1,
+   "engagement": 34
+  },
+  {
    "ticker": "APLD",
    "mentions": 2,
    "bull": 0,
    "bear": 0,
    "engagement": 23
+  },
+  {
+   "ticker": "ORCL",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 1
+  },
+  {
+   "ticker": "CRWV",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 1
+  },
+  {
+   "ticker": "SMCI",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 2
+  },
+  {
+   "ticker": "NBIS",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 1
   },
   {
    "ticker": "MSFT",
@@ -115,34 +143,6 @@
    "bull": 0,
    "bear": 0,
    "engagement": 1
-  },
-  {
-   "ticker": "MRVL",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 65
-  },
-  {
-   "ticker": "TBCH",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 1,
-   "engagement": 7
-  },
-  {
-   "ticker": "CBRS",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 0
-  },
-  {
-   "ticker": "AMTM",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 67
   }
  ],
  "top_posts": [
@@ -175,6 +175,13 @@
    "url": "https://www.reddit.com/r/stocks/comments/1y6sgeg/"
   },
   {
+   "title": "Nvidia made a \"secret agreement\" in 2020 with the Chinese government that helped state-controlled companies circumvent U.S. export controls",
+   "score": 1448,
+   "num_comments": 186,
+   "created_utc": 1796665779,
+   "url": "https://www.reddit.com/r/stocks/comments/1yf9mn7/"
+  },
+  {
    "title": "Intel faced a choice: Give Trump 10% or face the consequences",
    "score": 1290,
    "num_comments": 237,
@@ -182,11 +189,11 @@
    "url": "https://www.reddit.com/r/stocks/comments/1y7pqqw/"
   },
   {
-   "title": "Trump accounts traded NVIDIA stock 44 times this year",
-   "score": 1288,
-   "num_comments": 78,
-   "created_utc": 1795737022,
-   "url": "https://www.reddit.com/r/stocks/comments/1y6f2aa/"
+   "title": "Breaking: Attorney General Blanche says DOJ has no evidence Nvidia or Jensen Huang committed crimes",
+   "score": 1203,
+   "num_comments": 363,
+   "created_utc": 1796572675,
+   "url": "https://www.reddit.com/r/stocks/comments/1yedcdl/"
   },
   {
    "title": "U.S. payrolls unexpectedly fell by 6,000 in November; unemployment rate at 4%",
@@ -194,13 +201,6 @@
    "num_comments": 272,
    "created_utc": 1796391372,
    "url": "https://www.reddit.com/r/stocks/comments/1ycob2z/"
-  },
-  {
-   "title": "Michael Burry says he\u2019s now almost entirely long. Is it real?",
-   "score": 1079,
-   "num_comments": 315,
-   "created_utc": 1795707446,
-   "url": "https://www.reddit.com/r/stocks/comments/1y643tl/"
   },
   {
    "title": "Berkshire Hathaway Announces the Passing of Warren E. Buffett, its Chairman Emeritus",
@@ -217,18 +217,18 @@
    "url": "https://www.reddit.com/r/stocks/comments/1yc8nc1/"
   },
   {
+   "title": "Nvidia CEO Huang told House lawmakers he met up with Alice Huang during his May 2026 trip to Beijing with President Trump",
+   "score": 867,
+   "num_comments": 84,
+   "created_utc": 1796496764,
+   "url": "https://www.reddit.com/r/stocks/comments/1ydp6j3/"
+  },
+  {
    "title": "Coding Gets Cheaper as Amazon ($AMZN) Enters the AI Race With an Open-Weight Model Up to 85% Cheaper Than Claude Opus 5.5",
    "score": 852,
    "num_comments": 221,
    "created_utc": 1796149372,
    "url": "https://www.reddit.com/r/stocks/comments/1yaav3x/"
-  },
-  {
-   "title": "Nvidia CEO Huang told House lawmakers he met up with Alice Huang during his May 2026 trip to Beijing with President Trump",
-   "score": 665,
-   "num_comments": 68,
-   "created_utc": 1796496764,
-   "url": "https://www.reddit.com/r/stocks/comments/1ydp6j3/"
   },
   {
    "title": "Nvidia Blackwell Chips Turn Up at China Site Tied to Alice Huang - Bloomberg",
@@ -245,11 +245,11 @@
    "url": "https://www.reddit.com/r/stocks/comments/1yamev2/"
   },
   {
-   "title": "Breaking: Attorney General Blanche says DOJ has no evidence Nvidia or Jensen Huang committed crimes",
-   "score": 489,
-   "num_comments": 180,
-   "created_utc": 1796572675,
-   "url": "https://www.reddit.com/r/stocks/comments/1yedcdl/"
+   "title": "S&P 500 falls 1.5%, Nasdaq slides nearly 2.5% as investors move out of Nvidia and other AI stocks",
+   "score": 457,
+   "num_comments": 195,
+   "created_utc": 1796407638,
+   "url": "https://www.reddit.com/r/stocks/comments/1ycv0b0/"
   }
  ]
 }

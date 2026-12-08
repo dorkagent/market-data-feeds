@@ -1,8 +1,8 @@
 {
  "subreddit": "options",
- "generated_at": "2026-12-06T20:44:38.997172+00:00",
+ "generated_at": "2026-12-08T02:20:23.799932+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-10-30T14:05:33+00:00",
+ "window_start": "2026-10-30T21:02:22+00:00",
  "top_tickers": [
   {
    "ticker": "SPY",
@@ -40,18 +40,18 @@
    "engagement": 15
   },
   {
+   "ticker": "QQQ",
+   "mentions": 3,
+   "bull": 2,
+   "bear": 2,
+   "engagement": 31
+  },
+  {
    "ticker": "MSTR",
    "mentions": 2,
    "bull": 2,
    "bear": 2,
    "engagement": 7
-  },
-  {
-   "ticker": "QQQ",
-   "mentions": 2,
-   "bull": 2,
-   "bear": 2,
-   "engagement": 29
   },
   {
    "ticker": "BTC",
@@ -66,13 +66,6 @@
    "bull": 2,
    "bear": 2,
    "engagement": 339
-  },
-  {
-   "ticker": "CRM",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 2
   },
   {
    "ticker": "MDB",
@@ -96,11 +89,18 @@
    "engagement": 2
   },
   {
+   "ticker": "CRM",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 2
+  },
+  {
    "ticker": "INTC",
    "mentions": 1,
    "bull": 1,
    "bear": 0,
-   "engagement": 40
+   "engagement": 46
   },
   {
    "ticker": "AAPL",

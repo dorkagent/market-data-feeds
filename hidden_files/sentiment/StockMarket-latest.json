@@ -1,15 +1,15 @@
 {
  "subreddit": "StockMarket",
- "generated_at": "2026-12-06T20:44:09.337266+00:00",
+ "generated_at": "2026-12-08T02:19:54.416127+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-11-12T14:00:44+00:00",
+ "window_start": "2026-11-13T18:12:12+00:00",
  "top_tickers": [
   {
    "ticker": "NVDA",
-   "mentions": 8,
+   "mentions": 7,
    "bull": 2,
    "bear": 2,
-   "engagement": 3018
+   "engagement": 1486
   },
   {
    "ticker": "GOAI",
@@ -33,18 +33,11 @@
    "engagement": 4
   },
   {
-   "ticker": "APD",
-   "mentions": 2,
-   "bull": 2,
-   "bear": 2,
-   "engagement": 8
-  },
-  {
    "ticker": "NFLX",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
-   "engagement": 74
+   "engagement": 227
   },
   {
    "ticker": "TLT",
@@ -52,6 +45,13 @@
    "bull": 1,
    "bear": 0,
    "engagement": 10
+  },
+  {
+   "ticker": "APD",
+   "mentions": 1,
+   "bull": 1,
+   "bear": 1,
+   "engagement": 0
   },
   {
    "ticker": "AMZN",
@@ -96,14 +96,14 @@
    "engagement": 41
   },
   {
-   "ticker": "TGT",
+   "ticker": "WMT",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
    "engagement": 6
   },
   {
-   "ticker": "WMT",
+   "ticker": "TGT",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
@@ -122,27 +122,6 @@
    "bull": 0,
    "bear": 1,
    "engagement": 18
-  },
-  {
-   "ticker": "MOD",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 10
-  },
-  {
-   "ticker": "MSFT",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 1
-  },
-  {
-   "ticker": "AMD",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 1
   }
  ],
  "top_posts": [
@@ -203,18 +182,18 @@
    "url": "https://www.reddit.com/r/StockMarket/comments/1xxqkww/"
   },
   {
+   "title": "This is so poetic for him - nana says hi",
+   "score": 3150,
+   "num_comments": 33,
+   "created_utc": 1796502133,
+   "url": "https://www.reddit.com/r/StockMarket/comments/1ydr9nk/"
+  },
+  {
    "title": "The markets are Broken and you should be worried",
    "score": 3114,
    "num_comments": 650,
    "created_utc": 1795451764,
    "url": "https://www.reddit.com/r/StockMarket/comments/1y3mxrf/"
-  },
-  {
-   "title": "This is so poetic for him - nana says hi",
-   "score": 2783,
-   "num_comments": 32,
-   "created_utc": 1796502133,
-   "url": "https://www.reddit.com/r/StockMarket/comments/1ydr9nk/"
   },
   {
    "title": "It\u2019s only the first day, and already so many stocks have crashed. What a bloodbath.",
