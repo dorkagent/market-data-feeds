@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2026-12-01T06:01:55.295113+00:00",
+  "generated_utc": "2026-12-08T04:34:41.731013+00:00",
   "note": "Context layer \u2014 informs, never triggers trades alone. Weekly 8-K/10-K/10-Q keyword radar; a hit is a flag for the news pass, not a trade signal.",
   "source": "SEC EDGAR full-text search (efts.sec.gov, keyless)",
   "status": "ok",
   "window": {
-    "startdt": "2026-11-24",
-    "enddt": "2026-12-01",
+    "startdt": "2026-12-01",
+    "enddt": "2026-12-08",
     "forms": "8-K,10-K,10-Q"
   },
   "keywords": {
@@ -20,124 +20,124 @@
       "other_sample": []
     },
     "going concern": {
-      "total_hits": 88,
+      "total_hits": 93,
       "watchlist_hits": [],
       "other_sample": [
         {
           "ticker": null,
-          "company": "BriaCell Therapeutics Corp.  (BCTX, BCTXL, BCTXZ)  (CIK 0001610820)",
-          "form": "8-K",
-          "file_date": "2026-11-30",
-          "watchlist": false
-        },
-        {
-          "ticker": null,
-          "company": "Algorhythm Holdings, Inc.  (RIME)  (CIK 0000923601)",
-          "form": "8-K/A",
-          "file_date": "2026-11-30",
-          "watchlist": false
-        },
-        {
-          "ticker": null,
-          "company": "Minerva Gold Inc.  (MINR)  (CIK 0001854816)",
+          "company": "ACRO BIOMEDICAL CO., LTD.  (CIK 0001622996)",
           "form": "10-Q",
-          "file_date": "2026-11-27",
+          "file_date": "2026-12-02",
           "watchlist": false
         },
         {
           "ticker": null,
-          "company": "ORIGIN TEA INC.  (CIK 0001681769)",
-          "form": "10-K/A",
-          "file_date": "2026-11-30",
+          "company": "APEX 11 INC.  (CIK 0001578329)",
+          "form": "10-Q",
+          "file_date": "2026-12-02",
           "watchlist": false
         },
         {
           "ticker": null,
-          "company": "CANNAPHARMARX, INC.  (CPMD)  (CIK 0001081938)",
+          "company": "Artificial Intelligence Technology Solutions Inc.  (AITX)  (CIK 0001498148)",
           "form": "8-K",
-          "file_date": "2026-11-25",
+          "file_date": "2026-12-03",
+          "watchlist": false
+        },
+        {
+          "ticker": null,
+          "company": "Exodus Movement, Inc.  (EXOD)  (CIK 0001821534)",
+          "form": "8-K/A",
+          "file_date": "2026-12-04",
+          "watchlist": false
+        },
+        {
+          "ticker": null,
+          "company": "Goliath Film & Media Holdings  (GFMH)  (CIK 0000820771)",
+          "form": "10-Q",
+          "file_date": "2026-12-01",
           "watchlist": false
         }
       ]
     },
     "restatement": {
-      "total_hits": 115,
+      "total_hits": 92,
       "watchlist_hits": [],
       "other_sample": [
         {
           "ticker": null,
-          "company": "CENTRAL GARDEN & PET CO  (CENT, CENTA)  (CIK 0000887733)",
-          "form": "10-K",
-          "file_date": "2026-11-25",
-          "watchlist": false
-        },
-        {
-          "ticker": null,
-          "company": "TFS Financial CORP  (TFSL)  (CIK 0001381668)",
-          "form": "10-K",
-          "file_date": "2026-11-24",
-          "watchlist": false
-        },
-        {
-          "ticker": null,
-          "company": "Magnera Corp  (MAGN)  (CIK 0000041719)",
-          "form": "10-K",
-          "file_date": "2026-11-25",
-          "watchlist": false
-        },
-        {
-          "ticker": null,
-          "company": "American Resources Corp  (AREC)  (CIK 0001590715)",
-          "form": "8-K/A",
-          "file_date": "2026-11-25",
-          "watchlist": false
-        },
-        {
-          "ticker": null,
-          "company": "American Resources Corp  (AREC)  (CIK 0001590715)",
+          "company": "VISIUM TECHNOLOGIES, INC.  (VISM)  (CIK 0001082733)",
           "form": "8-K",
-          "file_date": "2026-11-24",
+          "file_date": "2026-12-01",
+          "watchlist": false
+        },
+        {
+          "ticker": null,
+          "company": "Netcapital Inc.  (NCPL, NCPLW)  (CIK 0001414767)",
+          "form": "8-K",
+          "file_date": "2026-12-03",
+          "watchlist": false
+        },
+        {
+          "ticker": null,
+          "company": "COPART INC  (CPRT)  (CIK 0000900075)",
+          "form": "8-K",
+          "file_date": "2026-12-07",
+          "watchlist": false
+        },
+        {
+          "ticker": null,
+          "company": "Rainmaker Worldwide Inc.  (RAKR)  (CIK 0001872292)",
+          "form": "10-Q",
+          "file_date": "2026-12-03",
+          "watchlist": false
+        },
+        {
+          "ticker": null,
+          "company": "CHARLES RIVER LABORATORIES INTERNATIONAL, INC.  (CRL)  (CIK 0001100682)",
+          "form": "8-K",
+          "file_date": "2026-12-04",
           "watchlist": false
         }
       ]
     },
     "Chapter 11": {
-      "total_hits": 20,
+      "total_hits": 19,
       "watchlist_hits": [],
       "other_sample": [
         {
           "ticker": null,
-          "company": "SANGAMO THERAPEUTICS, INC  (SGMOQ)  (CIK 0001001233)",
+          "company": "Innventure, Inc.  (INV, INVLW)  (CIK 0002001557)",
           "form": "8-K",
-          "file_date": "2026-11-30",
+          "file_date": "2026-12-03",
+          "watchlist": false
+        },
+        {
+          "ticker": null,
+          "company": "Innventure, Inc.  (INV, INVLW)  (CIK 0002001557)",
+          "form": "8-K",
+          "file_date": "2026-12-04",
+          "watchlist": false
+        },
+        {
+          "ticker": null,
+          "company": "Innventure, Inc.  (INV, INVLW)  (CIK 0002001557)",
+          "form": "8-K",
+          "file_date": "2026-12-03",
           "watchlist": false
         },
         {
           "ticker": null,
           "company": "AMERICAS CARMART INC  (CRMT)  (CIK 0000799850)",
           "form": "8-K",
-          "file_date": "2026-11-24",
-          "watchlist": false
-        },
-        {
-          "ticker": null,
-          "company": "SANGAMO THERAPEUTICS, INC  (SGMOQ)  (CIK 0001001233)",
-          "form": "8-K",
-          "file_date": "2026-11-30",
-          "watchlist": false
-        },
-        {
-          "ticker": null,
-          "company": "AMERICAS CARMART INC  (CRMT)  (CIK 0000799850)",
-          "form": "8-K/A",
-          "file_date": "2026-11-25",
+          "file_date": "2026-12-03",
           "watchlist": false
         },
         {
           "ticker": null,
           "company": "AMERICAS CARMART INC  (CRMT)  (CIK 0000799850)",
           "form": "8-K",
-          "file_date": "2026-11-24",
+          "file_date": "2026-12-03",
           "watchlist": false
         }
       ]
