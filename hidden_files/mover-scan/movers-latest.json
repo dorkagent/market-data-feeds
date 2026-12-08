@@ -1,166 +1,168 @@
 {
- "generated_at": "2026-12-08T00:38:47.243068+00:00",
+ "generated_at": "2026-12-08T22:30:07.294016+00:00",
  "universe": "US-listed, price >= $5, |move| >= 3% (premarket: no volume filter)",
  "top_movers": [
   {
-   "symbol": "ARM",
-   "pct_change": -10.2,
-   "price": 161.29,
-   "market_cap": "171,621,471,595",
+   "symbol": "TSLA",
+   "pct_change": -10.4,
+   "price": 368.08,
+   "market_cap": "1,454,931,144,764",
    "direction": "down"
   },
   {
-   "symbol": "ORCL",
-   "pct_change": -9.5,
-   "price": 97.46,
-   "market_cap": "294,693,310,560",
-   "direction": "down"
-  },
-  {
-   "symbol": "AMD",
+   "symbol": "ANT",
    "pct_change": -8.1,
-   "price": 450.63,
-   "market_cap": "746,386,359,081",
+   "price": 115.83,
+   "market_cap": "1,531,231,164,829",
    "direction": "down"
   },
   {
-   "symbol": "NVDA",
-   "pct_change": -7.9,
-   "price": 138.63,
-   "market_cap": "3,340,983,000,000",
+   "symbol": "CRWD",
+   "pct_change": -8.1,
+   "price": 245.56,
+   "market_cap": "253,073,281,697",
    "direction": "down"
   },
   {
-   "symbol": "AVGO",
-   "pct_change": -7.9,
-   "price": 316.91,
-   "market_cap": "1,512,811,040,517",
-   "direction": "down"
-  },
-  {
-   "symbol": "INTC",
-   "pct_change": -7.3,
-   "price": 58.47,
-   "market_cap": "310,741,475,000",
-   "direction": "down"
-  },
-  {
-   "symbol": "LRCX",
-   "pct_change": -6.9,
-   "price": 196.41,
-   "market_cap": "245,343,430,255",
+   "symbol": "MU",
+   "pct_change": -6.8,
+   "price": 677.49,
+   "market_cap": "767,426,091,555",
    "direction": "down"
   },
   {
    "symbol": "GEV",
-   "pct_change": -6.7,
-   "price": 785.0,
-   "market_cap": "207,771,496,810",
+   "pct_change": -6.8,
+   "price": 731.41,
+   "market_cap": "193,587,452,843",
    "direction": "down"
   },
   {
-   "symbol": "AMAT",
-   "pct_change": -6.6,
-   "price": 321.4,
-   "market_cap": "255,066,186,167",
+   "symbol": "DELL",
+   "pct_change": -6.0,
+   "price": 334.01,
+   "market_cap": "212,370,995,691",
+   "direction": "down"
+  },
+  {
+   "symbol": "NVDA",
+   "pct_change": -5.8,
+   "price": 130.82,
+   "market_cap": "3,152,762,000,000",
    "direction": "down"
   },
   {
    "symbol": "SKHY",
    "pct_change": -5.8,
-   "price": 132.27,
-   "market_cap": "964,070,396,850",
+   "price": 124.68,
+   "market_cap": "908,749,505,400",
    "direction": "down"
   },
   {
-   "symbol": "DELL",
-   "pct_change": -5.7,
-   "price": 354.71,
-   "market_cap": "225,529,140,553",
-   "direction": "down"
-  },
-  {
-   "symbol": "KLAC",
-   "pct_change": -5.6,
-   "price": 145.67,
-   "market_cap": "189,802,537,906",
-   "direction": "down"
-  },
-  {
-   "symbol": "SPCX",
-   "pct_change": -4.8,
-   "price": 132.02,
-   "market_cap": "1,792,972,030,862",
+   "symbol": "AMD",
+   "pct_change": -5.0,
+   "price": 428.76,
+   "market_cap": "710,162,695,159",
    "direction": "down"
   },
   {
    "symbol": "TSM",
+   "pct_change": -4.9,
+   "price": 340.75,
+   "market_cap": "1,767,301,546,038",
+   "direction": "down"
+  },
+  {
+   "symbol": "INTC",
+   "pct_change": -4.9,
+   "price": 55.62,
+   "market_cap": "295,593,725,000",
+   "direction": "down"
+  },
+  {
+   "symbol": "ARM",
    "pct_change": -4.7,
-   "price": 358.47,
-   "market_cap": "1,859,206,412,937",
+   "price": 153.82,
+   "market_cap": "163,672,978,863",
    "direction": "down"
   },
   {
-   "symbol": "MU",
-   "pct_change": -4.5,
-   "price": 727.11,
-   "market_cap": "823,629,130,230",
+   "symbol": "META",
+   "pct_change": 4.0,
+   "price": 650.8,
+   "market_cap": "1,663,601,807,452",
+   "direction": "up"
+  },
+  {
+   "symbol": "APH",
+   "pct_change": -4.0,
+   "price": 76.16,
+   "market_cap": "188,046,585,772",
    "direction": "down"
   },
   {
-   "symbol": "TXN",
-   "pct_change": -4.3,
-   "price": 282.09,
-   "market_cap": "257,765,468,440",
+   "symbol": "CAT",
+   "pct_change": -3.9,
+   "price": 563.64,
+   "market_cap": "257,920,668,204",
    "direction": "down"
   },
   {
-   "symbol": "ADI",
-   "pct_change": -4.3,
-   "price": 350.13,
-   "market_cap": "168,999,492,484",
+   "symbol": "SHOP",
+   "pct_change": 3.8,
+   "price": 147.07,
+   "market_cap": "189,208,792,452",
+   "direction": "up"
+  },
+  {
+   "symbol": "KLAC",
+   "pct_change": -3.7,
+   "price": 140.21,
+   "market_cap": "182,688,363,011",
    "direction": "down"
   },
   {
    "symbol": "QCOM",
-   "pct_change": -4.2,
-   "price": 161.95,
-   "market_cap": "173,286,500,000",
+   "pct_change": -3.7,
+   "price": 155.96,
+   "market_cap": "166,877,200,000",
    "direction": "down"
   },
   {
-   "symbol": "ANT",
-   "pct_change": 4.1,
-   "price": 126.0,
-   "market_cap": "1,665,674,926,776",
-   "direction": "up"
+   "symbol": "ACN",
+   "pct_change": -3.4,
+   "price": 248.02,
+   "market_cap": "165,856,632,328",
+   "direction": "down"
   },
   {
-   "symbol": "MSFT",
-   "pct_change": -3.7,
-   "price": 450.02,
-   "market_cap": "3,341,936,072,291",
+   "symbol": "LRCX",
+   "pct_change": -3.1,
+   "price": 190.43,
+   "market_cap": "237,879,633,530",
    "direction": "down"
   }
  ],
  "setup_routing": {
   "setup_a_candidates": [
-   "ANT"
+   "META",
+   "SHOP"
   ],
   "setup_b_candidates": [
-   "ANT"
+   "META",
+   "SHOP"
   ],
   "setup_c_candidates": [
-   "ARM",
-   "ORCL",
-   "AMD",
-   "NVDA",
-   "AVGO",
-   "INTC",
-   "LRCX",
+   "TSLA",
+   "ANT",
+   "CRWD",
+   "MU",
    "GEV",
-   "AMAT",
-   "SKHY"
+   "DELL",
+   "NVDA",
+   "SKHY",
+   "AMD",
+   "TSM"
   ]
  },
  "count": 20
