@@ -1,29 +1,29 @@
 {
  "subreddit": "ValueInvesting",
- "generated_at": "2026-12-08T02:20:05.652727+00:00",
+ "generated_at": "2026-12-08T23:39:02.898918+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-11-23T13:26:49+00:00",
+ "window_start": "2026-11-23T20:07:42+00:00",
  "top_tickers": [
   {
    "ticker": "NVDA",
-   "mentions": 12,
+   "mentions": 7,
    "bull": 4,
-   "bear": 6,
-   "engagement": 387
-  },
-  {
-   "ticker": "NFLX",
-   "mentions": 5,
-   "bull": 2,
-   "bear": 2,
-   "engagement": 512
+   "bear": 1,
+   "engagement": 232
   },
   {
    "ticker": "RDDT",
+   "mentions": 5,
+   "bull": 5,
+   "bear": 2,
+   "engagement": 528
+  },
+  {
+   "ticker": "NFLX",
    "mentions": 4,
-   "bull": 4,
-   "bear": 1,
-   "engagement": 411
+   "bull": 2,
+   "bear": 2,
+   "engagement": 439
   },
   {
    "ticker": "BLZE",
@@ -51,14 +51,14 @@
    "mentions": 2,
    "bull": 0,
    "bear": 1,
-   "engagement": 99
+   "engagement": 98
   },
   {
    "ticker": "AVGO",
    "mentions": 2,
    "bull": 2,
    "bear": 0,
-   "engagement": 15
+   "engagement": 17
   },
   {
    "ticker": "PLTR",
@@ -72,7 +72,7 @@
    "mentions": 2,
    "bull": 2,
    "bear": 0,
-   "engagement": 11
+   "engagement": 14
   },
   {
    "ticker": "CRWD",
@@ -89,67 +89,67 @@
    "engagement": 2
   },
   {
-   "ticker": "NBIS",
-   "mentions": 2,
-   "bull": 0,
-   "bear": 2,
-   "engagement": 4
-  },
-  {
-   "ticker": "XE",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 1
-  },
-  {
-   "ticker": "CRDO",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 18
-  },
-  {
-   "ticker": "IONQ",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 1
-  },
-  {
-   "ticker": "ANT",
+   "ticker": "CI",
    "mentions": 1,
    "bull": 1,
-   "bear": 1,
-   "engagement": 41
-  },
-  {
-   "ticker": "SMRT",
-   "mentions": 1,
-   "bull": 0,
    "bear": 0,
-   "engagement": 35
+   "engagement": 5
   },
   {
-   "ticker": "GRND",
+   "ticker": "VC",
    "mentions": 1,
-   "bull": 0,
+   "bull": 1,
    "bear": 0,
    "engagement": 1
   },
   {
-   "ticker": "SILC",
+   "ticker": "MAAS",
    "mentions": 1,
-   "bull": 0,
+   "bull": 1,
    "bear": 0,
-   "engagement": 4
+   "engagement": 1
+  },
+  {
+   "ticker": "INDI",
+   "mentions": 1,
+   "bull": 1,
+   "bear": 0,
+   "engagement": 1
+  },
+  {
+   "ticker": "IREN",
+   "mentions": 1,
+   "bull": 1,
+   "bear": 0,
+   "engagement": 1
+  },
+  {
+   "ticker": "ENVX",
+   "mentions": 1,
+   "bull": 1,
+   "bear": 0,
+   "engagement": 1
+  },
+  {
+   "ticker": "APLD",
+   "mentions": 1,
+   "bull": 1,
+   "bear": 0,
+   "engagement": 1
+  },
+  {
+   "ticker": "ALGM",
+   "mentions": 1,
+   "bull": 1,
+   "bear": 0,
+   "engagement": 1
   }
  ],
  "top_posts": [
   {
    "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
-   "score": 1901,
-   "num_comments": 264,
+   "score": 1915,
+   "num_comments": 266,
    "created_utc": 1796166558,
    "url": "https://www.reddit.com/r/ValueInvesting/comments/1yai6ot/"
   },
@@ -182,18 +182,18 @@
    "url": "https://www.reddit.com/r/ValueInvesting/comments/1y46v6e/"
   },
   {
+   "title": "23hr stock market trading is a bad thing for retail investors",
+   "score": 341,
+   "num_comments": 142,
+   "created_utc": 1796145738,
+   "url": "https://www.reddit.com/r/ValueInvesting/comments/1ya98d2/"
+  },
+  {
    "title": "Bitcoin dives 47% last 30 days. Mr. Buffett was right.",
    "score": 300,
    "num_comments": 435,
    "created_utc": 1796476771,
    "url": "https://www.reddit.com/r/ValueInvesting/comments/1ydhmhl/"
-  },
-  {
-   "title": "23hr stock market trading is a bad thing for retail investors",
-   "score": 289,
-   "num_comments": 119,
-   "created_utc": 1796145738,
-   "url": "https://www.reddit.com/r/ValueInvesting/comments/1ya98d2/"
   },
   {
    "title": "Big Tech Is Spending Trillions Building AI. Apple Is Betting It Can Collect the Profits Without Paying the Bill.",
@@ -217,16 +217,9 @@
    "url": "https://www.reddit.com/r/ValueInvesting/comments/1yb01ge/"
   },
   {
-   "title": "NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director",
-   "score": 240,
-   "num_comments": 322,
-   "created_utc": 1795443380,
-   "url": "https://www.reddit.com/r/ValueInvesting/comments/1y3jd6c/"
-  },
-  {
    "title": "Warren Buffett, legendary investor and the 'Oracle of Omaha,' dies at 96",
-   "score": 226,
-   "num_comments": 34,
+   "score": 233,
+   "num_comments": 35,
    "created_utc": 1796166813,
    "url": "https://www.reddit.com/r/ValueInvesting/comments/1yaia9k/"
   },
@@ -250,6 +243,13 @@
    "num_comments": 244,
    "created_utc": 1795698583,
    "url": "https://www.reddit.com/r/ValueInvesting/comments/1y60tv8/"
+  },
+  {
+   "title": "What Buffett Actually Did That You Can Copy",
+   "score": 156,
+   "num_comments": 35,
+   "created_utc": 1796319436,
+   "url": "https://www.reddit.com/r/ValueInvesting/comments/1yc054i/"
   }
  ]
 }

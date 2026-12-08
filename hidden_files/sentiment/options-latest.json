@@ -1,22 +1,22 @@
 {
  "subreddit": "options",
- "generated_at": "2026-12-08T02:20:23.799932+00:00",
+ "generated_at": "2026-12-08T23:39:19.609476+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-10-30T21:02:22+00:00",
+ "window_start": "2026-10-31T14:55:36+00:00",
  "top_tickers": [
   {
    "ticker": "SPY",
    "mentions": 19,
    "bull": 13,
    "bear": 14,
-   "engagement": 963
+   "engagement": 948
   },
   {
    "ticker": "NVDA",
-   "mentions": 16,
-   "bull": 6,
-   "bear": 11,
-   "engagement": 1906
+   "mentions": 17,
+   "bull": 7,
+   "bear": 12,
+   "engagement": 1966
   },
   {
    "ticker": "TSLA",
@@ -37,7 +37,7 @@
    "mentions": 4,
    "bull": 2,
    "bear": 1,
-   "engagement": 15
+   "engagement": 14
   },
   {
    "ticker": "QQQ",
@@ -75,13 +75,6 @@
    "engagement": 2
   },
   {
-   "ticker": "SNOW",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 2
-  },
-  {
    "ticker": "OKTA",
    "mentions": 1,
    "bull": 0,
@@ -90,6 +83,13 @@
   },
   {
    "ticker": "CRM",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 2
+  },
+  {
+   "ticker": "SNOW",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
@@ -224,6 +224,13 @@
    "url": "https://www.reddit.com/r/options/comments/1y71pm0/"
   },
   {
+   "title": "100% profit in 20min",
+   "score": 119,
+   "num_comments": 40,
+   "created_utc": 1796140752,
+   "url": "https://www.reddit.com/r/options/comments/1ya70l9/"
+  },
+  {
    "title": "NVDA bullish setup: $125 short put funding a $150/$160 call spread. $37 credit, $1,037 max profit.",
    "score": 114,
    "num_comments": 37,
@@ -243,13 +250,6 @@
    "num_comments": 96,
    "created_utc": 1794371327,
    "url": "https://www.reddit.com/r/options/comments/1xt8fjz/"
-  },
-  {
-   "title": "If your goal is to collect premium, the short strangle is the best way to do it. Prove me wrong",
-   "score": 103,
-   "num_comments": 117,
-   "created_utc": 1794253354,
-   "url": "https://www.reddit.com/r/options/comments/1xs1jtp/"
   }
  ]
 }

@@ -1,22 +1,29 @@
 {
  "subreddit": "stocks",
- "generated_at": "2026-12-08T02:19:44.217525+00:00",
+ "generated_at": "2026-12-08T23:38:36.195792+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-11-27T02:52:08+00:00",
+ "window_start": "2026-11-28T00:07:14+00:00",
  "top_tickers": [
   {
    "ticker": "NVDA",
-   "mentions": 14,
-   "bull": 6,
-   "bear": 1,
-   "engagement": 438
+   "mentions": 15,
+   "bull": 7,
+   "bear": 2,
+   "engagement": 537
   },
   {
    "ticker": "TSLA",
-   "mentions": 5,
+   "mentions": 4,
    "bull": 0,
    "bear": 0,
-   "engagement": 5
+   "engagement": 4
+  },
+  {
+   "ticker": "SMCI",
+   "mentions": 3,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 4
   },
   {
    "ticker": "AMD",
@@ -47,13 +54,6 @@
    "engagement": 311
   },
   {
-   "ticker": "AMZN",
-   "mentions": 2,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 1106
-  },
-  {
    "ticker": "MU",
    "mentions": 2,
    "bull": 1,
@@ -61,32 +61,39 @@
    "engagement": 34
   },
   {
-   "ticker": "APLD",
+   "ticker": "AMZN",
    "mentions": 2,
+   "bull": 1,
+   "bear": 0,
+   "engagement": 1301
+  },
+  {
+   "ticker": "SPY",
+   "mentions": 1,
    "bull": 0,
    "bear": 0,
-   "engagement": 23
+   "engagement": 10
+  },
+  {
+   "ticker": "ASTS",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 1
   },
   {
    "ticker": "ORCL",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
-   "engagement": 1
+   "engagement": 50
   },
   {
    "ticker": "CRWV",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
-   "engagement": 1
-  },
-  {
-   "ticker": "SMCI",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 2
+   "engagement": 50
   },
   {
    "ticker": "NBIS",
@@ -136,13 +143,6 @@
    "bull": 0,
    "bear": 0,
    "engagement": 1
-  },
-  {
-   "ticker": "NLST",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 1
   }
  ],
  "top_posts": [
@@ -168,16 +168,9 @@
    "url": "https://www.reddit.com/r/stocks/comments/1y7bopc/"
   },
   {
-   "title": "GameStop CEO Ryan Cohen says digital-only GTA 6 'hurts consumers,' defends right to sell, trade or lend physical game copies",
-   "score": 1805,
-   "num_comments": 301,
-   "created_utc": 1795783741,
-   "url": "https://www.reddit.com/r/stocks/comments/1y6sgeg/"
-  },
-  {
    "title": "Nvidia made a \"secret agreement\" in 2020 with the Chinese government that helped state-controlled companies circumvent U.S. export controls",
-   "score": 1448,
-   "num_comments": 186,
+   "score": 2650,
+   "num_comments": 262,
    "created_utc": 1796665779,
    "url": "https://www.reddit.com/r/stocks/comments/1yf9mn7/"
   },
@@ -190,8 +183,8 @@
   },
   {
    "title": "Breaking: Attorney General Blanche says DOJ has no evidence Nvidia or Jensen Huang committed crimes",
-   "score": 1203,
-   "num_comments": 363,
+   "score": 1247,
+   "num_comments": 374,
    "created_utc": 1796572675,
    "url": "https://www.reddit.com/r/stocks/comments/1yedcdl/"
   },
@@ -203,9 +196,16 @@
    "url": "https://www.reddit.com/r/stocks/comments/1ycob2z/"
   },
   {
+   "title": "Coding Gets Cheaper as Amazon ($AMZN) Enters the AI Race With an Open-Weight Model Up to 85% Cheaper Than Claude Opus 5.5",
+   "score": 1037,
+   "num_comments": 231,
+   "created_utc": 1796149372,
+   "url": "https://www.reddit.com/r/stocks/comments/1yaav3x/"
+  },
+  {
    "title": "Berkshire Hathaway Announces the Passing of Warren E. Buffett, its Chairman Emeritus",
-   "score": 909,
-   "num_comments": 80,
+   "score": 908,
+   "num_comments": 79,
    "created_utc": 1796167172,
    "url": "https://www.reddit.com/r/stocks/comments/1yaif9k/"
   },
@@ -224,20 +224,6 @@
    "url": "https://www.reddit.com/r/stocks/comments/1ydp6j3/"
   },
   {
-   "title": "Coding Gets Cheaper as Amazon ($AMZN) Enters the AI Race With an Open-Weight Model Up to 85% Cheaper Than Claude Opus 5.5",
-   "score": 852,
-   "num_comments": 221,
-   "created_utc": 1796149372,
-   "url": "https://www.reddit.com/r/stocks/comments/1yaav3x/"
-  },
-  {
-   "title": "Nvidia Blackwell Chips Turn Up at China Site Tied to Alice Huang - Bloomberg",
-   "score": 593,
-   "num_comments": 96,
-   "created_utc": 1795786097,
-   "url": "https://www.reddit.com/r/stocks/comments/1y6t9r3/"
-  },
-  {
    "title": "Jensen Huang had \u2018willful blindness\u2019 on chips and national security, GOP Rep. says after Nvidia CEO testimony",
    "score": 544,
    "num_comments": 135,
@@ -245,11 +231,25 @@
    "url": "https://www.reddit.com/r/stocks/comments/1yamev2/"
   },
   {
+   "title": "Tesla and SpaceX call off merger",
+   "score": 541,
+   "num_comments": 158,
+   "created_utc": 1796647615,
+   "url": "https://www.reddit.com/r/stocks/comments/1yf2bgm/"
+  },
+  {
    "title": "S&P 500 falls 1.5%, Nasdaq slides nearly 2.5% as investors move out of Nvidia and other AI stocks",
    "score": 457,
    "num_comments": 195,
    "created_utc": 1796407638,
    "url": "https://www.reddit.com/r/stocks/comments/1ycv0b0/"
+  },
+  {
+   "title": "Investing in Reddit is a guaranteed way to lose money.",
+   "score": 354,
+   "num_comments": 163,
+   "created_utc": 1796699433,
+   "url": "https://www.reddit.com/r/stocks/comments/1yfmmcz/"
   }
  ]
 }

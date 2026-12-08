@@ -1,8 +1,8 @@
 {
  "subreddit": "investing",
- "generated_at": "2026-12-08T02:19:29.372006+00:00",
+ "generated_at": "2026-12-08T23:38:28.632797+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-11-20T21:46:18+00:00",
+ "window_start": "2026-11-21T00:53:47+00:00",
  "top_tickers": [
   {
    "ticker": "NVDA",
@@ -26,18 +26,18 @@
    "engagement": 5
   },
   {
-   "ticker": "QQQ",
-   "mentions": 3,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 88
-  },
-  {
    "ticker": "NFLX",
    "mentions": 2,
    "bull": 0,
    "bear": 0,
    "engagement": 15
+  },
+  {
+   "ticker": "QQQ",
+   "mentions": 2,
+   "bull": 1,
+   "bear": 0,
+   "engagement": 35
   },
   {
    "ticker": "GGGOF",
@@ -47,28 +47,7 @@
    "engagement": 15
   },
   {
-   "ticker": "EXPD",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 1
-  },
-  {
-   "ticker": "WDC",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 1
-  },
-  {
    "ticker": "CAH",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 1
-  },
-  {
-   "ticker": "DINO",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
@@ -82,49 +61,28 @@
    "engagement": 1
   },
   {
-   "ticker": "MRNA",
+   "ticker": "WDC",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
-   "engagement": 13
+   "engagement": 1
+  },
+  {
+   "ticker": "DINO",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 1
+  },
+  {
+   "ticker": "EXPD",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 1
   },
   {
    "ticker": "OKE",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 13
-  },
-  {
-   "ticker": "TSLA",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 13
-  },
-  {
-   "ticker": "DVN",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 13
-  },
-  {
-   "ticker": "ENPH",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 13
-  },
-  {
-   "ticker": "ALGN",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 13
-  },
-  {
-   "ticker": "PLTR",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
@@ -138,7 +96,49 @@
    "engagement": 13
   },
   {
+   "ticker": "ENPH",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 13
+  },
+  {
+   "ticker": "PLTR",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 13
+  },
+  {
+   "ticker": "DVN",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 13
+  },
+  {
+   "ticker": "TSLA",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 13
+  },
+  {
    "ticker": "OXY",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 13
+  },
+  {
+   "ticker": "ALGN",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 13
+  },
+  {
+   "ticker": "MRNA",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
@@ -155,8 +155,8 @@
   },
   {
    "title": "Warren Buffett has passed away at the age of 96.",
-   "score": 3035,
-   "num_comments": 378,
+   "score": 3028,
+   "num_comments": 377,
    "created_utc": 1796166559,
    "url": "https://www.reddit.com/r/investing/comments/1yai6p7/"
   },
@@ -187,13 +187,6 @@
    "num_comments": 205,
    "created_utc": 1795794210,
    "url": "https://www.reddit.com/r/investing/comments/1y6wcfg/"
-  },
-  {
-   "title": "Ed Zitron, who called the bubble very vocally with detailed analysis, is now speaking on CNBC with further concerns after hours",
-   "score": 581,
-   "num_comments": 557,
-   "created_utc": 1795222352,
-   "url": "https://www.reddit.com/r/investing/comments/1y1jvyc/"
   },
   {
    "title": "If I invested about 160-200k in the s&p 500 by the time Im 35 (28 now), wouldnt that essentially be enough to retire on at age 65?",
@@ -236,6 +229,13 @@
    "num_comments": 341,
    "created_utc": 1796249152,
    "url": "https://www.reddit.com/r/investing/comments/1ybc68d/"
+  },
+  {
+   "title": "Tesla and SpaceX called off the merger over valuation. Interesting how lopsided the reaction was",
+   "score": 327,
+   "num_comments": 128,
+   "created_utc": 1796681967,
+   "url": "https://www.reddit.com/r/investing/comments/1yfgddq/"
   },
   {
    "title": "CHEAPEST Tech Stocks Right Now based on P/E",

@@ -1,15 +1,15 @@
 {
  "subreddit": "StockMarket",
- "generated_at": "2026-12-08T02:19:54.416127+00:00",
+ "generated_at": "2026-12-08T23:38:53.953409+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-11-13T18:12:12+00:00",
+ "window_start": "2026-11-14T20:29:51+00:00",
  "top_tickers": [
   {
    "ticker": "NVDA",
    "mentions": 7,
-   "bull": 2,
-   "bear": 2,
-   "engagement": 1486
+   "bull": 1,
+   "bear": 1,
+   "engagement": 361
   },
   {
    "ticker": "GOAI",
@@ -31,6 +31,34 @@
    "bull": 0,
    "bear": 0,
    "engagement": 4
+  },
+  {
+   "ticker": "META",
+   "mentions": 1,
+   "bull": 1,
+   "bear": 0,
+   "engagement": 3
+  },
+  {
+   "ticker": "AVGO",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 2
+  },
+  {
+   "ticker": "AMD",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 2
+  },
+  {
+   "ticker": "AAPL",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 2
   },
   {
    "ticker": "NFLX",
@@ -115,13 +143,6 @@
    "bull": 0,
    "bear": 0,
    "engagement": 6
-  },
-  {
-   "ticker": "ASTS",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 1,
-   "engagement": 18
   }
  ],
  "top_posts": [
@@ -154,6 +175,13 @@
    "url": "https://www.reddit.com/r/StockMarket/comments/1y3kyxh/"
   },
   {
+   "title": "Warren Buffett's warning to the world in final interview before death at age 96",
+   "score": 3954,
+   "num_comments": 366,
+   "created_utc": 1796168208,
+   "url": "https://www.reddit.com/r/StockMarket/comments/1yaitsi/"
+  },
+  {
    "title": "Dips keep coming",
    "score": 3763,
    "num_comments": 142,
@@ -170,7 +198,7 @@
   {
    "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
    "score": 3541,
-   "num_comments": 316,
+   "num_comments": 315,
    "created_utc": 1796166236,
    "url": "https://www.reddit.com/r/StockMarket/comments/1yai20n/"
   },
@@ -208,13 +236,6 @@
    "num_comments": 254,
    "created_utc": 1795319175,
    "url": "https://www.reddit.com/r/StockMarket/comments/1y2fml6/"
-  },
-  {
-   "title": "Warren Buffett's warning to the world in final interview before death at age 96",
-   "score": 2276,
-   "num_comments": 276,
-   "created_utc": 1796168208,
-   "url": "https://www.reddit.com/r/StockMarket/comments/1yaitsi/"
   },
   {
    "title": "Jensen Huang says he had no idea Trump benefited from 30% gain in Nvidia shares",
