@@ -1,169 +1,77 @@
 {
- "generated_at": "2026-12-08T22:30:07.294016+00:00",
+ "generated_at": "2026-12-10T01:37:01.851885+00:00",
  "universe": "US-listed, price >= $5, |move| >= 3% (premarket: no volume filter)",
  "top_movers": [
   {
-   "symbol": "TSLA",
-   "pct_change": -10.4,
-   "price": 368.08,
-   "market_cap": "1,454,931,144,764",
-   "direction": "down"
+   "symbol": "IBM",
+   "pct_change": 6.8,
+   "price": 286.29,
+   "market_cap": "270,578,635,263",
+   "direction": "up"
   },
   {
-   "symbol": "ANT",
-   "pct_change": -8.1,
-   "price": 115.83,
-   "market_cap": "1,531,231,164,829",
-   "direction": "down"
+   "symbol": "CSCO",
+   "pct_change": 5.8,
+   "price": 117.01,
+   "market_cap": "461,305,862,010",
+   "direction": "up"
+  },
+  {
+   "symbol": "SPCX",
+   "pct_change": 5.4,
+   "price": 135.12,
+   "market_cap": "1,835,141,233,679",
+   "direction": "up"
   },
   {
    "symbol": "CRWD",
-   "pct_change": -8.1,
-   "price": 245.56,
-   "market_cap": "253,073,281,697",
-   "direction": "down"
+   "pct_change": 4.8,
+   "price": 257.19,
+   "market_cap": "265,059,119,236",
+   "direction": "up"
   },
   {
-   "symbol": "MU",
-   "pct_change": -6.8,
-   "price": 677.49,
-   "market_cap": "767,426,091,555",
-   "direction": "down"
-  },
-  {
-   "symbol": "GEV",
-   "pct_change": -6.8,
-   "price": 731.41,
-   "market_cap": "193,587,452,843",
-   "direction": "down"
-  },
-  {
-   "symbol": "DELL",
-   "pct_change": -6.0,
-   "price": 334.01,
-   "market_cap": "212,370,995,691",
-   "direction": "down"
-  },
-  {
-   "symbol": "NVDA",
-   "pct_change": -5.8,
-   "price": 130.82,
-   "market_cap": "3,152,762,000,000",
-   "direction": "down"
-  },
-  {
-   "symbol": "SKHY",
-   "pct_change": -5.8,
-   "price": 124.68,
-   "market_cap": "908,749,505,400",
-   "direction": "down"
-  },
-  {
-   "symbol": "AMD",
-   "pct_change": -5.0,
-   "price": 428.76,
-   "market_cap": "710,162,695,159",
-   "direction": "down"
-  },
-  {
-   "symbol": "TSM",
-   "pct_change": -4.9,
-   "price": 340.75,
-   "market_cap": "1,767,301,546,038",
-   "direction": "down"
-  },
-  {
-   "symbol": "INTC",
-   "pct_change": -4.9,
-   "price": 55.62,
-   "market_cap": "295,593,725,000",
-   "direction": "down"
-  },
-  {
-   "symbol": "ARM",
-   "pct_change": -4.7,
-   "price": 153.82,
-   "market_cap": "163,672,978,863",
-   "direction": "down"
-  },
-  {
-   "symbol": "META",
+   "symbol": "MSFT",
    "pct_change": 4.0,
-   "price": 650.8,
-   "market_cap": "1,663,601,807,452",
+   "price": 476.82,
+   "market_cap": "3,540,958,086,285",
    "direction": "up"
   },
   {
-   "symbol": "APH",
-   "pct_change": -4.0,
-   "price": 76.16,
-   "market_cap": "188,046,585,772",
-   "direction": "down"
-  },
-  {
-   "symbol": "CAT",
-   "pct_change": -3.9,
-   "price": 563.64,
-   "market_cap": "257,920,668,204",
-   "direction": "down"
-  },
-  {
-   "symbol": "SHOP",
+   "symbol": "PLTR",
    "pct_change": 3.8,
-   "price": 147.07,
-   "market_cap": "189,208,792,452",
+   "price": 184.34,
+   "market_cap": "444,166,764,357",
    "direction": "up"
   },
   {
-   "symbol": "KLAC",
-   "pct_change": -3.7,
-   "price": 140.21,
-   "market_cap": "182,688,363,011",
-   "direction": "down"
-  },
-  {
-   "symbol": "QCOM",
-   "pct_change": -3.7,
-   "price": 155.96,
-   "market_cap": "166,877,200,000",
-   "direction": "down"
-  },
-  {
-   "symbol": "ACN",
-   "pct_change": -3.4,
-   "price": 248.02,
-   "market_cap": "165,856,632,328",
-   "direction": "down"
-  },
-  {
-   "symbol": "LRCX",
-   "pct_change": -3.1,
-   "price": 190.43,
-   "market_cap": "237,879,633,530",
-   "direction": "down"
+   "symbol": "PANW",
+   "pct_change": 3.5,
+   "price": 471.09,
+   "market_cap": "386,764,890,000",
+   "direction": "up"
   }
  ],
  "setup_routing": {
   "setup_a_candidates": [
-   "META",
-   "SHOP"
+   "IBM",
+   "CSCO",
+   "SPCX",
+   "CRWD",
+   "MSFT",
+   "PLTR",
+   "PANW"
   ],
   "setup_b_candidates": [
-   "META",
-   "SHOP"
-  ],
-  "setup_c_candidates": [
-   "TSLA",
-   "ANT",
+   "IBM",
+   "CSCO",
+   "SPCX",
    "CRWD",
-   "MU",
-   "GEV",
-   "DELL",
-   "NVDA",
-   "SKHY",
-   "AMD",
-   "TSM"
-  ]
+   "MSFT",
+   "PLTR",
+   "PANW"
+  ],
+  "setup_c_candidates": []
  },
- "count": 20
+ "count": 7
 }
