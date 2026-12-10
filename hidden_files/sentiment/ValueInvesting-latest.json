@@ -1,29 +1,43 @@
 {
  "subreddit": "ValueInvesting",
- "generated_at": "2026-12-08T23:39:02.898918+00:00",
+ "generated_at": "2026-12-10T03:23:27.015106+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-11-23T20:07:42+00:00",
+ "window_start": "2026-11-24T23:16:22+00:00",
  "top_tickers": [
   {
    "ticker": "NVDA",
-   "mentions": 7,
-   "bull": 4,
+   "mentions": 6,
+   "bull": 2,
    "bear": 1,
-   "engagement": 232
+   "engagement": 134
   },
   {
    "ticker": "RDDT",
    "mentions": 5,
    "bull": 5,
    "bear": 2,
-   "engagement": 528
+   "engagement": 598
+  },
+  {
+   "ticker": "SPY",
+   "mentions": 3,
+   "bull": 2,
+   "bear": 0,
+   "engagement": 14
+  },
+  {
+   "ticker": "AVGO",
+   "mentions": 3,
+   "bull": 2,
+   "bear": 0,
+   "engagement": 22
   },
   {
    "ticker": "NFLX",
-   "mentions": 4,
+   "mentions": 3,
    "bull": 2,
-   "bear": 2,
-   "engagement": 439
+   "bear": 1,
+   "engagement": 283
   },
   {
    "ticker": "BLZE",
@@ -40,25 +54,11 @@
    "engagement": 6
   },
   {
-   "ticker": "AMD",
-   "mentions": 3,
-   "bull": 2,
-   "bear": 1,
-   "engagement": 103
-  },
-  {
    "ticker": "ASTS",
    "mentions": 2,
    "bull": 0,
    "bear": 1,
    "engagement": 98
-  },
-  {
-   "ticker": "AVGO",
-   "mentions": 2,
-   "bull": 2,
-   "bear": 0,
-   "engagement": 17
   },
   {
    "ticker": "PLTR",
@@ -68,11 +68,11 @@
    "engagement": 43
   },
   {
-   "ticker": "SPY",
+   "ticker": "AMD",
    "mentions": 2,
-   "bull": 2,
-   "bear": 0,
-   "engagement": 14
+   "bull": 1,
+   "bear": 1,
+   "engagement": 34
   },
   {
    "ticker": "CRWD",
@@ -89,6 +89,20 @@
    "engagement": 2
   },
   {
+   "ticker": "MRVL",
+   "mentions": 1,
+   "bull": 1,
+   "bear": 0,
+   "engagement": 9
+  },
+  {
+   "ticker": "META",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 1
+  },
+  {
    "ticker": "CI",
    "mentions": 1,
    "bull": 1,
@@ -96,28 +110,7 @@
    "engagement": 5
   },
   {
-   "ticker": "VC",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 1
-  },
-  {
-   "ticker": "MAAS",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 1
-  },
-  {
-   "ticker": "INDI",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 1
-  },
-  {
-   "ticker": "IREN",
+   "ticker": "APLD",
    "mentions": 1,
    "bull": 1,
    "bear": 0,
@@ -131,14 +124,21 @@
    "engagement": 1
   },
   {
-   "ticker": "APLD",
+   "ticker": "ALGM",
    "mentions": 1,
    "bull": 1,
    "bear": 0,
    "engagement": 1
   },
   {
-   "ticker": "ALGM",
+   "ticker": "IREN",
+   "mentions": 1,
+   "bull": 1,
+   "bear": 0,
+   "engagement": 1
+  },
+  {
+   "ticker": "MAAS",
    "mentions": 1,
    "bull": 1,
    "bear": 0,
@@ -155,15 +155,15 @@
   },
   {
    "title": "Buffett's $20B Japan trick",
-   "score": 1027,
-   "num_comments": 101,
+   "score": 1238,
+   "num_comments": 110,
    "created_utc": 1796216842,
    "url": "https://www.reddit.com/r/ValueInvesting/comments/1yay455/"
   },
   {
    "title": "Warren Buffett Appreciation Mega-Thread.",
-   "score": 722,
-   "num_comments": 173,
+   "score": 753,
+   "num_comments": 179,
    "created_utc": 1796168335,
    "url": "https://www.reddit.com/r/ValueInvesting/comments/1yaivhv/"
   },
@@ -175,11 +175,11 @@
    "url": "https://www.reddit.com/r/ValueInvesting/comments/1y78lfa/"
   },
   {
-   "title": "Peter Lynch on Charlie Rose talk Show, 28th Oct 1997. The day before, the Dow declined 7+% on Asia contagion worries. In this 12 min video, ",
-   "score": 393,
-   "num_comments": 21,
-   "created_utc": 1795504551,
-   "url": "https://www.reddit.com/r/ValueInvesting/comments/1y46v6e/"
+   "title": "Warren Buffett said the most important financial decision you can make has nothing to do with the stock market",
+   "score": 347,
+   "num_comments": 49,
+   "created_utc": 1796756039,
+   "url": "https://www.reddit.com/r/ValueInvesting/comments/1yg55zy/"
   },
   {
    "title": "23hr stock market trading is a bad thing for retail investors",
@@ -211,8 +211,8 @@
   },
   {
    "title": "Right now, Apple's home page is a tribute to Warren Buffett",
-   "score": 253,
-   "num_comments": 12,
+   "score": 262,
+   "num_comments": 13,
    "created_utc": 1796221823,
    "url": "https://www.reddit.com/r/ValueInvesting/comments/1yb01ge/"
   },

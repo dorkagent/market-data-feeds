@@ -1,22 +1,29 @@
 {
  "subreddit": "stocks",
- "generated_at": "2026-12-08T23:38:36.195792+00:00",
+ "generated_at": "2026-12-10T03:22:13.511116+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-11-28T00:07:14+00:00",
+ "window_start": "2026-11-29T09:25:04+00:00",
  "top_tickers": [
   {
    "ticker": "NVDA",
-   "mentions": 15,
+   "mentions": 16,
    "bull": 7,
    "bear": 2,
-   "engagement": 537
+   "engagement": 624
   },
   {
    "ticker": "TSLA",
    "mentions": 4,
    "bull": 0,
+   "bear": 1,
+   "engagement": 29
+  },
+  {
+   "ticker": "AMD",
+   "mentions": 3,
+   "bull": 0,
    "bear": 0,
-   "engagement": 4
+   "engagement": 75
   },
   {
    "ticker": "SMCI",
@@ -24,13 +31,6 @@
    "bull": 0,
    "bear": 0,
    "engagement": 4
-  },
-  {
-   "ticker": "AMD",
-   "mentions": 3,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 75
   },
   {
    "ticker": "PLTR",
@@ -51,14 +51,7 @@
    "mentions": 2,
    "bull": 1,
    "bear": 0,
-   "engagement": 311
-  },
-  {
-   "ticker": "MU",
-   "mentions": 2,
-   "bull": 1,
-   "bear": 1,
-   "engagement": 34
+   "engagement": 325
   },
   {
    "ticker": "AMZN",
@@ -68,11 +61,46 @@
    "engagement": 1301
   },
   {
+   "ticker": "MU",
+   "mentions": 2,
+   "bull": 1,
+   "bear": 1,
+   "engagement": 34
+  },
+  {
+   "ticker": "ACHR",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 1
+  },
+  {
+   "ticker": "NQ",
+   "mentions": 1,
+   "bull": 1,
+   "bear": 1,
+   "engagement": 301
+  },
+  {
+   "ticker": "HHH",
+   "mentions": 1,
+   "bull": 1,
+   "bear": 1,
+   "engagement": 19
+  },
+  {
+   "ticker": "GOOG",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 38
+  },
+  {
    "ticker": "SPY",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
-   "engagement": 10
+   "engagement": 9
   },
   {
    "ticker": "ASTS",
@@ -86,14 +114,14 @@
    "mentions": 1,
    "bull": 0,
    "bear": 0,
-   "engagement": 50
+   "engagement": 64
   },
   {
    "ticker": "CRWV",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
-   "engagement": 50
+   "engagement": 64
   },
   {
    "ticker": "NBIS",
@@ -115,71 +143,22 @@
    "bull": 1,
    "bear": 0,
    "engagement": 33
-  },
-  {
-   "ticker": "CVLT",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 9
-  },
-  {
-   "ticker": "ADTN",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 1,
-   "engagement": 2
-  },
-  {
-   "ticker": "BBW",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 24
-  },
-  {
-   "ticker": "AVGO",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 1
   }
  ],
  "top_posts": [
   {
-   "title": "US stock markets will start trading 23 hours a day, 5 days a week, from December 6.",
-   "score": 7880,
-   "num_comments": 1019,
-   "created_utc": 1795891928,
-   "url": "https://www.reddit.com/r/stocks/comments/1y7tges/"
-  },
-  {
    "title": "Senator Bernie Sanders will declare AI a national emergency on the Senate floor. He'll call for an immediate pause on advanced AI",
-   "score": 5631,
-   "num_comments": 1286,
+   "score": 5946,
+   "num_comments": 1319,
    "created_utc": 1796223907,
    "url": "https://www.reddit.com/r/stocks/comments/1yb0wt2/"
   },
   {
-   "title": "Breaking : Texas lifts freeze on 1,800+ data center projects in Greg Abbott U-turn as companies rush for permits",
-   "score": 4963,
-   "num_comments": 423,
-   "created_utc": 1795835732,
-   "url": "https://www.reddit.com/r/stocks/comments/1y7bopc/"
-  },
-  {
    "title": "Nvidia made a \"secret agreement\" in 2020 with the Chinese government that helped state-controlled companies circumvent U.S. export controls",
-   "score": 2650,
-   "num_comments": 262,
+   "score": 2843,
+   "num_comments": 290,
    "created_utc": 1796665779,
    "url": "https://www.reddit.com/r/stocks/comments/1yf9mn7/"
-  },
-  {
-   "title": "Intel faced a choice: Give Trump 10% or face the consequences",
-   "score": 1290,
-   "num_comments": 237,
-   "created_utc": 1795882470,
-   "url": "https://www.reddit.com/r/stocks/comments/1y7pqqw/"
   },
   {
    "title": "Breaking: Attorney General Blanche says DOJ has no evidence Nvidia or Jensen Huang committed crimes",
@@ -224,18 +203,25 @@
    "url": "https://www.reddit.com/r/stocks/comments/1ydp6j3/"
   },
   {
+   "title": "Fed approves rate hike, signals two more coming in 2027 despite Trump\u2019s protests",
+   "score": 761,
+   "num_comments": 244,
+   "created_utc": 1796843051,
+   "url": "https://www.reddit.com/r/stocks/comments/1ygy0nd/"
+  },
+  {
+   "title": "Tesla and SpaceX call off merger",
+   "score": 552,
+   "num_comments": 161,
+   "created_utc": 1796647615,
+   "url": "https://www.reddit.com/r/stocks/comments/1yf2bgm/"
+  },
+  {
    "title": "Jensen Huang had \u2018willful blindness\u2019 on chips and national security, GOP Rep. says after Nvidia CEO testimony",
    "score": 544,
    "num_comments": 135,
    "created_utc": 1796177879,
    "url": "https://www.reddit.com/r/stocks/comments/1yamev2/"
-  },
-  {
-   "title": "Tesla and SpaceX call off merger",
-   "score": 541,
-   "num_comments": 158,
-   "created_utc": 1796647615,
-   "url": "https://www.reddit.com/r/stocks/comments/1yf2bgm/"
   },
   {
    "title": "S&P 500 falls 1.5%, Nasdaq slides nearly 2.5% as investors move out of Nvidia and other AI stocks",
@@ -246,10 +232,24 @@
   },
   {
    "title": "Investing in Reddit is a guaranteed way to lose money.",
-   "score": 354,
-   "num_comments": 163,
+   "score": 447,
+   "num_comments": 196,
    "created_utc": 1796699433,
    "url": "https://www.reddit.com/r/stocks/comments/1yfmmcz/"
+  },
+  {
+   "title": "SpaceX and Tesla Close In on Merger to Consolidate Musk\u2019s Empire",
+   "score": 353,
+   "num_comments": 254,
+   "created_utc": 1796004162,
+   "url": "https://www.reddit.com/r/stocks/comments/1y8vxlr/"
+  },
+  {
+   "title": "NVIDIA files 10-Q, Jensen reduced his annual salary to $1",
+   "score": 329,
+   "num_comments": 164,
+   "created_utc": 1796853097,
+   "url": "https://www.reddit.com/r/stocks/comments/1yh1yjs/"
   }
  ]
 }

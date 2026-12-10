@@ -1,15 +1,15 @@
 {
  "subreddit": "StockMarket",
- "generated_at": "2026-12-08T23:38:53.953409+00:00",
+ "generated_at": "2026-12-10T03:22:49.678626+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-11-14T20:29:51+00:00",
+ "window_start": "2026-11-15T13:52:37+00:00",
  "top_tickers": [
   {
    "ticker": "NVDA",
-   "mentions": 7,
-   "bull": 1,
-   "bear": 1,
-   "engagement": 361
+   "mentions": 8,
+   "bull": 2,
+   "bear": 2,
+   "engagement": 395
   },
   {
    "ticker": "GOAI",
@@ -37,10 +37,10 @@
    "mentions": 1,
    "bull": 1,
    "bear": 0,
-   "engagement": 3
+   "engagement": 4
   },
   {
-   "ticker": "AVGO",
+   "ticker": "AAPL",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
@@ -54,7 +54,7 @@
    "engagement": 2
   },
   {
-   "ticker": "AAPL",
+   "ticker": "AVGO",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
@@ -124,13 +124,6 @@
    "engagement": 41
   },
   {
-   "ticker": "WMT",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 6
-  },
-  {
    "ticker": "TGT",
    "mentions": 1,
    "bull": 0,
@@ -143,13 +136,20 @@
    "bull": 0,
    "bear": 0,
    "engagement": 6
+  },
+  {
+   "ticker": "WMT",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 6
   }
  ],
  "top_posts": [
   {
    "title": "\u270c\ufe0f",
-   "score": 7365,
-   "num_comments": 57,
+   "score": 8225,
+   "num_comments": 62,
    "created_utc": 1796224865,
    "url": "https://www.reddit.com/r/StockMarket/comments/1yb1bkp/"
   },

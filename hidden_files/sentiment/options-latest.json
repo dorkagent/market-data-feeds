@@ -1,22 +1,22 @@
 {
  "subreddit": "options",
- "generated_at": "2026-12-08T23:39:19.609476+00:00",
+ "generated_at": "2026-12-10T03:24:52.110412+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-10-31T14:55:36+00:00",
+ "window_start": "2026-11-01T14:28:27+00:00",
  "top_tickers": [
   {
    "ticker": "SPY",
    "mentions": 19,
    "bull": 13,
    "bear": 14,
-   "engagement": 948
+   "engagement": 968
   },
   {
    "ticker": "NVDA",
    "mentions": 17,
    "bull": 7,
    "bear": 12,
-   "engagement": 1966
+   "engagement": 2128
   },
   {
    "ticker": "TSLA",
@@ -68,6 +68,20 @@
    "engagement": 339
   },
   {
+   "ticker": "ASTS",
+   "mentions": 1,
+   "bull": 1,
+   "bear": 0,
+   "engagement": 152
+  },
+  {
+   "ticker": "SNOW",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 2
+  },
+  {
    "ticker": "MDB",
    "mentions": 1,
    "bull": 0,
@@ -83,13 +97,6 @@
   },
   {
    "ticker": "CRM",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 2
-  },
-  {
-   "ticker": "SNOW",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
@@ -136,13 +143,6 @@
    "bull": 1,
    "bear": 1,
    "engagement": 314
-  },
-  {
-   "ticker": "INO",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 1
   }
  ],
  "top_posts": [
@@ -217,6 +217,13 @@
    "url": "https://www.reddit.com/r/options/comments/1y1xh28/"
   },
   {
+   "title": "My friend made $15k in one month buying NVDA LEAPS and now thinks he's figured out the stock market.",
+   "score": 149,
+   "num_comments": 73,
+   "created_utc": 1796760605,
+   "url": "https://www.reddit.com/r/options/comments/1yg716j/"
+  },
+  {
    "title": "Are we actually generating income selling options, or just getting paid to take on risk?",
    "score": 148,
    "num_comments": 139,
@@ -243,13 +250,6 @@
    "num_comments": 187,
    "created_utc": 1794679609,
    "url": "https://www.reddit.com/r/options/comments/1xw905f/"
-  },
-  {
-   "title": "The real challenge in options trading isn't finding setups, it's managing boredom.",
-   "score": 109,
-   "num_comments": 96,
-   "created_utc": 1794371327,
-   "url": "https://www.reddit.com/r/options/comments/1xt8fjz/"
   }
  ]
 }

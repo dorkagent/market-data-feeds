@@ -1,8 +1,8 @@
 {
  "subreddit": "investing",
- "generated_at": "2026-12-08T23:38:28.632797+00:00",
+ "generated_at": "2026-12-10T03:21:38.833893+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-11-21T00:53:47+00:00",
+ "window_start": "2026-11-21T17:17:47+00:00",
  "top_tickers": [
   {
    "ticker": "NVDA",
@@ -47,7 +47,7 @@
    "engagement": 15
   },
   {
-   "ticker": "CAH",
+   "ticker": "BYND",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
@@ -55,13 +55,6 @@
   },
   {
    "ticker": "DRS",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 1
-  },
-  {
-   "ticker": "WDC",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
@@ -82,46 +75,18 @@
    "engagement": 1
   },
   {
-   "ticker": "OKE",
+   "ticker": "CAH",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
-   "engagement": 13
+   "engagement": 1
   },
   {
-   "ticker": "SNDK",
+   "ticker": "WDC",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
-   "engagement": 13
-  },
-  {
-   "ticker": "ENPH",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 13
-  },
-  {
-   "ticker": "PLTR",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 13
-  },
-  {
-   "ticker": "DVN",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 13
-  },
-  {
-   "ticker": "TSLA",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 13
+   "engagement": 1
   },
   {
    "ticker": "OXY",
@@ -138,7 +103,42 @@
    "engagement": 13
   },
   {
+   "ticker": "TSLA",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 13
+  },
+  {
+   "ticker": "OKE",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 13
+  },
+  {
+   "ticker": "ENPH",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 13
+  },
+  {
+   "ticker": "SNDK",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 13
+  },
+  {
    "ticker": "MRNA",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 13
+  },
+  {
+   "ticker": "PLTR",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
@@ -168,13 +168,6 @@
    "url": "https://www.reddit.com/r/investing/comments/1y47ick/"
   },
   {
-   "title": "This is healthy as a long term investor",
-   "score": 1172,
-   "num_comments": 273,
-   "created_utc": 1795252625,
-   "url": "https://www.reddit.com/r/investing/comments/1y1su5g/"
-  },
-  {
    "title": "Thank you, Warren Buffett.",
    "score": 763,
    "num_comments": 94,
@@ -194,6 +187,13 @@
    "num_comments": 275,
    "created_utc": 1795390659,
    "url": "https://www.reddit.com/r/investing/comments/1y33a0c/"
+  },
+  {
+   "title": "Why would anyone build their portfolio in single family homes?",
+   "score": 563,
+   "num_comments": 438,
+   "created_utc": 1796249152,
+   "url": "https://www.reddit.com/r/investing/comments/1ybc68d/"
   },
   {
    "title": "Nasdaq-100 has in the premarket now erased the bounce from returning Nvidia CEO Jensen. -WSJ",
@@ -224,18 +224,18 @@
    "url": "https://www.reddit.com/r/investing/comments/1yc2nws/"
   },
   {
-   "title": "Why would anyone build their portfolio in single family homes?",
-   "score": 379,
-   "num_comments": 341,
-   "created_utc": 1796249152,
-   "url": "https://www.reddit.com/r/investing/comments/1ybc68d/"
-  },
-  {
    "title": "Tesla and SpaceX called off the merger over valuation. Interesting how lopsided the reaction was",
-   "score": 327,
-   "num_comments": 128,
+   "score": 356,
+   "num_comments": 135,
    "created_utc": 1796681967,
    "url": "https://www.reddit.com/r/investing/comments/1yfgddq/"
+  },
+  {
+   "title": "That 4% unemployment rate looks shaky once you check the labor force",
+   "score": 327,
+   "num_comments": 117,
+   "created_utc": 1796738464,
+   "url": "https://www.reddit.com/r/investing/comments/1yfy07h/"
   },
   {
    "title": "CHEAPEST Tech Stocks Right Now based on P/E",

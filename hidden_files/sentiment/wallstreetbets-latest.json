@@ -1,70 +1,70 @@
 {
  "subreddit": "wallstreetbets",
- "generated_at": "2026-12-08T23:38:16.528210+00:00",
+ "generated_at": "2026-12-10T03:21:22.956390+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-12-05T14:26:35+00:00",
+ "window_start": "2026-12-07T03:55:09+00:00",
  "top_tickers": [
   {
    "ticker": "NVDA",
-   "mentions": 19,
-   "bull": 4,
-   "bear": 0,
-   "engagement": 36671
-  },
-  {
-   "ticker": "MSTR",
-   "mentions": 4,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 4844
-  },
-  {
-   "ticker": "BTC",
-   "mentions": 4,
-   "bull": 0,
+   "mentions": 34,
+   "bull": 9,
    "bear": 1,
-   "engagement": 3443
-  },
-  {
-   "ticker": "SPY",
-   "mentions": 3,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 1434
-  },
-  {
-   "ticker": "GME",
-   "mentions": 2,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 2
+   "engagement": 20666
   },
   {
    "ticker": "AMD",
-   "mentions": 2,
-   "bull": 0,
+   "mentions": 4,
+   "bull": 2,
    "bear": 0,
-   "engagement": 95
-  },
-  {
-   "ticker": "TSLA",
-   "mentions": 2,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 8331
-  },
-  {
-   "ticker": "DJT",
-   "mentions": 2,
-   "bull": 1,
-   "bear": 1,
-   "engagement": 2
+   "engagement": 97
   },
   {
    "ticker": "NET",
-   "mentions": 1,
+   "mentions": 2,
    "bull": 0,
    "bear": 1,
+   "engagement": 3
+  },
+  {
+   "ticker": "SPY",
+   "mentions": 2,
+   "bull": 1,
+   "bear": 0,
+   "engagement": 1431
+  },
+  {
+   "ticker": "MSTR",
+   "mentions": 2,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 1812
+  },
+  {
+   "ticker": "SOL",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 0
+  },
+  {
+   "ticker": "BULL",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 1
+  },
+  {
+   "ticker": "META",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 1
+  },
+  {
+   "ticker": "GME",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
    "engagement": 1
   },
   {
@@ -100,7 +100,7 @@
    "mentions": 1,
    "bull": 1,
    "bear": 0,
-   "engagement": 208
+   "engagement": 245
   },
   {
    "ticker": "DAL",
@@ -110,81 +110,53 @@
    "engagement": 1
   },
   {
+   "ticker": "TSLA",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 9003
+  },
+  {
    "ticker": "ANT",
    "mentions": 1,
    "bull": 1,
    "bear": 1,
    "engagement": 1
-  },
-  {
-   "ticker": "SJM",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 1,
-   "engagement": 1
-  },
-  {
-   "ticker": "SMCI",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 1
-  },
-  {
-   "ticker": "MIRA",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 2
-  },
-  {
-   "ticker": "BE",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 1
   }
  ],
  "top_posts": [
   {
-   "title": "NVDA \ud83d\udcc9",
-   "score": 25374,
-   "num_comments": 804,
-   "created_utc": 1796489206,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1ydm8l6/"
-  },
-  {
    "title": "I'm Not bagholding, I'm Building Generational Wealth.",
-   "score": 13374,
-   "num_comments": 422,
+   "score": 14262,
+   "num_comments": 440,
    "created_utc": 1796666138,
    "url": "https://www.reddit.com/r/wallstreetbets/comments/1yf9s1m/"
   },
   {
-   "title": "LOL! I love what GPU-powered AI can do about GPU-Powered AI!",
-   "score": 9629,
-   "num_comments": 734,
-   "created_utc": 1796573555,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1yedp7e/"
-  },
-  {
    "title": "Nvidia's auditor of 22 years, PricewaterhouseCoopers, is reportedly considering resigning as $NVDA's auditor.",
-   "score": 8410,
-   "num_comments": 865,
+   "score": 13718,
+   "num_comments": 1131,
    "created_utc": 1796758413,
    "url": "https://www.reddit.com/r/wallstreetbets/comments/1yg65f6/"
   },
   {
+   "title": "Jim Cramer freaks out about Nvidia live on air",
+   "score": 11175,
+   "num_comments": 1307,
+   "created_utc": 1796776086,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1ygcstj/"
+  },
+  {
    "title": "Tesla (TSLA) and SpaceX (SPCX) terminate business combination talks",
-   "score": 7418,
-   "num_comments": 912,
+   "score": 8036,
+   "num_comments": 967,
    "created_utc": 1796644195,
    "url": "https://www.reddit.com/r/wallstreetbets/comments/1yf19fz/"
   },
   {
    "title": "Inside Nvidia's \"secret agreement\" with Beijing, hidden from the U.S. until last week",
-   "score": 7340,
-   "num_comments": 592,
+   "score": 7677,
+   "num_comments": 616,
    "created_utc": 1796669319,
    "url": "https://www.reddit.com/r/wallstreetbets/comments/1yfb64w/"
   },
@@ -196,32 +168,25 @@
    "url": "https://www.reddit.com/r/wallstreetbets/comments/1yewrjd/"
   },
   {
-   "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
-   "score": 5916,
-   "num_comments": 719,
-   "created_utc": 1796505232,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1ydseio/"
+   "title": "Fed Approves Rate Hike",
+   "score": 5686,
+   "num_comments": 1151,
+   "created_utc": 1796843086,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1ygy18c/"
   },
   {
-   "title": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
-   "score": 5634,
-   "num_comments": 719,
-   "created_utc": 1796577792,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1yefewb/"
+   "title": "GameStop exits its entire bitcoin position at nearly 20% below purchase price",
+   "score": 4309,
+   "num_comments": 418,
+   "created_utc": 1796841925,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1ygxk89/"
   },
   {
-   "title": "Blanche: Justice Department has 'absolutely' no evidence Huang, Nvidia committed crime",
-   "score": 4061,
-   "num_comments": 775,
-   "created_utc": 1796566845,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1yeb6e1/"
-  },
-  {
-   "title": "US Stock Exchanges Prepare for 23-Hour Trading as Wall Street Warns of Risks",
-   "score": 3993,
-   "num_comments": 403,
-   "created_utc": 1796527274,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1ydzu3w/"
+   "title": "*Liquidates last VOO position to buy more NVDA*",
+   "score": 3652,
+   "num_comments": 241,
+   "created_utc": 1796806990,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1ygloib/"
   },
   {
    "title": "Chinese CEO charged in conspiracy to divert Nvidia tech to China",
@@ -231,25 +196,39 @@
    "url": "https://www.reddit.com/r/wallstreetbets/comments/1yg1pvj/"
   },
   {
-   "title": "I was told AI is what I should invest in",
-   "score": 3533,
-   "num_comments": 234,
-   "created_utc": 1796492545,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1ydnjzs/"
+   "title": "DOJ charges three tech executives in Nvidia chip smuggling scheme involving Megaspeed",
+   "score": 3509,
+   "num_comments": 350,
+   "created_utc": 1796761839,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1yg7ibr/"
   },
   {
-   "title": "MSTR bagholders watching BTC this weekend \u2026",
-   "score": 2944,
-   "num_comments": 396,
-   "created_utc": 1796498912,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1ydq014/"
+   "title": "S&P 500 investors acting like it's 1929 because we're only up 6% this year instead of 20%",
+   "score": 3427,
+   "num_comments": 178,
+   "created_utc": 1796820625,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1ygpafi/"
   },
   {
-   "title": "RIP Crypto bros \ud83e\udea6",
-   "score": 2906,
-   "num_comments": 212,
-   "created_utc": 1796513732,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1ydve4n/"
+   "title": "Wall Street was up all night as 1st day of 23-hour trading kicks off",
+   "score": 2761,
+   "num_comments": 179,
+   "created_utc": 1796649941,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1yf34h3/"
+  },
+  {
+   "title": "Lululemon says it will exit footwear category, reports declining sales",
+   "score": 2650,
+   "num_comments": 339,
+   "created_utc": 1796766211,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1yg96wt/"
+  },
+  {
+   "title": "US Department of Labor finalizes landmark investment selection rule for 401(k) plan fiduciaries",
+   "score": 2040,
+   "num_comments": 414,
+   "created_utc": 1796773689,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1ygbwom/"
   }
  ]
 }
