@@ -1,15 +1,15 @@
 {
  "subreddit": "investing",
- "generated_at": "2026-12-10T03:21:38.833893+00:00",
+ "generated_at": "2026-12-11T05:59:09.750391+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-11-21T17:17:47+00:00",
+ "window_start": "2026-11-23T03:01:41+00:00",
  "top_tickers": [
   {
    "ticker": "NVDA",
-   "mentions": 5,
+   "mentions": 6,
    "bull": 1,
    "bear": 0,
-   "engagement": 47
+   "engagement": 49
   },
   {
    "ticker": "AMD",
@@ -26,6 +26,13 @@
    "engagement": 5
   },
   {
+   "ticker": "SPY",
+   "mentions": 2,
+   "bull": 1,
+   "bear": 0,
+   "engagement": 75
+  },
+  {
    "ticker": "NFLX",
    "mentions": 2,
    "bull": 0,
@@ -37,7 +44,7 @@
    "mentions": 2,
    "bull": 1,
    "bear": 0,
-   "engagement": 35
+   "engagement": 34
   },
   {
    "ticker": "GGGOF",
@@ -61,6 +68,20 @@
    "engagement": 1
   },
   {
+   "ticker": "WDC",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 1
+  },
+  {
+   "ticker": "CAH",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 1
+  },
+  {
    "ticker": "DINO",
    "mentions": 1,
    "bull": 0,
@@ -75,21 +96,7 @@
    "engagement": 1
   },
   {
-   "ticker": "CAH",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 1
-  },
-  {
-   "ticker": "WDC",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 1
-  },
-  {
-   "ticker": "OXY",
+   "ticker": "PLTR",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
@@ -103,14 +110,14 @@
    "engagement": 13
   },
   {
-   "ticker": "TSLA",
+   "ticker": "SNDK",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
    "engagement": 13
   },
   {
-   "ticker": "OKE",
+   "ticker": "OXY",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
@@ -124,7 +131,7 @@
    "engagement": 13
   },
   {
-   "ticker": "SNDK",
+   "ticker": "OKE",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
@@ -132,13 +139,6 @@
   },
   {
    "ticker": "MRNA",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 13
-  },
-  {
-   "ticker": "PLTR",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
@@ -182,13 +182,6 @@
    "url": "https://www.reddit.com/r/investing/comments/1y6wcfg/"
   },
   {
-   "title": "If I invested about 160-200k in the s&p 500 by the time Im 35 (28 now), wouldnt that essentially be enough to retire on at age 65?",
-   "score": 578,
-   "num_comments": 275,
-   "created_utc": 1795390659,
-   "url": "https://www.reddit.com/r/investing/comments/1y33a0c/"
-  },
-  {
    "title": "Why would anyone build their portfolio in single family homes?",
    "score": 563,
    "num_comments": 438,
@@ -203,6 +196,13 @@
    "url": "https://www.reddit.com/r/investing/comments/1y55zm3/"
   },
   {
+   "title": "CBS: Commerce Sec. Lutnick & deputies impeded \"50-60\" BIS investigations into potential export control evasion involving Nvidia chips. Plus ",
+   "score": 488,
+   "num_comments": 54,
+   "created_utc": 1796325282,
+   "url": "https://www.reddit.com/r/investing/comments/1yc2nws/"
+  },
+  {
    "title": "Nvidia Fell 4.45% Premarket After Warren Warned Huang Could Face Prosecution and Floated a Breakup",
    "score": 487,
    "num_comments": 348,
@@ -210,18 +210,18 @@
    "url": "https://www.reddit.com/r/investing/comments/1ycnlya/"
   },
   {
+   "title": "Fed approves rate hike by a quarter percentage point, signals two more coming in 2027 despite Trump\u2019s protests",
+   "score": 472,
+   "num_comments": 116,
+   "created_utc": 1796843289,
+   "url": "https://www.reddit.com/r/investing/comments/1ygy4dh/"
+  },
+  {
    "title": "Jensen Huang is back as Nvidia CEO, and the stock is up about 31% premarket",
    "score": 464,
    "num_comments": 167,
    "created_utc": 1795444260,
    "url": "https://www.reddit.com/r/investing/comments/1y3jqez/"
-  },
-  {
-   "title": "CBS: Commerce Sec. Lutnick & deputies impeded \"50-60\" BIS investigations into potential export control evasion involving Nvidia chips. Plus ",
-   "score": 439,
-   "num_comments": 47,
-   "created_utc": 1796325282,
-   "url": "https://www.reddit.com/r/investing/comments/1yc2nws/"
   },
   {
    "title": "Tesla and SpaceX called off the merger over valuation. Interesting how lopsided the reaction was",
@@ -232,17 +232,10 @@
   },
   {
    "title": "That 4% unemployment rate looks shaky once you check the labor force",
-   "score": 327,
-   "num_comments": 117,
+   "score": 351,
+   "num_comments": 120,
    "created_utc": 1796738464,
    "url": "https://www.reddit.com/r/investing/comments/1yfy07h/"
-  },
-  {
-   "title": "CHEAPEST Tech Stocks Right Now based on P/E",
-   "score": 322,
-   "num_comments": 169,
-   "created_utc": 1795363139,
-   "url": "https://www.reddit.com/r/investing/comments/1y2smcu/"
   },
   {
    "title": "Does anyone really lives from the 4% rule?",
@@ -250,6 +243,13 @@
    "num_comments": 228,
    "created_utc": 1795806539,
    "url": "https://www.reddit.com/r/investing/comments/1y71cne/"
+  },
+  {
+   "title": "Huang Apologizes to Nvidia Staff, Says He\u2019s in Daily Therapy",
+   "score": 303,
+   "num_comments": 165,
+   "created_utc": 1795556891,
+   "url": "https://www.reddit.com/r/investing/comments/1y4pv8c/"
   }
  ]
 }

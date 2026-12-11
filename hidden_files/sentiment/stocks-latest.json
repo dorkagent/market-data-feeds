@@ -1,29 +1,22 @@
 {
  "subreddit": "stocks",
- "generated_at": "2026-12-10T03:22:13.511116+00:00",
+ "generated_at": "2026-12-11T05:59:20.876916+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-11-29T09:25:04+00:00",
+ "window_start": "2026-11-30T15:29:24+00:00",
  "top_tickers": [
   {
    "ticker": "NVDA",
-   "mentions": 16,
-   "bull": 7,
-   "bear": 2,
-   "engagement": 624
+   "mentions": 20,
+   "bull": 8,
+   "bear": 3,
+   "engagement": 654
   },
   {
    "ticker": "TSLA",
-   "mentions": 4,
-   "bull": 0,
-   "bear": 1,
-   "engagement": 29
-  },
-  {
-   "ticker": "AMD",
    "mentions": 3,
    "bull": 0,
-   "bear": 0,
-   "engagement": 75
+   "bear": 1,
+   "engagement": 49
   },
   {
    "ticker": "SMCI",
@@ -31,6 +24,20 @@
    "bull": 0,
    "bear": 0,
    "engagement": 4
+  },
+  {
+   "ticker": "SPY",
+   "mentions": 2,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 11
+  },
+  {
+   "ticker": "AMD",
+   "mentions": 2,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 2
   },
   {
    "ticker": "PLTR",
@@ -54,6 +61,13 @@
    "engagement": 325
   },
   {
+   "ticker": "MU",
+   "mentions": 2,
+   "bull": 1,
+   "bear": 1,
+   "engagement": 34
+  },
+  {
    "ticker": "AMZN",
    "mentions": 2,
    "bull": 1,
@@ -61,11 +75,18 @@
    "engagement": 1301
   },
   {
-   "ticker": "MU",
-   "mentions": 2,
-   "bull": 1,
-   "bear": 1,
-   "engagement": 34
+   "ticker": "MSTR",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 54
+  },
+  {
+   "ticker": "BTC",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 54
   },
   {
    "ticker": "ACHR",
@@ -79,28 +100,21 @@
    "mentions": 1,
    "bull": 1,
    "bear": 1,
-   "engagement": 301
+   "engagement": 577
   },
   {
    "ticker": "HHH",
    "mentions": 1,
    "bull": 1,
    "bear": 1,
-   "engagement": 19
+   "engagement": 23
   },
   {
    "ticker": "GOOG",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
-   "engagement": 38
-  },
-  {
-   "ticker": "SPY",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 9
+   "engagement": 107
   },
   {
    "ticker": "ASTS",
@@ -110,14 +124,14 @@
    "engagement": 1
   },
   {
-   "ticker": "ORCL",
+   "ticker": "CRWV",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
    "engagement": 64
   },
   {
-   "ticker": "CRWV",
+   "ticker": "ORCL",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
@@ -129,20 +143,6 @@
    "bull": 0,
    "bear": 0,
    "engagement": 1
-  },
-  {
-   "ticker": "MSFT",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 0
-  },
-  {
-   "ticker": "SNDK",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 33
   }
  ],
  "top_posts": [
@@ -159,6 +159,20 @@
    "num_comments": 290,
    "created_utc": 1796665779,
    "url": "https://www.reddit.com/r/stocks/comments/1yf9mn7/"
+  },
+  {
+   "title": "Yesterdays manipulation was absolutely disgusting to see as a trader of 6 years.",
+   "score": 2509,
+   "num_comments": 638,
+   "created_utc": 1796894848,
+   "url": "https://www.reddit.com/r/stocks/comments/1yheogq/"
+  },
+  {
+   "title": "Kash Patel bought risky chip stock fund the day Trump paused tariffs",
+   "score": 1637,
+   "num_comments": 66,
+   "created_utc": 1796879970,
+   "url": "https://www.reddit.com/r/stocks/comments/1yhaudh/"
   },
   {
    "title": "Breaking: Attorney General Blanche says DOJ has no evidence Nvidia or Jensen Huang committed crimes",
@@ -182,18 +196,25 @@
    "url": "https://www.reddit.com/r/stocks/comments/1yaav3x/"
   },
   {
+   "title": "Anthropic Jumps Past Meta at $1.62 Trillion, Trades at $120.85 After Hours",
+   "score": 995,
+   "num_comments": 512,
+   "created_utc": 1796340202,
+   "url": "https://www.reddit.com/r/stocks/comments/1yc8nc1/"
+  },
+  {
+   "title": "Fed approves rate hike, signals two more coming in 2027 despite Trump\u2019s protests",
+   "score": 966,
+   "num_comments": 280,
+   "created_utc": 1796843051,
+   "url": "https://www.reddit.com/r/stocks/comments/1ygy0nd/"
+  },
+  {
    "title": "Berkshire Hathaway Announces the Passing of Warren E. Buffett, its Chairman Emeritus",
    "score": 908,
    "num_comments": 79,
    "created_utc": 1796167172,
    "url": "https://www.reddit.com/r/stocks/comments/1yaif9k/"
-  },
-  {
-   "title": "Anthropic Jumps Past Meta at $1.62 Trillion, Trades at $120.85 After Hours",
-   "score": 878,
-   "num_comments": 508,
-   "created_utc": 1796340202,
-   "url": "https://www.reddit.com/r/stocks/comments/1yc8nc1/"
   },
   {
    "title": "Nvidia CEO Huang told House lawmakers he met up with Alice Huang during his May 2026 trip to Beijing with President Trump",
@@ -203,11 +224,11 @@
    "url": "https://www.reddit.com/r/stocks/comments/1ydp6j3/"
   },
   {
-   "title": "Fed approves rate hike, signals two more coming in 2027 despite Trump\u2019s protests",
-   "score": 761,
-   "num_comments": 244,
-   "created_utc": 1796843051,
-   "url": "https://www.reddit.com/r/stocks/comments/1ygy0nd/"
+   "title": "NVIDIA files 10-Q, Jensen reduced his annual salary to $1",
+   "score": 679,
+   "num_comments": 236,
+   "created_utc": 1796853097,
+   "url": "https://www.reddit.com/r/stocks/comments/1yh1yjs/"
   },
   {
    "title": "Tesla and SpaceX call off merger",
@@ -224,32 +245,11 @@
    "url": "https://www.reddit.com/r/stocks/comments/1yamev2/"
   },
   {
-   "title": "S&P 500 falls 1.5%, Nasdaq slides nearly 2.5% as investors move out of Nvidia and other AI stocks",
-   "score": 457,
-   "num_comments": 195,
-   "created_utc": 1796407638,
-   "url": "https://www.reddit.com/r/stocks/comments/1ycv0b0/"
-  },
-  {
-   "title": "Investing in Reddit is a guaranteed way to lose money.",
-   "score": 447,
-   "num_comments": 196,
-   "created_utc": 1796699433,
-   "url": "https://www.reddit.com/r/stocks/comments/1yfmmcz/"
-  },
-  {
-   "title": "SpaceX and Tesla Close In on Merger to Consolidate Musk\u2019s Empire",
-   "score": 353,
-   "num_comments": 254,
-   "created_utc": 1796004162,
-   "url": "https://www.reddit.com/r/stocks/comments/1y8vxlr/"
-  },
-  {
-   "title": "NVIDIA files 10-Q, Jensen reduced his annual salary to $1",
-   "score": 329,
-   "num_comments": 164,
-   "created_utc": 1796853097,
-   "url": "https://www.reddit.com/r/stocks/comments/1yh1yjs/"
+   "title": "Dow tumbles 1,400 points as AI sell-off picks up again with Nvidia nearing new 2026 low",
+   "score": 459,
+   "num_comments": 145,
+   "created_utc": 1796929886,
+   "url": "https://www.reddit.com/r/stocks/comments/1yhqvds/"
   }
  ]
 }

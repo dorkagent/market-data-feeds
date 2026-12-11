@@ -1,22 +1,22 @@
 {
  "subreddit": "options",
- "generated_at": "2026-12-10T03:24:52.110412+00:00",
+ "generated_at": "2026-12-11T06:00:08.901504+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-11-01T14:28:27+00:00",
+ "window_start": "2026-11-02T20:39:02+00:00",
  "top_tickers": [
   {
-   "ticker": "SPY",
-   "mentions": 19,
-   "bull": 13,
-   "bear": 14,
-   "engagement": 968
-  },
-  {
    "ticker": "NVDA",
-   "mentions": 17,
+   "mentions": 19,
    "bull": 7,
    "bear": 12,
-   "engagement": 2128
+   "engagement": 2147
+  },
+  {
+   "ticker": "SPY",
+   "mentions": 18,
+   "bull": 12,
+   "bear": 13,
+   "engagement": 960
   },
   {
    "ticker": "TSLA",
@@ -72,17 +72,10 @@
    "mentions": 1,
    "bull": 1,
    "bear": 0,
-   "engagement": 152
+   "engagement": 229
   },
   {
    "ticker": "SNOW",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 2
-  },
-  {
-   "ticker": "MDB",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
@@ -97,6 +90,13 @@
   },
   {
    "ticker": "CRM",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 2
+  },
+  {
+   "ticker": "MDB",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
@@ -218,8 +218,8 @@
   },
   {
    "title": "My friend made $15k in one month buying NVDA LEAPS and now thinks he's figured out the stock market.",
-   "score": 149,
-   "num_comments": 73,
+   "score": 163,
+   "num_comments": 74,
    "created_utc": 1796760605,
    "url": "https://www.reddit.com/r/options/comments/1yg716j/"
   },
@@ -229,6 +229,13 @@
    "num_comments": 139,
    "created_utc": 1795807460,
    "url": "https://www.reddit.com/r/options/comments/1y71pm0/"
+  },
+  {
+   "title": "I'm sick to my stomach: Seeking advice on deep OTM call debit spread that is prompting a margin call",
+   "score": 125,
+   "num_comments": 104,
+   "created_utc": 1796848371,
+   "url": "https://www.reddit.com/r/options/comments/1yh06cs/"
   },
   {
    "title": "100% profit in 20min",
@@ -243,13 +250,6 @@
    "num_comments": 37,
    "created_utc": 1795803090,
    "url": "https://www.reddit.com/r/options/comments/1y6zynn/"
-  },
-  {
-   "title": "PFOF should be banned",
-   "score": 114,
-   "num_comments": 187,
-   "created_utc": 1794679609,
-   "url": "https://www.reddit.com/r/options/comments/1xw905f/"
   }
  ]
 }

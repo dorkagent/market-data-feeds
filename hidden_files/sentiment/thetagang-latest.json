@@ -1,9 +1,16 @@
 {
  "subreddit": "thetagang",
- "generated_at": "2026-12-10T03:24:20.504426+00:00",
- "posts_analyzed": 400,
- "window_start": "2026-10-10T18:20:13+00:00",
+ "generated_at": "2026-12-11T05:59:52.504270+00:00",
+ "posts_analyzed": 500,
+ "window_start": "2026-09-30T05:40:14+00:00",
  "top_tickers": [
+  {
+   "ticker": "USD",
+   "mentions": 6,
+   "bull": 0,
+   "bear": 6,
+   "engagement": 93
+  },
   {
    "ticker": "SPY",
    "mentions": 5,
@@ -19,11 +26,11 @@
    "engagement": 216
   },
   {
-   "ticker": "USD",
+   "ticker": "RDDT",
    "mentions": 5,
-   "bull": 0,
-   "bear": 5,
-   "engagement": 85
+   "bull": 2,
+   "bear": 4,
+   "engagement": 1563
   },
   {
    "ticker": "QQQ",
@@ -33,11 +40,11 @@
    "engagement": 8
   },
   {
-   "ticker": "RDDT",
-   "mentions": 3,
-   "bull": 0,
-   "bear": 2,
-   "engagement": 397
+   "ticker": "LRCX",
+   "mentions": 2,
+   "bull": 1,
+   "bear": 1,
+   "engagement": 10
   },
   {
    "ticker": "SOXL",
@@ -47,7 +54,7 @@
    "engagement": 198
   },
   {
-   "ticker": "SNOW",
+   "ticker": "AMC",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
@@ -61,14 +68,7 @@
    "engagement": 2
   },
   {
-   "ticker": "AMC",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 2
-  },
-  {
-   "ticker": "LRCX",
+   "ticker": "SNOW",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
@@ -136,9 +136,23 @@
    "bull": 0,
    "bear": 1,
    "engagement": 34
+  },
+  {
+   "ticker": "SPCH",
+   "mentions": 1,
+   "bull": 1,
+   "bear": 1,
+   "engagement": 12
   }
  ],
  "top_posts": [
+  {
+   "title": "Over $1,000,000 in realized gains with RDDT options YTD",
+   "score": 962,
+   "num_comments": 192,
+   "created_utc": 1791557502,
+   "url": "https://www.reddit.com/r/thetagang/comments/1x1nf2p/"
+  },
   {
    "title": "This past week",
    "score": 952,
@@ -196,6 +210,20 @@
    "url": "https://www.reddit.com/r/thetagang/comments/1xosczq/"
   },
   {
+   "title": "2026 | $100k target achieved.",
+   "score": 167,
+   "num_comments": 96,
+   "created_utc": 1791473983,
+   "url": "https://www.reddit.com/r/thetagang/comments/1x0u7wm/"
+  },
+  {
+   "title": "Aggressive Wheeling Results Since May",
+   "score": 153,
+   "num_comments": 50,
+   "created_utc": 1791405437,
+   "url": "https://www.reddit.com/r/thetagang/comments/1x07kzr/"
+  },
+  {
    "title": "Did some dumb mistakes but happy with progress YTD",
    "score": 151,
    "num_comments": 76,
@@ -222,27 +250,6 @@
    "num_comments": 61,
    "created_utc": 1793324271,
    "url": "https://www.reddit.com/r/thetagang/comments/1xj2jn6/"
-  },
-  {
-   "title": "Days like this\u2026.",
-   "score": 141,
-   "num_comments": 54,
-   "created_utc": 1792700535,
-   "url": "https://www.reddit.com/r/thetagang/comments/1xctp9w/"
-  },
-  {
-   "title": "Dodged a Bullet",
-   "score": 140,
-   "num_comments": 40,
-   "created_utc": 1795307172,
-   "url": "https://www.reddit.com/r/thetagang/comments/1y2bs6q/"
-  },
-  {
-   "title": "The steamroller finally got me :(",
-   "score": 122,
-   "num_comments": 97,
-   "created_utc": 1795217178,
-   "url": "https://www.reddit.com/r/thetagang/comments/1y1i1rt/"
   }
  ]
 }

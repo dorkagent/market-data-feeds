@@ -1,15 +1,15 @@
 {
  "subreddit": "StockMarket",
- "generated_at": "2026-12-10T03:22:49.678626+00:00",
+ "generated_at": "2026-12-11T05:59:28.733872+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-11-15T13:52:37+00:00",
+ "window_start": "2026-11-16T17:45:24+00:00",
  "top_tickers": [
   {
    "ticker": "NVDA",
-   "mentions": 8,
+   "mentions": 10,
    "bull": 2,
    "bear": 2,
-   "engagement": 395
+   "engagement": 1350
   },
   {
    "ticker": "GOAI",
@@ -27,10 +27,10 @@
   },
   {
    "ticker": "SPY",
-   "mentions": 3,
+   "mentions": 2,
    "bull": 0,
    "bear": 0,
-   "engagement": 4
+   "engagement": 2
   },
   {
    "ticker": "META",
@@ -38,6 +38,13 @@
    "bull": 1,
    "bear": 0,
    "engagement": 4
+  },
+  {
+   "ticker": "AVGO",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 2
   },
   {
    "ticker": "AAPL",
@@ -48,13 +55,6 @@
   },
   {
    "ticker": "AMD",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 2
-  },
-  {
-   "ticker": "AVGO",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
@@ -124,6 +124,13 @@
    "engagement": 41
   },
   {
+   "ticker": "WMT",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 6
+  },
+  {
    "ticker": "TGT",
    "mentions": 1,
    "bull": 0,
@@ -132,13 +139,6 @@
   },
   {
    "ticker": "COST",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 6
-  },
-  {
-   "ticker": "WMT",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
@@ -203,13 +203,6 @@
    "url": "https://www.reddit.com/r/StockMarket/comments/1yai20n/"
   },
   {
-   "title": "Nvidia deliberately kept GPU prices high through circular financing deals, report claims",
-   "score": 3526,
-   "num_comments": 211,
-   "created_utc": 1794838932,
-   "url": "https://www.reddit.com/r/StockMarket/comments/1xxqkww/"
-  },
-  {
    "title": "This is so poetic for him - nana says hi",
    "score": 3150,
    "num_comments": 33,
@@ -239,8 +232,8 @@
   },
   {
    "title": "Jensen Huang says he had no idea Trump benefited from 30% gain in Nvidia shares",
-   "score": 1973,
-   "num_comments": 267,
+   "score": 2157,
+   "num_comments": 278,
    "created_utc": 1796318152,
    "url": "https://www.reddit.com/r/StockMarket/comments/1ybzl0s/"
   },
@@ -250,6 +243,13 @@
    "num_comments": 82,
    "created_utc": 1795726734,
    "url": "https://www.reddit.com/r/StockMarket/comments/1y6bn7u/"
+  },
+  {
+   "title": "Scam Altman strikes again!",
+   "score": 1854,
+   "num_comments": 91,
+   "created_utc": 1796421323,
+   "url": "https://www.reddit.com/r/StockMarket/comments/1yd0ket/"
   }
  ]
 }
