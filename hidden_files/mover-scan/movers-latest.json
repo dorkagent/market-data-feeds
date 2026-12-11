@@ -1,77 +1,163 @@
 {
- "generated_at": "2026-12-10T01:37:01.851885+00:00",
+ "generated_at": "2026-12-11T04:32:51.917343+00:00",
  "universe": "US-listed, price >= $5, |move| >= 3% (premarket: no volume filter)",
  "top_movers": [
   {
-   "symbol": "IBM",
-   "pct_change": 6.8,
-   "price": 286.29,
-   "market_cap": "270,578,635,263",
-   "direction": "up"
+   "symbol": "AMAT",
+   "pct_change": -9.0,
+   "price": 296.62,
+   "market_cap": "235,396,873,543",
+   "direction": "down"
   },
   {
-   "symbol": "CSCO",
-   "pct_change": 5.8,
-   "price": 117.01,
-   "market_cap": "461,305,862,010",
-   "direction": "up"
+   "symbol": "CAT",
+   "pct_change": -7.8,
+   "price": 529.9,
+   "market_cap": "242,481,440,773",
+   "direction": "down"
   },
   {
-   "symbol": "SPCX",
-   "pct_change": 5.4,
-   "price": 135.12,
-   "market_cap": "1,835,141,233,679",
-   "direction": "up"
+   "symbol": "INTC",
+   "pct_change": -7.4,
+   "price": 53.27,
+   "market_cap": "283,130,050,000",
+   "direction": "down"
+  },
+  {
+   "symbol": "LRCX",
+   "pct_change": -7.3,
+   "price": 177.76,
+   "market_cap": "222,058,882,815",
+   "direction": "down"
+  },
+  {
+   "symbol": "AMD",
+   "pct_change": -7.0,
+   "price": 407.02,
+   "market_cap": "674,154,352,513",
+   "direction": "down"
+  },
+  {
+   "symbol": "SKHY",
+   "pct_change": -6.9,
+   "price": 124.57,
+   "market_cap": "907,947,753,350",
+   "direction": "down"
+  },
+  {
+   "symbol": "DELL",
+   "pct_change": -6.8,
+   "price": 329.84,
+   "market_cap": "205,665,845,016",
+   "direction": "down"
+  },
+  {
+   "symbol": "GEV",
+   "pct_change": -6.7,
+   "price": 691.93,
+   "market_cap": "183,138,002,277",
+   "direction": "down"
+  },
+  {
+   "symbol": "QCOM",
+   "pct_change": -5.6,
+   "price": 151.94,
+   "market_cap": "162,570,450,000",
+   "direction": "down"
+  },
+  {
+   "symbol": "ARM",
+   "pct_change": -5.6,
+   "price": 152.06,
+   "market_cap": "161,800,241,619",
+   "direction": "down"
+  },
+  {
+   "symbol": "NVDA",
+   "pct_change": -5.5,
+   "price": 125.51,
+   "market_cap": "3,024,791,000,000",
+   "direction": "down"
+  },
+  {
+   "symbol": "APH",
+   "pct_change": -5.3,
+   "price": 73.25,
+   "market_cap": "180,873,382,021",
+   "direction": "down"
+  },
+  {
+   "symbol": "KLAC",
+   "pct_change": -5.3,
+   "price": 135.96,
+   "market_cap": "177,150,772,663",
+   "direction": "down"
+  },
+  {
+   "symbol": "TXN",
+   "pct_change": -5.2,
+   "price": 269.66,
+   "market_cap": "246,407,303,413",
+   "direction": "down"
+  },
+  {
+   "symbol": "SHOP",
+   "pct_change": -5.1,
+   "price": 146.2,
+   "market_cap": "188,089,518,301",
+   "direction": "down"
+  },
+  {
+   "symbol": "TSM",
+   "pct_change": -4.7,
+   "price": 324.27,
+   "market_cap": "1,681,833,650,375",
+   "direction": "down"
+  },
+  {
+   "symbol": "ASML",
+   "pct_change": -4.7,
+   "price": 1247.14,
+   "market_cap": "480,669,786,728",
+   "direction": "down"
   },
   {
    "symbol": "CRWD",
-   "pct_change": 4.8,
-   "price": 257.19,
-   "market_cap": "265,059,119,236",
-   "direction": "up"
+   "pct_change": -4.7,
+   "price": 234.72,
+   "market_cap": "241,901,615,409",
+   "direction": "down"
   },
   {
-   "symbol": "MSFT",
-   "pct_change": 4.0,
-   "price": 476.82,
-   "market_cap": "3,540,958,086,285",
-   "direction": "up"
+   "symbol": "BHP",
+   "pct_change": -4.5,
+   "price": 73.84,
+   "market_cap": "187,708,014,577",
+   "direction": "down"
   },
   {
-   "symbol": "PLTR",
-   "pct_change": 3.8,
-   "price": 184.34,
-   "market_cap": "444,166,764,357",
-   "direction": "up"
-  },
-  {
-   "symbol": "PANW",
-   "pct_change": 3.5,
-   "price": 471.09,
-   "market_cap": "386,764,890,000",
-   "direction": "up"
+   "symbol": "DE",
+   "pct_change": -4.4,
+   "price": 634.61,
+   "market_cap": "171,105,634,582",
+   "direction": "down"
   }
  ],
  "setup_routing": {
-  "setup_a_candidates": [
-   "IBM",
-   "CSCO",
-   "SPCX",
-   "CRWD",
-   "MSFT",
-   "PLTR",
-   "PANW"
-  ],
-  "setup_b_candidates": [
-   "IBM",
-   "CSCO",
-   "SPCX",
-   "CRWD",
-   "MSFT",
-   "PLTR",
-   "PANW"
-  ],
-  "setup_c_candidates": []
+  "setup_a_candidates": [],
+  "setup_b_candidates": [],
+  "setup_c_candidates": [
+   "AMAT",
+   "CAT",
+   "INTC",
+   "LRCX",
+   "AMD",
+   "SKHY",
+   "DELL",
+   "GEV",
+   "QCOM",
+   "ARM"
+  ]
  },
- "count": 7
+ "count": 20
 }
