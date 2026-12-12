@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T04:32:51.917343+00:00",
+ "generated_at": "2026-12-12T04:23:45.627997+00:00",
  "universe": "US-listed, price >= $5, |move| >= 3% (premarket: no volume filter)",
  "top_movers": [
   {
@@ -76,7 +76,7 @@
    "symbol": "NVDA",
    "pct_change": -5.5,
    "price": 125.51,
-   "market_cap": "3,024,791,000,000",
+   "market_cap": "3,012,240,000,000",
    "direction": "down"
   },
   {
