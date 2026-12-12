@@ -1,22 +1,29 @@
 {
  "subreddit": "ValueInvesting",
- "generated_at": "2026-12-11T05:59:36.515825+00:00",
+ "generated_at": "2026-12-12T06:01:15.460570+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-11-25T21:46:41+00:00",
+ "window_start": "2026-11-26T17:35:28+00:00",
  "top_tickers": [
   {
    "ticker": "NVDA",
    "mentions": 7,
    "bull": 3,
    "bear": 2,
-   "engagement": 629
+   "engagement": 699
+  },
+  {
+   "ticker": "TSLA",
+   "mentions": 4,
+   "bull": 0,
+   "bear": 1,
+   "engagement": 11
   },
   {
    "ticker": "AVGO",
    "mentions": 4,
    "bull": 2,
    "bear": 0,
-   "engagement": 37
+   "engagement": 47
   },
   {
    "ticker": "RDDT",
@@ -26,20 +33,6 @@
    "engagement": 364
   },
   {
-   "ticker": "AMD",
-   "mentions": 3,
-   "bull": 2,
-   "bear": 2,
-   "engagement": 140
-  },
-  {
-   "ticker": "NFLX",
-   "mentions": 3,
-   "bull": 2,
-   "bear": 1,
-   "engagement": 283
-  },
-  {
    "ticker": "BLZE",
    "mentions": 3,
    "bull": 0,
@@ -47,11 +40,11 @@
    "engagement": 35
   },
   {
-   "ticker": "TSLA",
-   "mentions": 3,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 6
+   "ticker": "AMD",
+   "mentions": 2,
+   "bull": 1,
+   "bear": 1,
+   "engagement": 105
   },
   {
    "ticker": "SPY",
@@ -68,11 +61,11 @@
    "engagement": 116
   },
   {
-   "ticker": "PLTR",
+   "ticker": "NFLX",
    "mentions": 2,
-   "bull": 2,
+   "bull": 1,
    "bear": 1,
-   "engagement": 43
+   "engagement": 108
   },
   {
    "ticker": "CRWD",
@@ -82,18 +75,25 @@
    "engagement": 29
   },
   {
-   "ticker": "GME",
-   "mentions": 2,
+   "ticker": "GOOG",
+   "mentions": 1,
    "bull": 1,
    "bear": 0,
-   "engagement": 2
+   "engagement": 28
+  },
+  {
+   "ticker": "SMCI",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 17
   },
   {
    "ticker": "NXH",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
-   "engagement": 3
+   "engagement": 4
   },
   {
    "ticker": "REX",
@@ -124,13 +124,6 @@
    "engagement": 17
   },
   {
-   "ticker": "AMPX",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 1
-  },
-  {
    "ticker": "MAAS",
    "mentions": 1,
    "bull": 1,
@@ -139,6 +132,13 @@
   },
   {
    "ticker": "ENVX",
+   "mentions": 1,
+   "bull": 1,
+   "bear": 0,
+   "engagement": 1
+  },
+  {
+   "ticker": "IREN",
    "mentions": 1,
    "bull": 1,
    "bear": 0,
@@ -203,6 +203,13 @@
    "url": "https://www.reddit.com/r/ValueInvesting/comments/1ydhmhl/"
   },
   {
+   "title": "Anthropic and OpenAI are going to end up as the Rogers, Bell, and Telus of AI",
+   "score": 296,
+   "num_comments": 117,
+   "created_utc": 1796428945,
+   "url": "https://www.reddit.com/r/ValueInvesting/comments/1yd3fjy/"
+  },
+  {
    "title": "Right now, Apple's home page is a tribute to Warren Buffett",
    "score": 262,
    "num_comments": 13,
@@ -224,25 +231,18 @@
    "url": "https://www.reddit.com/r/ValueInvesting/comments/1ydo725/"
   },
   {
-   "title": "Anthropic and OpenAI are going to end up as the Rogers, Bell, and Telus of AI",
-   "score": 202,
-   "num_comments": 103,
-   "created_utc": 1796428945,
-   "url": "https://www.reddit.com/r/ValueInvesting/comments/1yd3fjy/"
-  },
-  {
-   "title": "To me, the \"China is uninvestable\" cliche is true more than ever today",
-   "score": 182,
-   "num_comments": 244,
-   "created_utc": 1795698583,
-   "url": "https://www.reddit.com/r/ValueInvesting/comments/1y60tv8/"
-  },
-  {
    "title": "What Buffett Actually Did That You Can Copy",
    "score": 164,
    "num_comments": 36,
    "created_utc": 1796319436,
    "url": "https://www.reddit.com/r/ValueInvesting/comments/1yc054i/"
+  },
+  {
+   "title": "GOOG is very undervalued even in the bad case scenarios",
+   "score": 155,
+   "num_comments": 158,
+   "created_utc": 1796997507,
+   "url": "https://www.reddit.com/r/ValueInvesting/comments/1yic4k3/"
   },
   {
    "title": "After the YTD -10.65% blood bath, is GOOG considered a value play?",

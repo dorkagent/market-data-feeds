@@ -1,15 +1,15 @@
 {
  "subreddit": "investing",
- "generated_at": "2026-12-11T05:59:09.750391+00:00",
+ "generated_at": "2026-12-12T05:59:22.533830+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-11-23T03:01:41+00:00",
+ "window_start": "2026-11-23T21:10:04+00:00",
  "top_tickers": [
   {
    "ticker": "NVDA",
-   "mentions": 6,
-   "bull": 1,
+   "mentions": 7,
+   "bull": 3,
    "bear": 0,
-   "engagement": 49
+   "engagement": 51
   },
   {
    "ticker": "AMD",
@@ -30,7 +30,7 @@
    "mentions": 2,
    "bull": 1,
    "bear": 0,
-   "engagement": 75
+   "engagement": 74
   },
   {
    "ticker": "NFLX",
@@ -61,7 +61,7 @@
    "engagement": 1
   },
   {
-   "ticker": "DRS",
+   "ticker": "CAH",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
@@ -75,7 +75,7 @@
    "engagement": 1
   },
   {
-   "ticker": "CAH",
+   "ticker": "EXPD",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
@@ -89,21 +89,14 @@
    "engagement": 1
   },
   {
-   "ticker": "EXPD",
+   "ticker": "DRS",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
    "engagement": 1
   },
   {
-   "ticker": "PLTR",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 13
-  },
-  {
-   "ticker": "ALGN",
+   "ticker": "OXY",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
@@ -117,7 +110,21 @@
    "engagement": 13
   },
   {
-   "ticker": "OXY",
+   "ticker": "TSLA",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 13
+  },
+  {
+   "ticker": "ALGN",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 13
+  },
+  {
+   "ticker": "DVN",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
@@ -125,13 +132,6 @@
   },
   {
    "ticker": "ENPH",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 13
-  },
-  {
-   "ticker": "OKE",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
@@ -146,13 +146,6 @@
   }
  ],
  "top_posts": [
-  {
-   "title": "Nvidia just reinstated Jensen Huang 12 days after he \"resigned.\" Is this the most chaotic board in mega-cap history?",
-   "score": 4551,
-   "num_comments": 1163,
-   "created_utc": 1795442699,
-   "url": "https://www.reddit.com/r/investing/comments/1y3j30o/"
-  },
   {
    "title": "Warren Buffett has passed away at the age of 96.",
    "score": 3028,
@@ -204,24 +197,17 @@
   },
   {
    "title": "Nvidia Fell 4.45% Premarket After Warren Warned Huang Could Face Prosecution and Floated a Breakup",
-   "score": 487,
-   "num_comments": 348,
+   "score": 486,
+   "num_comments": 345,
    "created_utc": 1796389378,
    "url": "https://www.reddit.com/r/investing/comments/1ycnlya/"
   },
   {
    "title": "Fed approves rate hike by a quarter percentage point, signals two more coming in 2027 despite Trump\u2019s protests",
-   "score": 472,
-   "num_comments": 116,
+   "score": 483,
+   "num_comments": 124,
    "created_utc": 1796843289,
    "url": "https://www.reddit.com/r/investing/comments/1ygy4dh/"
-  },
-  {
-   "title": "Jensen Huang is back as Nvidia CEO, and the stock is up about 31% premarket",
-   "score": 464,
-   "num_comments": 167,
-   "created_utc": 1795444260,
-   "url": "https://www.reddit.com/r/investing/comments/1y3jqez/"
   },
   {
    "title": "Tesla and SpaceX called off the merger over valuation. Interesting how lopsided the reaction was",
@@ -250,6 +236,20 @@
    "num_comments": 165,
    "created_utc": 1795556891,
    "url": "https://www.reddit.com/r/investing/comments/1y4pv8c/"
+  },
+  {
+   "title": "If AI breaks encryption will buying physical assets help?",
+   "score": 297,
+   "num_comments": 399,
+   "created_utc": 1796006308,
+   "url": "https://www.reddit.com/r/investing/comments/1y8wo31/"
+  },
+  {
+   "title": "For the first time, Sunday night is opening night for Nasdaq and NYSE Arca\u2019s new 23-hour trading week. Here\u2019s what changes tonight",
+   "score": 294,
+   "num_comments": 69,
+   "created_utc": 1796600123,
+   "url": "https://www.reddit.com/r/investing/comments/1yeo1zm/"
   }
  ]
 }

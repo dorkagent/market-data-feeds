@@ -1,29 +1,15 @@
 {
  "subreddit": "StockMarket",
- "generated_at": "2026-12-11T05:59:28.733872+00:00",
- "posts_analyzed": 500,
- "window_start": "2026-11-16T17:45:24+00:00",
+ "generated_at": "2026-12-12T06:00:24.460294+00:00",
+ "posts_analyzed": 300,
+ "window_start": "2026-11-25T11:20:16+00:00",
  "top_tickers": [
   {
    "ticker": "NVDA",
-   "mentions": 10,
-   "bull": 2,
-   "bear": 2,
-   "engagement": 1350
-  },
-  {
-   "ticker": "GOAI",
-   "mentions": 3,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 10
-  },
-  {
-   "ticker": "QQQ",
-   "mentions": 3,
-   "bull": 0,
+   "mentions": 5,
+   "bull": 1,
    "bear": 1,
-   "engagement": 3
+   "engagement": 3401
   },
   {
    "ticker": "SPY",
@@ -33,6 +19,13 @@
    "engagement": 2
   },
   {
+   "ticker": "QQQ",
+   "mentions": 2,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 1
+  },
+  {
    "ticker": "META",
    "mentions": 1,
    "bull": 1,
@@ -40,7 +33,7 @@
    "engagement": 4
   },
   {
-   "ticker": "AVGO",
+   "ticker": "AMD",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
@@ -54,7 +47,7 @@
    "engagement": 2
   },
   {
-   "ticker": "AMD",
+   "ticker": "AVGO",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
@@ -86,7 +79,14 @@
    "mentions": 1,
    "bull": 0,
    "bear": 0,
-   "engagement": 186
+   "engagement": 197
+  },
+  {
+   "ticker": "GOAI",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 8
   },
   {
    "ticker": "MRVL",
@@ -94,55 +94,6 @@
    "bull": 1,
    "bear": 1,
    "engagement": 1
-  },
-  {
-   "ticker": "ETN",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 1,
-   "engagement": 15
-  },
-  {
-   "ticker": "HPE",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 8
-  },
-  {
-   "ticker": "GME",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 1535
-  },
-  {
-   "ticker": "BE",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 1,
-   "engagement": 41
-  },
-  {
-   "ticker": "WMT",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 6
-  },
-  {
-   "ticker": "TGT",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 6
-  },
-  {
-   "ticker": "COST",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 6
   }
  ],
  "top_posts": [
@@ -154,46 +105,11 @@
    "url": "https://www.reddit.com/r/StockMarket/comments/1yb1bkp/"
   },
   {
-   "title": "Another Dip",
-   "score": 5858,
-   "num_comments": 90,
-   "created_utc": 1794862104,
-   "url": "https://www.reddit.com/r/StockMarket/comments/1xy0snq/"
-  },
-  {
-   "title": "God bless america",
-   "score": 4981,
-   "num_comments": 711,
-   "created_utc": 1795453317,
-   "url": "https://www.reddit.com/r/StockMarket/comments/1y3nn5l/"
-  },
-  {
-   "title": "Just a reminder Jensen Huang donated over 25 million to the White House Ballroom. Trumps calling for him to be reinstated is insider trading",
-   "score": 4601,
-   "num_comments": 435,
-   "created_utc": 1795447188,
-   "url": "https://www.reddit.com/r/StockMarket/comments/1y3kyxh/"
-  },
-  {
    "title": "Warren Buffett's warning to the world in final interview before death at age 96",
    "score": 3954,
    "num_comments": 366,
    "created_utc": 1796168208,
    "url": "https://www.reddit.com/r/StockMarket/comments/1yaitsi/"
-  },
-  {
-   "title": "Dips keep coming",
-   "score": 3763,
-   "num_comments": 142,
-   "created_utc": 1795183567,
-   "url": "https://www.reddit.com/r/StockMarket/comments/1y14bs9/"
-  },
-  {
-   "title": "$8.9T Erased from US stock market in last 45 days and today alone was $2.5T.",
-   "score": 3731,
-   "num_comments": 322,
-   "created_utc": 1795222088,
-   "url": "https://www.reddit.com/r/StockMarket/comments/1y1jspj/"
   },
   {
    "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
@@ -210,25 +126,11 @@
    "url": "https://www.reddit.com/r/StockMarket/comments/1ydr9nk/"
   },
   {
-   "title": "The markets are Broken and you should be worried",
-   "score": 3114,
-   "num_comments": 650,
-   "created_utc": 1795451764,
-   "url": "https://www.reddit.com/r/StockMarket/comments/1y3mxrf/"
-  },
-  {
-   "title": "It\u2019s only the first day, and already so many stocks have crashed. What a bloodbath.",
-   "score": 2547,
-   "num_comments": 484,
-   "created_utc": 1795109232,
-   "url": "https://www.reddit.com/r/StockMarket/comments/1y0f9w0/"
-  },
-  {
-   "title": "Bye Ubisoft, you will not be missed",
-   "score": 2438,
-   "num_comments": 254,
-   "created_utc": 1795319175,
-   "url": "https://www.reddit.com/r/StockMarket/comments/1y2fml6/"
+   "title": "NVDA is the same price today it was 2 and a half years ago.",
+   "score": 2764,
+   "num_comments": 580,
+   "created_utc": 1796925461,
+   "url": "https://www.reddit.com/r/StockMarket/comments/1yhp2or/"
   },
   {
    "title": "Jensen Huang says he had no idea Trump benefited from 30% gain in Nvidia shares",
@@ -250,6 +152,55 @@
    "num_comments": 91,
    "created_utc": 1796421323,
    "url": "https://www.reddit.com/r/StockMarket/comments/1yd0ket/"
+  },
+  {
+   "title": "Bitcoin falls below $51,000 after encryption warning",
+   "score": 1785,
+   "num_comments": 217,
+   "created_utc": 1796312392,
+   "url": "https://www.reddit.com/r/StockMarket/comments/1ybx59z/"
+  },
+  {
+   "title": "Goldman Sachs Warns $100 Billion in Systematic Equity Selling Is Coming",
+   "score": 1570,
+   "num_comments": 81,
+   "created_utc": 1795789262,
+   "url": "https://www.reddit.com/r/StockMarket/comments/1y6ueoq/"
+  },
+  {
+   "title": "Warren Buffett taught generations how to think in decades, not days.",
+   "score": 1536,
+   "num_comments": 38,
+   "created_utc": 1796218874,
+   "url": "https://www.reddit.com/r/StockMarket/comments/1yayuly/"
+  },
+  {
+   "title": "Michael Saylor Owns 4.06% of Total Bitcoin Supply; Material Percentage Bought W/ Debt Currently at Unrealized Loss - Avg Cost 75.4K",
+   "score": 1471,
+   "num_comments": 345,
+   "created_utc": 1796498223,
+   "url": "https://www.reddit.com/r/StockMarket/comments/1ydpqqp/"
+  },
+  {
+   "title": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
+   "score": 1180,
+   "num_comments": 58,
+   "created_utc": 1796737395,
+   "url": "https://www.reddit.com/r/StockMarket/comments/1yfxmdl/"
+  },
+  {
+   "title": "Breaking: Texas lifts freeze on 1,800+ data center projects - companies rush for permits before Gina Hinojosa's January arrival",
+   "score": 1097,
+   "num_comments": 74,
+   "created_utc": 1795835852,
+   "url": "https://www.reddit.com/r/StockMarket/comments/1y7bq27/"
+  },
+  {
+   "title": "Nvidia admits its SEC filings describing Jensen Huang\u2019s $26 billion tax shielding strategy were incorrect",
+   "score": 1014,
+   "num_comments": 69,
+   "created_utc": 1796839580,
+   "url": "https://www.reddit.com/r/StockMarket/comments/1ygwli7/"
   }
  ]
 }

@@ -1,8 +1,8 @@
 {
  "subreddit": "thetagang",
- "generated_at": "2026-12-11T05:59:52.504270+00:00",
+ "generated_at": "2026-12-12T06:01:55.944319+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-09-30T05:40:14+00:00",
+ "window_start": "2026-10-01T04:31:59+00:00",
  "top_tickers": [
   {
    "ticker": "USD",
@@ -40,6 +40,13 @@
    "engagement": 8
   },
   {
+   "ticker": "META",
+   "mentions": 2,
+   "bull": 0,
+   "bear": 1,
+   "engagement": 36
+  },
+  {
    "ticker": "LRCX",
    "mentions": 2,
    "bull": 1,
@@ -54,7 +61,7 @@
    "engagement": 198
   },
   {
-   "ticker": "AMC",
+   "ticker": "AVGO",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
@@ -62,6 +69,13 @@
   },
   {
    "ticker": "CRM",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 2
+  },
+  {
+   "ticker": "AMC",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
@@ -129,20 +143,6 @@
    "bull": 0,
    "bear": 0,
    "engagement": 42
-  },
-  {
-   "ticker": "META",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 1,
-   "engagement": 34
-  },
-  {
-   "ticker": "SPCH",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 1,
-   "engagement": 12
   }
  ],
  "top_posts": [

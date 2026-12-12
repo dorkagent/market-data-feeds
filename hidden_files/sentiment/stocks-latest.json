@@ -1,22 +1,36 @@
 {
  "subreddit": "stocks",
- "generated_at": "2026-12-11T05:59:20.876916+00:00",
+ "generated_at": "2026-12-12T05:59:39.379338+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-11-30T15:29:24+00:00",
+ "window_start": "2026-12-01T14:03:39+00:00",
  "top_tickers": [
   {
    "ticker": "NVDA",
-   "mentions": 20,
-   "bull": 8,
+   "mentions": 22,
+   "bull": 10,
    "bear": 3,
-   "engagement": 654
+   "engagement": 1292
   },
   {
-   "ticker": "TSLA",
+   "ticker": "PLTR",
    "mentions": 3,
    "bull": 0,
-   "bear": 1,
-   "engagement": 49
+   "bear": 0,
+   "engagement": 3
+  },
+  {
+   "ticker": "SPY",
+   "mentions": 3,
+   "bull": 1,
+   "bear": 0,
+   "engagement": 78
+  },
+  {
+   "ticker": "AMD",
+   "mentions": 3,
+   "bull": 1,
+   "bear": 0,
+   "engagement": 69
   },
   {
    "ticker": "SMCI",
@@ -26,31 +40,10 @@
    "engagement": 4
   },
   {
-   "ticker": "SPY",
+   "ticker": "TSLA",
    "mentions": 2,
    "bull": 0,
-   "bear": 0,
-   "engagement": 11
-  },
-  {
-   "ticker": "AMD",
-   "mentions": 2,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 2
-  },
-  {
-   "ticker": "PLTR",
-   "mentions": 2,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 2
-  },
-  {
-   "ticker": "MOD",
-   "mentions": 2,
-   "bull": 0,
-   "bear": 0,
+   "bear": 1,
    "engagement": 52
   },
   {
@@ -58,35 +51,49 @@
    "mentions": 2,
    "bull": 1,
    "bear": 0,
-   "engagement": 325
+   "engagement": 335
   },
   {
    "ticker": "MU",
    "mentions": 2,
    "bull": 1,
    "bear": 1,
-   "engagement": 34
+   "engagement": 44
   },
   {
    "ticker": "AMZN",
    "mentions": 2,
    "bull": 1,
    "bear": 0,
-   "engagement": 1301
+   "engagement": 1311
+  },
+  {
+   "ticker": "ANT",
+   "mentions": 1,
+   "bull": 1,
+   "bear": 0,
+   "engagement": 67
+  },
+  {
+   "ticker": "META",
+   "mentions": 1,
+   "bull": 1,
+   "bear": 0,
+   "engagement": 67
   },
   {
    "ticker": "MSTR",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
-   "engagement": 54
+   "engagement": 61
   },
   {
    "ticker": "BTC",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
-   "engagement": 54
+   "engagement": 61
   },
   {
    "ticker": "ACHR",
@@ -100,7 +107,7 @@
    "mentions": 1,
    "bull": 1,
    "bear": 1,
-   "engagement": 577
+   "engagement": 596
   },
   {
    "ticker": "HHH",
@@ -124,13 +131,6 @@
    "engagement": 1
   },
   {
-   "ticker": "CRWV",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 64
-  },
-  {
    "ticker": "ORCL",
    "mentions": 1,
    "bull": 0,
@@ -138,11 +138,11 @@
    "engagement": 64
   },
   {
-   "ticker": "NBIS",
+   "ticker": "CRWV",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
-   "engagement": 1
+   "engagement": 64
   }
  ],
  "top_posts": [
@@ -154,6 +154,13 @@
    "url": "https://www.reddit.com/r/stocks/comments/1yb0wt2/"
   },
   {
+   "title": "Yesterdays manipulation was absolutely disgusting to see as a trader of 6 years.",
+   "score": 4517,
+   "num_comments": 920,
+   "created_utc": 1796894848,
+   "url": "https://www.reddit.com/r/stocks/comments/1yheogq/"
+  },
+  {
    "title": "Nvidia made a \"secret agreement\" in 2020 with the Chinese government that helped state-controlled companies circumvent U.S. export controls",
    "score": 2843,
    "num_comments": 290,
@@ -161,16 +168,9 @@
    "url": "https://www.reddit.com/r/stocks/comments/1yf9mn7/"
   },
   {
-   "title": "Yesterdays manipulation was absolutely disgusting to see as a trader of 6 years.",
-   "score": 2509,
-   "num_comments": 638,
-   "created_utc": 1796894848,
-   "url": "https://www.reddit.com/r/stocks/comments/1yheogq/"
-  },
-  {
    "title": "Kash Patel bought risky chip stock fund the day Trump paused tariffs",
-   "score": 1637,
-   "num_comments": 66,
+   "score": 1732,
+   "num_comments": 67,
    "created_utc": 1796879970,
    "url": "https://www.reddit.com/r/stocks/comments/1yhaudh/"
   },
@@ -204,8 +204,8 @@
   },
   {
    "title": "Fed approves rate hike, signals two more coming in 2027 despite Trump\u2019s protests",
-   "score": 966,
-   "num_comments": 280,
+   "score": 974,
+   "num_comments": 281,
    "created_utc": 1796843051,
    "url": "https://www.reddit.com/r/stocks/comments/1ygy0nd/"
   },
@@ -225,8 +225,8 @@
   },
   {
    "title": "NVIDIA files 10-Q, Jensen reduced his annual salary to $1",
-   "score": 679,
-   "num_comments": 236,
+   "score": 692,
+   "num_comments": 238,
    "created_utc": 1796853097,
    "url": "https://www.reddit.com/r/stocks/comments/1yh1yjs/"
   },
@@ -245,11 +245,11 @@
    "url": "https://www.reddit.com/r/stocks/comments/1yamev2/"
   },
   {
-   "title": "Dow tumbles 1,400 points as AI sell-off picks up again with Nvidia nearing new 2026 low",
-   "score": 459,
-   "num_comments": 145,
-   "created_utc": 1796929886,
-   "url": "https://www.reddit.com/r/stocks/comments/1yhqvds/"
+   "title": "GOOG is The Most Undervalued Stock in the Magnificent Seven",
+   "score": 540,
+   "num_comments": 287,
+   "created_utc": 1796997377,
+   "url": "https://www.reddit.com/r/stocks/comments/1yic2wu/"
   }
  ]
 }
