@@ -1,15 +1,29 @@
 {
  "subreddit": "stocks",
- "generated_at": "2026-12-12T05:59:39.379338+00:00",
+ "generated_at": "2026-12-13T04:42:51.442247+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-12-01T14:03:39+00:00",
+ "window_start": "2026-12-01T23:07:41+00:00",
  "top_tickers": [
   {
    "ticker": "NVDA",
-   "mentions": 22,
+   "mentions": 20,
    "bull": 10,
    "bear": 3,
-   "engagement": 1292
+   "engagement": 1316
+  },
+  {
+   "ticker": "SPY",
+   "mentions": 4,
+   "bull": 1,
+   "bear": 1,
+   "engagement": 82
+  },
+  {
+   "ticker": "ORCL",
+   "mentions": 3,
+   "bull": 0,
+   "bear": 1,
+   "engagement": 66
   },
   {
    "ticker": "PLTR",
@@ -19,20 +33,6 @@
    "engagement": 3
   },
   {
-   "ticker": "SPY",
-   "mentions": 3,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 78
-  },
-  {
-   "ticker": "AMD",
-   "mentions": 3,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 69
-  },
-  {
    "ticker": "SMCI",
    "mentions": 3,
    "bull": 0,
@@ -40,11 +40,25 @@
    "engagement": 4
   },
   {
+   "ticker": "META",
+   "mentions": 2,
+   "bull": 2,
+   "bear": 0,
+   "engagement": 71
+  },
+  {
    "ticker": "TSLA",
    "mentions": 2,
    "bull": 0,
    "bear": 1,
-   "engagement": 52
+   "engagement": 53
+  },
+  {
+   "ticker": "AMD",
+   "mentions": 2,
+   "bull": 1,
+   "bear": 0,
+   "engagement": 71
   },
   {
    "ticker": "CELH",
@@ -61,35 +75,28 @@
    "engagement": 44
   },
   {
-   "ticker": "AMZN",
-   "mentions": 2,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 1311
+   "ticker": "QQQ",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 1,
+   "engagement": 1
   },
   {
    "ticker": "ANT",
    "mentions": 1,
    "bull": 1,
    "bear": 0,
-   "engagement": 67
+   "engagement": 70
   },
   {
-   "ticker": "META",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 67
-  },
-  {
-   "ticker": "MSTR",
+   "ticker": "BTC",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
    "engagement": 61
   },
   {
-   "ticker": "BTC",
+   "ticker": "MSTR",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
@@ -129,13 +136,6 @@
    "bull": 0,
    "bear": 0,
    "engagement": 1
-  },
-  {
-   "ticker": "ORCL",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 64
   },
   {
    "ticker": "CRWV",
@@ -189,13 +189,6 @@
    "url": "https://www.reddit.com/r/stocks/comments/1ycob2z/"
   },
   {
-   "title": "Coding Gets Cheaper as Amazon ($AMZN) Enters the AI Race With an Open-Weight Model Up to 85% Cheaper Than Claude Opus 5.5",
-   "score": 1037,
-   "num_comments": 231,
-   "created_utc": 1796149372,
-   "url": "https://www.reddit.com/r/stocks/comments/1yaav3x/"
-  },
-  {
    "title": "Anthropic Jumps Past Meta at $1.62 Trillion, Trades at $120.85 After Hours",
    "score": 995,
    "num_comments": 512,
@@ -231,25 +224,32 @@
    "url": "https://www.reddit.com/r/stocks/comments/1yh1yjs/"
   },
   {
+   "title": "Dow tumbles 1,400 points as AI sell-off picks up again with Nvidia nearing new 2026 low",
+   "score": 671,
+   "num_comments": 198,
+   "created_utc": 1796929886,
+   "url": "https://www.reddit.com/r/stocks/comments/1yhqvds/"
+  },
+  {
+   "title": "GOOG is The Most Undervalued Stock in the Magnificent Seven",
+   "score": 648,
+   "num_comments": 330,
+   "created_utc": 1796997377,
+   "url": "https://www.reddit.com/r/stocks/comments/1yic2wu/"
+  },
+  {
+   "title": "Breaking: Texas grid operator ERCOT has approved 344 data center projects totaling roughly 180 GW of load with 95% passed rate",
+   "score": 571,
+   "num_comments": 61,
+   "created_utc": 1797013638,
+   "url": "https://www.reddit.com/r/stocks/comments/1yiio05/"
+  },
+  {
    "title": "Tesla and SpaceX call off merger",
    "score": 552,
    "num_comments": 161,
    "created_utc": 1796647615,
    "url": "https://www.reddit.com/r/stocks/comments/1yf2bgm/"
-  },
-  {
-   "title": "Jensen Huang had \u2018willful blindness\u2019 on chips and national security, GOP Rep. says after Nvidia CEO testimony",
-   "score": 544,
-   "num_comments": 135,
-   "created_utc": 1796177879,
-   "url": "https://www.reddit.com/r/stocks/comments/1yamev2/"
-  },
-  {
-   "title": "GOOG is The Most Undervalued Stock in the Magnificent Seven",
-   "score": 540,
-   "num_comments": 287,
-   "created_utc": 1796997377,
-   "url": "https://www.reddit.com/r/stocks/comments/1yic2wu/"
   }
  ]
 }

@@ -1,8 +1,8 @@
 {
  "subreddit": "thetagang",
- "generated_at": "2026-12-12T06:01:55.944319+00:00",
+ "generated_at": "2026-12-13T04:44:16.945468+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-10-01T04:31:59+00:00",
+ "window_start": "2026-10-01T21:29:37+00:00",
  "top_tickers": [
   {
    "ticker": "USD",
@@ -47,13 +47,6 @@
    "engagement": 36
   },
   {
-   "ticker": "LRCX",
-   "mentions": 2,
-   "bull": 1,
-   "bear": 1,
-   "engagement": 10
-  },
-  {
    "ticker": "SOXL",
    "mentions": 2,
    "bull": 1,
@@ -68,7 +61,7 @@
    "engagement": 2
   },
   {
-   "ticker": "CRM",
+   "ticker": "SNOW",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
@@ -82,7 +75,14 @@
    "engagement": 2
   },
   {
-   "ticker": "SNOW",
+   "ticker": "CRM",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 2
+  },
+  {
+   "ticker": "LRCX",
    "mentions": 1,
    "bull": 0,
    "bear": 0,

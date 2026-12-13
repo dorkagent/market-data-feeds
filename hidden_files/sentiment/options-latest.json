@@ -1,9 +1,16 @@
 {
  "subreddit": "options",
- "generated_at": "2026-12-11T06:00:08.901504+00:00",
+ "generated_at": "2026-12-13T04:44:27.152518+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-11-02T20:39:02+00:00",
+ "window_start": "2026-11-03T18:50:24+00:00",
  "top_tickers": [
+  {
+   "ticker": "SPY",
+   "mentions": 20,
+   "bull": 13,
+   "bear": 15,
+   "engagement": 970
+  },
   {
    "ticker": "NVDA",
    "mentions": 19,
@@ -12,18 +19,11 @@
    "engagement": 2147
   },
   {
-   "ticker": "SPY",
-   "mentions": 18,
-   "bull": 12,
-   "bear": 13,
-   "engagement": 960
-  },
-  {
-   "ticker": "TSLA",
+   "ticker": "QQQ",
    "mentions": 5,
-   "bull": 1,
-   "bear": 3,
-   "engagement": 129
+   "bull": 3,
+   "bear": 4,
+   "engagement": 41
   },
   {
    "ticker": "ANT",
@@ -33,6 +33,13 @@
    "engagement": 4
   },
   {
+   "ticker": "TSLA",
+   "mentions": 4,
+   "bull": 1,
+   "bear": 2,
+   "engagement": 87
+  },
+  {
    "ticker": "MRVL",
    "mentions": 4,
    "bull": 2,
@@ -40,11 +47,11 @@
    "engagement": 14
   },
   {
-   "ticker": "QQQ",
-   "mentions": 3,
-   "bull": 2,
+   "ticker": "ORCL",
+   "mentions": 2,
+   "bull": 1,
    "bear": 2,
-   "engagement": 31
+   "engagement": 10
   },
   {
    "ticker": "MSTR",
@@ -68,21 +75,28 @@
    "engagement": 339
   },
   {
+   "ticker": "AMD",
+   "mentions": 1,
+   "bull": 1,
+   "bear": 1,
+   "engagement": 65
+  },
+  {
    "ticker": "ASTS",
    "mentions": 1,
    "bull": 1,
    "bear": 0,
-   "engagement": 229
+   "engagement": 238
   },
   {
-   "ticker": "SNOW",
+   "ticker": "MDB",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
    "engagement": 2
   },
   {
-   "ticker": "OKTA",
+   "ticker": "SNOW",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
@@ -96,7 +110,7 @@
    "engagement": 2
   },
   {
-   "ticker": "MDB",
+   "ticker": "OKTA",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
@@ -129,20 +143,6 @@
    "bull": 1,
    "bear": 0,
    "engagement": 33
-  },
-  {
-   "ticker": "GME",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 2
-  },
-  {
-   "ticker": "MSFT",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 1,
-   "engagement": 314
   }
  ],
  "top_posts": [
@@ -196,18 +196,18 @@
    "url": "https://www.reddit.com/r/options/comments/1xp4l5d/"
   },
   {
-   "title": "I backtested a simple 0DTE SPX strategy for 2 years. Is this overfit or actually realistic?",
-   "score": 210,
-   "num_comments": 135,
-   "created_utc": 1793715846,
-   "url": "https://www.reddit.com/r/options/comments/1xmu9tv/"
-  },
-  {
    "title": "Sold puts on NVDA",
    "score": 188,
    "num_comments": 160,
    "created_utc": 1794759649,
    "url": "https://www.reddit.com/r/options/comments/1xwzk8u/"
+  },
+  {
+   "title": "I'm making money selling 0dtes. Wake me up from my dream",
+   "score": 181,
+   "num_comments": 101,
+   "created_utc": 1796872744,
+   "url": "https://www.reddit.com/r/options/comments/1yh8ney/"
   },
   {
    "title": "Anthropic (ANT) options to begin trading Monday",
@@ -232,8 +232,8 @@
   },
   {
    "title": "I'm sick to my stomach: Seeking advice on deep OTM call debit spread that is prompting a margin call",
-   "score": 125,
-   "num_comments": 104,
+   "score": 133,
+   "num_comments": 105,
    "created_utc": 1796848371,
    "url": "https://www.reddit.com/r/options/comments/1yh06cs/"
   },

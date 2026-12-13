@@ -1,29 +1,50 @@
 {
  "subreddit": "wallstreetbets",
- "generated_at": "2026-12-12T05:58:53.438279+00:00",
- "posts_analyzed": 400,
- "window_start": "2026-12-09T19:28:42+00:00",
+ "generated_at": "2026-12-13T04:41:31.486528+00:00",
+ "posts_analyzed": 500,
+ "window_start": "2026-12-09T13:24:58+00:00",
  "top_tickers": [
   {
    "ticker": "NVDA",
-   "mentions": 15,
+   "mentions": 21,
    "bull": 3,
-   "bear": 1,
-   "engagement": 4809
+   "bear": 2,
+   "engagement": 5324
+  },
+  {
+   "ticker": "RKLB",
+   "mentions": 7,
+   "bull": 1,
+   "bear": 0,
+   "engagement": 650
+  },
+  {
+   "ticker": "QQQ",
+   "mentions": 5,
+   "bull": 3,
+   "bear": 2,
+   "engagement": 707
   },
   {
    "ticker": "GME",
    "mentions": 5,
    "bull": 0,
    "bear": 3,
-   "engagement": 1308
+   "engagement": 2888
   },
   {
-   "ticker": "RKLB",
-   "mentions": 3,
+   "ticker": "SPY",
+   "mentions": 2,
    "bull": 1,
    "bear": 0,
-   "engagement": 365
+   "engagement": 134
+  },
+  {
+   "ticker": "OPEN",
+   "mentions": 2,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 264
   },
   {
    "ticker": "BTC",
@@ -47,13 +68,6 @@
    "engagement": 2
   },
   {
-   "ticker": "QQQ",
-   "mentions": 2,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 134
-  },
-  {
    "ticker": "AMD",
    "mentions": 2,
    "bull": 2,
@@ -61,18 +75,39 @@
    "engagement": 5
   },
   {
-   "ticker": "CRWV",
+   "ticker": "NVDU",
+   "mentions": 1,
+   "bull": 1,
+   "bear": 0,
+   "engagement": 75
+  },
+  {
+   "ticker": "LAES",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
    "engagement": 1
   },
   {
+   "ticker": "NUBI",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 1,
+   "engagement": 316
+  },
+  {
+   "ticker": "CRWV",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 1122
+  },
+  {
    "ticker": "TSLA",
    "mentions": 1,
    "bull": 1,
    "bear": 0,
-   "engagement": 52
+   "engagement": 135
   },
   {
    "ticker": "SKYD",
@@ -82,25 +117,18 @@
    "engagement": 1
   },
   {
-   "ticker": "RH",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 927
-  },
-  {
    "ticker": "CHWY",
    "mentions": 1,
    "bull": 1,
    "bear": 0,
-   "engagement": 927
+   "engagement": 928
   },
   {
-   "ticker": "OPEN",
+   "ticker": "RH",
    "mentions": 1,
-   "bull": 0,
+   "bull": 1,
    "bear": 0,
-   "engagement": 1
+   "engagement": 928
   },
   {
    "ticker": "ANNA",
@@ -115,43 +143,43 @@
    "bull": 1,
    "bear": 1,
    "engagement": 1
-  },
-  {
-   "ticker": "AUR",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 1,
-   "engagement": 1
-  },
-  {
-   "ticker": "GLSI",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 1,
-   "engagement": 1
-  },
-  {
-   "ticker": "ANT",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 1
-  },
-  {
-   "ticker": "GNE",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 7
   }
  ],
  "top_posts": [
   {
+   "title": "Fed Approves Rate Hike",
+   "score": 11138,
+   "num_comments": 1631,
+   "created_utc": 1796843086,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1ygy18c/"
+  },
+  {
+   "title": "OpenAI misses product revenue goals by 42%",
+   "score": 9671,
+   "num_comments": 1520,
+   "created_utc": 1797043738,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1yitfyx/"
+  },
+  {
+   "title": "GameStop exits its entire bitcoin position at nearly 20% below purchase price",
+   "score": 7434,
+   "num_comments": 569,
+   "created_utc": 1796841925,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1ygxk89/"
+  },
+  {
    "title": "Jensen Huang apologizes to Congress for affair, says Nvidia will overhaul chip sales",
-   "score": 5082,
-   "num_comments": 481,
+   "score": 5235,
+   "num_comments": 492,
    "created_utc": 1796929785,
    "url": "https://www.reddit.com/r/wallstreetbets/comments/1yhqtv7/"
+  },
+  {
+   "title": "WTF \ud83d\ude33",
+   "score": 3664,
+   "num_comments": 718,
+   "created_utc": 1796965541,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1yi3bh4/"
   },
   {
    "title": "Nvidia (NVDA) files 10-Q",
@@ -162,17 +190,10 @@
   },
   {
    "title": "Me go short",
-   "score": 3226,
-   "num_comments": 391,
+   "score": 3457,
+   "num_comments": 398,
    "created_utc": 1796967065,
    "url": "https://www.reddit.com/r/wallstreetbets/comments/1yi3rsi/"
-  },
-  {
-   "title": "WTF \ud83d\ude33",
-   "score": 3082,
-   "num_comments": 661,
-   "created_utc": 1796965541,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1yi3bh4/"
   },
   {
    "title": "Inflation Was 3.7% in November, Helped by Falling Gas Prices",
@@ -189,23 +210,23 @@
    "url": "https://www.reddit.com/r/wallstreetbets/comments/1yh5qvu/"
   },
   {
+   "title": "Everyone is blaming the Fed for Today\u2019s red candles, while completely ignoring the time bomb in Nvidia's delayed 10-Q",
+   "score": 2581,
+   "num_comments": 322,
+   "created_utc": 1796964729,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1yi32gc/"
+  },
+  {
    "title": "This semi cycle is over, get over it",
-   "score": 2377,
-   "num_comments": 1089,
+   "score": 2491,
+   "num_comments": 1126,
    "created_utc": 1796948195,
    "url": "https://www.reddit.com/r/wallstreetbets/comments/1yhxrpw/"
   },
   {
-   "title": "OpenAI misses product revenue goals by 42%",
-   "score": 2340,
-   "num_comments": 539,
-   "created_utc": 1797043738,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1yitfyx/"
-  },
-  {
    "title": "Nvidia stock tests a 13-year floor at a valuation not seen since 2008",
-   "score": 2231,
-   "num_comments": 555,
+   "score": 2238,
+   "num_comments": 556,
    "created_utc": 1797010930,
    "url": "https://www.reddit.com/r/wallstreetbets/comments/1yihjno/"
   },
@@ -217,39 +238,18 @@
    "url": "https://www.reddit.com/r/wallstreetbets/comments/1yhmqv2/"
   },
   {
-   "title": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
-   "score": 1923,
-   "num_comments": 502,
-   "created_utc": 1796912140,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1yhjqj4/"
+   "title": "The bulls are desperate",
+   "score": 2091,
+   "num_comments": 300,
+   "created_utc": 1797068405,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1yj06re/"
   },
   {
-   "title": "S&P 500 valuation just dropped below 10-Year Average..",
-   "score": 1579,
-   "num_comments": 314,
-   "created_utc": 1797021967,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1yilz93/"
-  },
-  {
-   "title": "Exclusive-DeepSeek weighs $250 billion IPO valuation, filing by early February, people say",
-   "score": 1381,
-   "num_comments": 182,
-   "created_utc": 1796896036,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1yheyig/"
-  },
-  {
-   "title": "Which one of you degenerates is having a boat fire sale?",
-   "score": 1328,
-   "num_comments": 111,
-   "created_utc": 1796967822,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1yi3zik/"
-  },
-  {
-   "title": "Harley-Davidson's electric motorcycle unit LiveWire files for bankruptcy",
-   "score": 1306,
-   "num_comments": 255,
-   "created_utc": 1796907495,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1yhi3uu/"
+   "title": "A company like Whirlpool (WHR) trading at 2009 levels means what exactly?",
+   "score": 2008,
+   "num_comments": 987,
+   "created_utc": 1796931335,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1yhrg5p/"
   }
  ]
 }

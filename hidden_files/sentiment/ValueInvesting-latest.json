@@ -1,36 +1,36 @@
 {
  "subreddit": "ValueInvesting",
- "generated_at": "2026-12-12T06:01:15.460570+00:00",
+ "generated_at": "2026-12-13T04:43:56.643055+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-11-26T17:35:28+00:00",
+ "window_start": "2026-11-27T19:16:09+00:00",
  "top_tickers": [
   {
    "ticker": "NVDA",
-   "mentions": 7,
+   "mentions": 6,
    "bull": 3,
    "bear": 2,
-   "engagement": 699
+   "engagement": 673
   },
   {
    "ticker": "TSLA",
    "mentions": 4,
    "bull": 0,
    "bear": 1,
-   "engagement": 11
+   "engagement": 12
   },
   {
    "ticker": "AVGO",
    "mentions": 4,
    "bull": 2,
    "bear": 0,
-   "engagement": 47
+   "engagement": 54
   },
   {
    "ticker": "RDDT",
-   "mentions": 4,
-   "bull": 4,
+   "mentions": 3,
+   "bull": 3,
    "bear": 2,
-   "engagement": 364
+   "engagement": 283
   },
   {
    "ticker": "BLZE",
@@ -38,6 +38,13 @@
    "bull": 0,
    "bear": 0,
    "engagement": 35
+  },
+  {
+   "ticker": "META",
+   "mentions": 2,
+   "bull": 1,
+   "bear": 0,
+   "engagement": 2
   },
   {
    "ticker": "AMD",
@@ -65,7 +72,7 @@
    "mentions": 2,
    "bull": 1,
    "bear": 1,
-   "engagement": 108
+   "engagement": 119
   },
   {
    "ticker": "CRWD",
@@ -75,25 +82,39 @@
    "engagement": 29
   },
   {
+   "ticker": "OPY",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 15
+  },
+  {
+   "ticker": "BRBR",
+   "mentions": 1,
+   "bull": 1,
+   "bear": 0,
+   "engagement": 2
+  },
+  {
    "ticker": "GOOG",
    "mentions": 1,
    "bull": 1,
    "bear": 0,
-   "engagement": 28
+   "engagement": 35
   },
   {
    "ticker": "SMCI",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
-   "engagement": 17
+   "engagement": 23
   },
   {
    "ticker": "NXH",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
-   "engagement": 4
+   "engagement": 5
   },
   {
    "ticker": "REX",
@@ -110,13 +131,6 @@
    "engagement": 9
   },
   {
-   "ticker": "META",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 1
-  },
-  {
    "ticker": "CI",
    "mentions": 1,
    "bull": 1,
@@ -124,21 +138,7 @@
    "engagement": 17
   },
   {
-   "ticker": "MAAS",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 1
-  },
-  {
-   "ticker": "ENVX",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 1
-  },
-  {
-   "ticker": "IREN",
+   "ticker": "APLD",
    "mentions": 1,
    "bull": 1,
    "bear": 0,
@@ -182,6 +182,13 @@
    "url": "https://www.reddit.com/r/ValueInvesting/comments/1yg55zy/"
   },
   {
+   "title": "Bitcoin dives 47% last 30 days. Mr. Buffett was right.",
+   "score": 365,
+   "num_comments": 455,
+   "created_utc": 1796476771,
+   "url": "https://www.reddit.com/r/ValueInvesting/comments/1ydhmhl/"
+  },
+  {
    "title": "23hr stock market trading is a bad thing for retail investors",
    "score": 341,
    "num_comments": 142,
@@ -194,13 +201,6 @@
    "num_comments": 188,
    "created_utc": 1796333714,
    "url": "https://www.reddit.com/r/ValueInvesting/comments/1yc658p/"
-  },
-  {
-   "title": "Bitcoin dives 47% last 30 days. Mr. Buffett was right.",
-   "score": 300,
-   "num_comments": 435,
-   "created_utc": 1796476771,
-   "url": "https://www.reddit.com/r/ValueInvesting/comments/1ydhmhl/"
   },
   {
    "title": "Anthropic and OpenAI are going to end up as the Rogers, Bell, and Telus of AI",
@@ -217,6 +217,13 @@
    "url": "https://www.reddit.com/r/ValueInvesting/comments/1yb01ge/"
   },
   {
+   "title": "GOOG PE IS NOT 14!!!",
+   "score": 258,
+   "num_comments": 106,
+   "created_utc": 1796494208,
+   "url": "https://www.reddit.com/r/ValueInvesting/comments/1ydo725/"
+  },
+  {
    "title": "Warren Buffett, legendary investor and the 'Oracle of Omaha,' dies at 96",
    "score": 233,
    "num_comments": 35,
@@ -224,11 +231,18 @@
    "url": "https://www.reddit.com/r/ValueInvesting/comments/1yaia9k/"
   },
   {
-   "title": "GOOG PE IS NOT 14!!!",
-   "score": 214,
-   "num_comments": 106,
-   "created_utc": 1796494208,
-   "url": "https://www.reddit.com/r/ValueInvesting/comments/1ydo725/"
+   "title": "GOOG is very undervalued even in the bad case scenarios",
+   "score": 209,
+   "num_comments": 179,
+   "created_utc": 1796997507,
+   "url": "https://www.reddit.com/r/ValueInvesting/comments/1yic4k3/"
+  },
+  {
+   "title": "After the YTD -10.65% blood bath, is GOOG considered a value play?",
+   "score": 194,
+   "num_comments": 217,
+   "created_utc": 1796462424,
+   "url": "https://www.reddit.com/r/ValueInvesting/comments/1yddo10/"
   },
   {
    "title": "What Buffett Actually Did That You Can Copy",
@@ -236,20 +250,6 @@
    "num_comments": 36,
    "created_utc": 1796319436,
    "url": "https://www.reddit.com/r/ValueInvesting/comments/1yc054i/"
-  },
-  {
-   "title": "GOOG is very undervalued even in the bad case scenarios",
-   "score": 155,
-   "num_comments": 158,
-   "created_utc": 1796997507,
-   "url": "https://www.reddit.com/r/ValueInvesting/comments/1yic4k3/"
-  },
-  {
-   "title": "After the YTD -10.65% blood bath, is GOOG considered a value play?",
-   "score": 147,
-   "num_comments": 184,
-   "created_utc": 1796462424,
-   "url": "https://www.reddit.com/r/ValueInvesting/comments/1yddo10/"
   }
  ]
 }
