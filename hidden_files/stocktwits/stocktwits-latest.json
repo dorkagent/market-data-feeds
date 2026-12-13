@@ -1,10 +1,10 @@
 {
-  "as_of_utc": "2026-12-12T11:33:22+00:00",
+  "as_of_utc": "2026-12-13T03:21:23+00:00",
   "feed": "stocktwits_symbol_stream",
   "tickers": {
     "SPY": {
       "ticker": "SPY",
-      "as_of_utc": "2026-12-12T11:33:22+00:00",
+      "as_of_utc": "2026-12-13T03:21:23+00:00",
       "n_messages": 30,
       "n_bullish": 5,
       "n_bearish": 3,
@@ -16,61 +16,54 @@
     },
     "QQQ": {
       "ticker": "QQQ",
-      "as_of_utc": "2026-12-12T11:33:22+00:00",
+      "as_of_utc": "2026-12-13T03:21:23+00:00",
       "n_messages": 30,
-      "n_bullish": 7,
+      "n_bullish": 6,
       "n_bearish": 2,
-      "n_tagged": 9,
-      "bull_pct": 0.778,
-      "bear_pct": 0.222,
+      "n_tagged": 8,
+      "bull_pct": 0.75,
+      "bear_pct": 0.25,
       "low_sample": false,
       "flags": []
     },
     "NVDA": {
       "ticker": "NVDA",
-      "as_of_utc": "2026-12-12T11:33:22+00:00",
+      "as_of_utc": "2026-12-13T03:21:23+00:00",
       "n_messages": 30,
-      "n_bullish": 4,
-      "n_bearish": 6,
-      "n_tagged": 10,
-      "bull_pct": 0.4,
-      "bear_pct": 0.6,
+      "n_bullish": 11,
+      "n_bearish": 3,
+      "n_tagged": 14,
+      "bull_pct": 0.786,
+      "bear_pct": 0.214,
       "low_sample": false,
-      "flags": [
-        "sudden_bearish_flip"
-      ]
+      "flags": []
     },
     "AAPL": {
       "ticker": "AAPL",
-      "as_of_utc": "2026-12-12T11:33:22+00:00",
+      "as_of_utc": "2026-12-13T03:21:23+00:00",
       "n_messages": 30,
-      "n_bullish": 7,
+      "n_bullish": 10,
       "n_bearish": 3,
-      "n_tagged": 10,
-      "bull_pct": 0.7,
-      "bear_pct": 0.3,
+      "n_tagged": 13,
+      "bull_pct": 0.769,
+      "bear_pct": 0.231,
       "low_sample": false,
       "flags": []
     },
     "MSFT": {
       "ticker": "MSFT",
-      "as_of_utc": "2026-12-12T11:33:22+00:00",
+      "as_of_utc": "2026-12-13T03:21:23+00:00",
       "n_messages": 30,
-      "n_bullish": 5,
-      "n_bearish": 5,
-      "n_tagged": 10,
-      "bull_pct": 0.5,
-      "bear_pct": 0.5,
+      "n_bullish": 8,
+      "n_bearish": 6,
+      "n_tagged": 14,
+      "bull_pct": 0.571,
+      "bear_pct": 0.429,
       "low_sample": false,
-      "flags": [
-        "sudden_bearish_flip"
-      ]
+      "flags": []
     }
   },
-  "flags": [
-    "NVDA: SUDDEN BEARISH FLIP (bearish share 6% -> 60% since 2026-12-11T21:31:27+00:00) - review any holding.",
-    "MSFT: SUDDEN BEARISH FLIP (bearish share 17% -> 50% since 2026-12-11T21:31:27+00:00) - review any holding."
-  ],
+  "flags": [],
   "failures": [],
   "role": "Context layer - informs, never triggers trades alone."
 }
