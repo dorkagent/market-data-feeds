@@ -1,8 +1,8 @@
 {
  "subreddit": "ValueInvesting",
- "generated_at": "2026-12-13T04:43:56.643055+00:00",
+ "generated_at": "2026-12-14T03:54:03.879821+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-11-27T19:16:09+00:00",
+ "window_start": "2026-11-29T00:51:58+00:00",
  "top_tickers": [
   {
    "ticker": "NVDA",
@@ -33,18 +33,11 @@
    "engagement": 283
   },
   {
-   "ticker": "BLZE",
-   "mentions": 3,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 35
-  },
-  {
    "ticker": "META",
    "mentions": 2,
    "bull": 1,
    "bear": 0,
-   "engagement": 2
+   "engagement": 10
   },
   {
    "ticker": "AMD",
@@ -72,7 +65,7 @@
    "mentions": 2,
    "bull": 1,
    "bear": 1,
-   "engagement": 119
+   "engagement": 122
   },
   {
    "ticker": "CRWD",
@@ -82,18 +75,25 @@
    "engagement": 29
   },
   {
+   "ticker": "MET",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 1,
+   "engagement": 4
+  },
+  {
    "ticker": "OPY",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
-   "engagement": 15
+   "engagement": 22
   },
   {
    "ticker": "BRBR",
    "mentions": 1,
    "bull": 1,
    "bear": 0,
-   "engagement": 2
+   "engagement": 12
   },
   {
    "ticker": "GOOG",
@@ -138,7 +138,7 @@
    "engagement": 17
   },
   {
-   "ticker": "APLD",
+   "ticker": "IREN",
    "mentions": 1,
    "bull": 1,
    "bear": 0,
@@ -166,13 +166,6 @@
    "num_comments": 179,
    "created_utc": 1796168335,
    "url": "https://www.reddit.com/r/ValueInvesting/comments/1yaivhv/"
-  },
-  {
-   "title": "How you can you explain Walmart PE ratio 50 while Google PE 14?",
-   "score": 524,
-   "num_comments": 553,
-   "created_utc": 1795826022,
-   "url": "https://www.reddit.com/r/ValueInvesting/comments/1y78lfa/"
   },
   {
    "title": "Warren Buffett said the most important financial decision you can make has nothing to do with the stock market",
@@ -250,6 +243,13 @@
    "num_comments": 36,
    "created_utc": 1796319436,
    "url": "https://www.reddit.com/r/ValueInvesting/comments/1yc054i/"
+  },
+  {
+   "title": "Deep dive into Nvidia's circular financing numbers.",
+   "score": 138,
+   "num_comments": 63,
+   "created_utc": 1796095403,
+   "url": "https://www.reddit.com/r/ValueInvesting/comments/1y9shiv/"
   }
  ]
 }

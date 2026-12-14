@@ -1,15 +1,22 @@
 {
  "subreddit": "investing",
- "generated_at": "2026-12-13T04:42:14.979495+00:00",
- "posts_analyzed": 400,
- "window_start": "2026-11-28T11:38:33+00:00",
+ "generated_at": "2026-12-14T03:52:55.256585+00:00",
+ "posts_analyzed": 500,
+ "window_start": "2026-11-25T14:04:54+00:00",
  "top_tickers": [
   {
    "ticker": "NVDA",
-   "mentions": 5,
+   "mentions": 6,
    "bull": 2,
    "bear": 0,
-   "engagement": 45
+   "engagement": 48
+  },
+  {
+   "ticker": "AMD",
+   "mentions": 3,
+   "bull": 0,
+   "bear": 1,
+   "engagement": 56
   },
   {
    "ticker": "BTC",
@@ -26,18 +33,11 @@
    "engagement": 76
   },
   {
-   "ticker": "AMD",
-   "mentions": 2,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 39
-  },
-  {
    "ticker": "NFLX",
    "mentions": 2,
    "bull": 0,
    "bear": 0,
-   "engagement": 15
+   "engagement": 16
   },
   {
    "ticker": "QQQ",
@@ -54,46 +54,46 @@
    "engagement": 15
   },
   {
-   "ticker": "SPYI",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 1,
-   "engagement": 23
-  },
-  {
    "ticker": "MAIN",
    "mentions": 1,
    "bull": 0,
    "bear": 1,
-   "engagement": 23
-  },
-  {
-   "ticker": "ET",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 1,
-   "engagement": 23
+   "engagement": 39
   },
   {
    "ticker": "QQQI",
    "mentions": 1,
    "bull": 0,
    "bear": 1,
-   "engagement": 23
+   "engagement": 39
   },
   {
-   "ticker": "SGOV",
+   "ticker": "SPYI",
    "mentions": 1,
    "bull": 0,
    "bear": 1,
-   "engagement": 23
+   "engagement": 39
+  },
+  {
+   "ticker": "ET",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 1,
+   "engagement": 39
   },
   {
    "ticker": "NRIM",
    "mentions": 1,
    "bull": 0,
    "bear": 1,
-   "engagement": 23
+   "engagement": 39
+  },
+  {
+   "ticker": "SGOV",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 1,
+   "engagement": 39
   },
   {
    "ticker": "BYND",
@@ -104,6 +104,20 @@
   },
   {
    "ticker": "CAH",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 1
+  },
+  {
+   "ticker": "DINO",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 1
+  },
+  {
+   "ticker": "WDC",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
@@ -124,25 +138,11 @@
    "engagement": 1
   },
   {
-   "ticker": "WDC",
+   "ticker": "ALGN",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
-   "engagement": 1
-  },
-  {
-   "ticker": "DINO",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 1
-  },
-  {
-   "ticker": "PLTR",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 13
+   "engagement": 14
   }
  ],
  "top_posts": [
@@ -159,6 +159,13 @@
    "num_comments": 94,
    "created_utc": 1796181217,
    "url": "https://www.reddit.com/r/investing/comments/1yanl80/"
+  },
+  {
+   "title": "Not good for Jensen Huang and Nvidia",
+   "score": 662,
+   "num_comments": 205,
+   "created_utc": 1795794210,
+   "url": "https://www.reddit.com/r/investing/comments/1y6wcfg/"
   },
   {
    "title": "Why would anyone build their portfolio in single family homes?",
@@ -189,6 +196,13 @@
    "url": "https://www.reddit.com/r/investing/comments/1ygy4dh/"
   },
   {
+   "title": "Anthropic gifts kids stock in Trump account",
+   "score": 395,
+   "num_comments": 592,
+   "created_utc": 1797011771,
+   "url": "https://www.reddit.com/r/investing/comments/1yihw1a/"
+  },
+  {
    "title": "Tesla and SpaceX called off the merger over valuation. Interesting how lopsided the reaction was",
    "score": 356,
    "num_comments": 135,
@@ -203,6 +217,13 @@
    "url": "https://www.reddit.com/r/investing/comments/1yfy07h/"
   },
   {
+   "title": "Does anyone really lives from the 4% rule?",
+   "score": 316,
+   "num_comments": 228,
+   "created_utc": 1795806539,
+   "url": "https://www.reddit.com/r/investing/comments/1y71cne/"
+  },
+  {
    "title": "If AI breaks encryption will buying physical assets help?",
    "score": 297,
    "num_comments": 399,
@@ -212,13 +233,13 @@
   {
    "title": "For the first time, Sunday night is opening night for Nasdaq and NYSE Arca\u2019s new 23-hour trading week. Here\u2019s what changes tonight",
    "score": 294,
-   "num_comments": 69,
+   "num_comments": 68,
    "created_utc": 1796600123,
    "url": "https://www.reddit.com/r/investing/comments/1yeo1zm/"
   },
   {
    "title": "Fed\u2019s Waller Says He Read Trump\u2019s Email and Then Deleted It",
-   "score": 261,
+   "score": 268,
    "num_comments": 33,
    "created_utc": 1797047714,
    "url": "https://www.reddit.com/r/investing/comments/1yiun90/"
@@ -229,27 +250,6 @@
    "num_comments": 245,
    "created_utc": 1796168302,
    "url": "https://www.reddit.com/r/investing/comments/1yaiv21/"
-  },
-  {
-   "title": "If Spacex acquires Tesla, does it automatically get into S&p500?",
-   "score": 224,
-   "num_comments": 58,
-   "created_utc": 1795997799,
-   "url": "https://www.reddit.com/r/investing/comments/1y8tqm4/"
-  },
-  {
-   "title": "Is anyone buying NVIDIA or is the general consensus still to hold?",
-   "score": 220,
-   "num_comments": 558,
-   "created_utc": 1796669145,
-   "url": "https://www.reddit.com/r/investing/comments/1yfb3jv/"
-  },
-  {
-   "title": "Hard to trust this bounce with yields near 5% and almost no AI profit proof",
-   "score": 171,
-   "num_comments": 180,
-   "created_utc": 1796133430,
-   "url": "https://www.reddit.com/r/investing/comments/1ya3xs0/"
   }
  ]
 }

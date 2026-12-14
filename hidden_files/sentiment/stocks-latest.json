@@ -1,36 +1,29 @@
 {
  "subreddit": "stocks",
- "generated_at": "2026-12-13T04:42:51.442247+00:00",
+ "generated_at": "2026-12-14T03:53:18.104745+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-12-01T23:07:41+00:00",
+ "window_start": "2026-12-02T07:54:24+00:00",
  "top_tickers": [
   {
    "ticker": "NVDA",
-   "mentions": 20,
+   "mentions": 22,
    "bull": 10,
-   "bear": 3,
-   "engagement": 1316
+   "bear": 4,
+   "engagement": 1318
   },
   {
    "ticker": "SPY",
-   "mentions": 4,
+   "mentions": 5,
    "bull": 1,
    "bear": 1,
-   "engagement": 82
+   "engagement": 83
   },
   {
    "ticker": "ORCL",
-   "mentions": 3,
+   "mentions": 4,
    "bull": 0,
    "bear": 1,
-   "engagement": 66
-  },
-  {
-   "ticker": "PLTR",
-   "mentions": 3,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 3
+   "engagement": 67
   },
   {
    "ticker": "SMCI",
@@ -47,11 +40,18 @@
    "engagement": 71
   },
   {
+   "ticker": "PLTR",
+   "mentions": 2,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 3
+  },
+  {
    "ticker": "TSLA",
    "mentions": 2,
    "bull": 0,
    "bear": 1,
-   "engagement": 53
+   "engagement": 54
   },
   {
    "ticker": "AMD",
@@ -68,11 +68,11 @@
    "engagement": 335
   },
   {
-   "ticker": "MU",
-   "mentions": 2,
-   "bull": 1,
-   "bear": 1,
-   "engagement": 44
+   "ticker": "RDDT",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 2
   },
   {
    "ticker": "QQQ",
@@ -176,8 +176,8 @@
   },
   {
    "title": "Breaking: Attorney General Blanche says DOJ has no evidence Nvidia or Jensen Huang committed crimes",
-   "score": 1247,
-   "num_comments": 374,
+   "score": 1284,
+   "num_comments": 377,
    "created_utc": 1796572675,
    "url": "https://www.reddit.com/r/stocks/comments/1yedcdl/"
   },
@@ -203,11 +203,11 @@
    "url": "https://www.reddit.com/r/stocks/comments/1ygy0nd/"
   },
   {
-   "title": "Berkshire Hathaway Announces the Passing of Warren E. Buffett, its Chairman Emeritus",
-   "score": 908,
-   "num_comments": 79,
-   "created_utc": 1796167172,
-   "url": "https://www.reddit.com/r/stocks/comments/1yaif9k/"
+   "title": "OpenAI reportedly sees major revenue slowdown",
+   "score": 900,
+   "num_comments": 329,
+   "created_utc": 1797131678,
+   "url": "https://www.reddit.com/r/stocks/comments/1yjkxm6/"
   },
   {
    "title": "Nvidia CEO Huang told House lawmakers he met up with Alice Huang during his May 2026 trip to Beijing with President Trump",
@@ -239,8 +239,8 @@
   },
   {
    "title": "Breaking: Texas grid operator ERCOT has approved 344 data center projects totaling roughly 180 GW of load with 95% passed rate",
-   "score": 571,
-   "num_comments": 61,
+   "score": 639,
+   "num_comments": 68,
    "created_utc": 1797013638,
    "url": "https://www.reddit.com/r/stocks/comments/1yiio05/"
   },

@@ -1,8 +1,8 @@
 {
  "subreddit": "options",
- "generated_at": "2026-12-13T04:44:27.152518+00:00",
+ "generated_at": "2026-12-14T03:55:07.078261+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-11-03T18:50:24+00:00",
+ "window_start": "2026-11-04T02:36:41+00:00",
  "top_tickers": [
   {
    "ticker": "SPY",
@@ -48,10 +48,10 @@
   },
   {
    "ticker": "ORCL",
-   "mentions": 2,
-   "bull": 1,
-   "bear": 2,
-   "engagement": 10
+   "mentions": 3,
+   "bull": 2,
+   "bear": 3,
+   "engagement": 16
   },
   {
    "ticker": "MSTR",
@@ -89,13 +89,6 @@
    "engagement": 238
   },
   {
-   "ticker": "MDB",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 2
-  },
-  {
    "ticker": "SNOW",
    "mentions": 1,
    "bull": 0,
@@ -103,7 +96,7 @@
    "engagement": 2
   },
   {
-   "ticker": "CRM",
+   "ticker": "MDB",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
@@ -111,6 +104,13 @@
   },
   {
    "ticker": "OKTA",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 2
+  },
+  {
+   "ticker": "CRM",
    "mentions": 1,
    "bull": 0,
    "bear": 0,

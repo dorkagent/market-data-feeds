@@ -1,8 +1,8 @@
 {
  "subreddit": "thetagang",
- "generated_at": "2026-12-13T04:44:16.945468+00:00",
+ "generated_at": "2026-12-14T03:54:30.580236+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-10-01T21:29:37+00:00",
+ "window_start": "2026-10-01T21:35:50+00:00",
  "top_tickers": [
   {
    "ticker": "USD",
@@ -61,14 +61,14 @@
    "engagement": 2
   },
   {
-   "ticker": "SNOW",
+   "ticker": "AMC",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
    "engagement": 2
   },
   {
-   "ticker": "AMC",
+   "ticker": "SNOW",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
