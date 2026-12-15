@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08T03:39:28.515625+00:00",
+  "fetched_at": "2026-12-15T11:32:49.944833+00:00",
   "feed": "polymarket-events",
   "events": {
     "fomc_next": {
@@ -82,116 +82,105 @@
       "event_id": "770450",
       "title": "Fed Decision in December?",
       "end_date": "2026-12-10T04:59:00Z",
-      "volume24h": 8924381.224645,
-      "volume": 121884843.712184,
+      "volume24h": 0.0,
+      "volume": 190948872.97127202,
       "n_markets": 5,
       "markets": [
         {
-          "question": "Will there be no change in Fed interest rates after the December 2026 meeting?",
-          "yes_price": 0.0145,
-          "no_price": 0.9855,
-          "last_trade": 0.015,
-          "volume24h": 2201874.412149,
-          "volume": 31791293.583796002,
-          "liquidity": 874911.77427,
+          "question": "Will the Fed decrease interest rates by 50+ bps after the December 2026 meeting?",
+          "yes_price": 0.0,
+          "no_price": 1.0,
+          "last_trade": 0.001,
+          "volume24h": 0.0,
+          "volume": 29688466.832249,
+          "liquidity": 0.0,
           "end_date": "2026-12-09T23:59:00Z",
-          "closed": false
+          "closed": true
         },
         {
           "question": "Will the Fed decrease interest rates by 25 bps after the December 2026 meeting?",
-          "yes_price": 0.0015,
-          "no_price": 0.9985,
-          "last_trade": 0.002,
-          "volume24h": 1960101.3291949995,
-          "volume": 25280811.998125,
-          "liquidity": 384790.20847,
+          "yes_price": 0.0,
+          "no_price": 1.0,
+          "last_trade": 0.001,
+          "volume24h": 0.0,
+          "volume": 43307430.163262,
+          "liquidity": 0.0,
           "end_date": "2026-12-09T23:59:00Z",
-          "closed": false
+          "closed": true
+        },
+        {
+          "question": "Will there be no change in Fed interest rates after the December 2026 meeting?",
+          "yes_price": 0.0,
+          "no_price": 1.0,
+          "last_trade": 0.033,
+          "volume24h": 0.0,
+          "volume": 48185238.68785401,
+          "liquidity": 0.0,
+          "end_date": "2026-12-09T23:59:00Z",
+          "closed": true
         },
         {
           "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?",
-          "yes_price": 0.9765,
-          "no_price": 0.0235,
-          "last_trade": 0.977,
-          "volume24h": 1883410.8771500003,
-          "volume": 25090082.376339,
-          "liquidity": 1367542.06473,
+          "yes_price": 1.0,
+          "no_price": 0.0,
+          "last_trade": 0.99,
+          "volume24h": 0.0,
+          "volume": 36035565.46673801,
+          "liquidity": 0.0,
           "end_date": "2026-12-09T23:59:00Z",
-          "closed": false
+          "closed": true
         },
         {
           "question": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?",
-          "yes_price": 0.0085,
-          "no_price": 0.9915,
-          "last_trade": 0.009,
-          "volume24h": 1533462.045081,
-          "volume": 21957051.021316003,
-          "liquidity": 1487740.44051,
-          "end_date": "2026-12-09T23:59:00Z",
-          "closed": false
-        },
-        {
-          "question": "Will the Fed decrease interest rates by 50+ bps after the December 2026 meeting?",
-          "yes_price": 0.0005,
-          "no_price": 0.9995,
+          "yes_price": 0.0,
+          "no_price": 1.0,
           "last_trade": 0.001,
-          "volume24h": 1369737.581,
-          "volume": 17772182.160581,
-          "liquidity": 1156249.08755,
+          "volume24h": 0.0,
+          "volume": 33732171.821169004,
+          "liquidity": 0.0,
           "end_date": "2026-12-09T23:59:00Z",
-          "closed": false
+          "closed": true
         }
       ],
       "headline": {
-        "question": "Will there be no change in Fed interest rates after the December 2026 meeting?",
-        "yes_price": 0.0145,
-        "no_price": 0.9855,
-        "last_trade": 0.015,
-        "volume24h": 2201874.412149,
-        "volume": 31791293.583796002,
-        "liquidity": 874911.77427,
+        "question": "Will the Fed decrease interest rates by 50+ bps after the December 2026 meeting?",
+        "yes_price": 0.0,
+        "no_price": 1.0,
+        "last_trade": 0.001,
+        "volume24h": 0.0,
+        "volume": 29688466.832249,
+        "liquidity": 0.0,
         "end_date": "2026-12-09T23:59:00Z",
-        "closed": false
+        "closed": true
       }
     },
     "rate_hikes_2026": {
       "event_id": "626860",
       "title": "How many Fed rate hikes in 2026?",
       "end_date": "2027-01-01T04:59:00Z",
-      "volume24h": 8525.864641,
-      "volume": 2150873.809918,
+      "volume24h": 2152.656066,
+      "volume": 2239137.5090030003,
       "n_markets": 6,
       "markets": [
         {
           "question": "Will 2 Fed rate hikes happen in 2026?",
-          "yes_price": 0.974,
-          "no_price": 0.026,
-          "last_trade": 0.971,
-          "volume24h": 1390.592858,
-          "volume": 362512.22619,
-          "liquidity": 48635.53935,
-          "end_date": "2026-12-31T23:59:00Z",
-          "closed": false
-        },
-        {
-          "question": "Will 1 Fed rate hike happen in 2026?",
-          "yes_price": 0.0175,
-          "no_price": 0.9825,
-          "last_trade": 0.027,
-          "volume24h": 6290.301783,
-          "volume": 1194815.0694539999,
-          "liquidity": 57924.7343,
+          "yes_price": 0.996,
+          "no_price": 0.004,
+          "last_trade": 0.997,
+          "volume24h": 2134.072066,
+          "volume": 387069.879291,
+          "liquidity": 37879.500424,
           "end_date": "2026-12-31T23:59:00Z",
           "closed": false
         },
         {
           "question": "Will 3 Fed rate hikes happen in 2026?",
-          "yes_price": 0.01,
-          "no_price": 0.99,
-          "last_trade": 0.009,
-          "volume24h": 844.97,
-          "volume": 257146.926669,
-          "liquidity": 45778.76255,
+          "yes_price": 0.0015,
+          "no_price": 0.9985,
+          "last_trade": 0.001,
+          "volume24h": 18.584,
+          "volume": 267570.9961,
+          "liquidity": 58025.439313,
           "end_date": "2026-12-31T23:59:00Z",
           "closed": false
         },
@@ -199,10 +188,10 @@
           "question": "Will 4 Fed rate hikes happen in 2026?",
           "yes_price": 0.0005,
           "no_price": 0.9995,
-          "last_trade": 0.002,
+          "last_trade": 0.001,
           "volume24h": 0.0,
-          "volume": 104181.44647800003,
-          "liquidity": 45483.53384,
+          "volume": 104321.446478,
+          "liquidity": 55347.55729,
           "end_date": "2026-12-31T23:59:00Z",
           "closed": false
         },
@@ -212,8 +201,8 @@
           "no_price": 0.9995,
           "last_trade": 0.001,
           "volume24h": 0.0,
-          "volume": 91798.534993,
-          "liquidity": 36620.39398,
+          "volume": 91938.53499299998,
+          "liquidity": 48152.22744,
           "end_date": "2026-12-31T23:59:00Z",
           "closed": false
         },
@@ -227,16 +216,27 @@
           "liquidity": 0.0,
           "end_date": "2026-12-31T23:59:00Z",
           "closed": true
+        },
+        {
+          "question": "Will 1 Fed rate hike happen in 2026?",
+          "yes_price": 0.0,
+          "no_price": 1.0,
+          "last_trade": 0.001,
+          "volume24h": 0.0,
+          "volume": 1247817.0460070001,
+          "liquidity": 0.0,
+          "end_date": "2026-12-31T23:59:00Z",
+          "closed": true
         }
       ],
       "headline": {
         "question": "Will 2 Fed rate hikes happen in 2026?",
-        "yes_price": 0.974,
-        "no_price": 0.026,
-        "last_trade": 0.971,
-        "volume24h": 1390.592858,
-        "volume": 362512.22619,
-        "liquidity": 48635.53935,
+        "yes_price": 0.996,
+        "no_price": 0.004,
+        "last_trade": 0.997,
+        "volume24h": 2134.072066,
+        "volume": 387069.879291,
+        "liquidity": 37879.500424,
         "end_date": "2026-12-31T23:59:00Z",
         "closed": false
       }
@@ -245,44 +245,107 @@
       "event_id": "48802",
       "title": "US recession by end of 2026?",
       "end_date": "2026-12-31T00:00:00Z",
-      "volume24h": 1872.26,
-      "volume": 2617925.023038001,
+      "volume24h": 3569.87,
+      "volume": 2647297.731749,
       "n_markets": 1,
       "markets": [
         {
           "question": "US recession by end of 2026?",
-          "yes_price": 0.0195,
-          "no_price": 0.9805,
-          "last_trade": 0.019,
-          "volume24h": 1866.2599999999998,
-          "volume": 2617925.023038001,
-          "liquidity": 66335.13734,
+          "yes_price": 0.0115,
+          "no_price": 0.9885,
+          "last_trade": 0.01,
+          "volume24h": 3569.87,
+          "volume": 2647297.731749,
+          "liquidity": 142342.51855,
           "end_date": "2027-01-31T00:00:00Z",
           "closed": false
         }
       ],
       "headline": {
         "question": "US recession by end of 2026?",
-        "yes_price": 0.0195,
-        "no_price": 0.9805,
-        "last_trade": 0.019,
-        "volume24h": 1866.2599999999998,
-        "volume": 2617925.023038001,
-        "liquidity": 66335.13734,
+        "yes_price": 0.0115,
+        "no_price": 0.9885,
+        "last_trade": 0.01,
+        "volume24h": 3569.87,
+        "volume": 2647297.731749,
+        "liquidity": 142342.51855,
         "end_date": "2027-01-31T00:00:00Z",
         "closed": false
       }
     },
     "jobs_next": {
-      "error": "event 1120075 unavailable (closed or missing)"
+      "event_id": "1546268",
+      "title": "November Unemployment Rate - Mexico",
+      "end_date": "2026-12-24T00:00:00Z",
+      "volume24h": 2480.708961,
+      "volume": 9009.719151,
+      "n_markets": 4,
+      "markets": [
+        {
+          "question": "Will Mexico\u2019s November unemployment rate be less than or equal to 2.8%?",
+          "yes_price": 0.44,
+          "no_price": 0.56,
+          "last_trade": 0.46,
+          "volume24h": 1688.749294,
+          "volume": 4572.853687,
+          "liquidity": 1719.2708,
+          "end_date": "2026-12-24T00:00:00Z",
+          "closed": false
+        },
+        {
+          "question": "Will Mexico\u2019s November unemployment rate be between 2.9% and 3.0%?",
+          "yes_price": 0.27,
+          "no_price": 0.73,
+          "last_trade": 0.35,
+          "volume24h": 502.744715,
+          "volume": 2121.70929,
+          "liquidity": 612.177,
+          "end_date": "2026-12-24T00:00:00Z",
+          "closed": false
+        },
+        {
+          "question": "Will Mexico\u2019s November unemployment rate be between 3.1% and 3.2%?",
+          "yes_price": 0.185,
+          "no_price": 0.815,
+          "last_trade": 0.19,
+          "volume24h": 180.574952,
+          "volume": 1664.835174,
+          "liquidity": 1045.09311904,
+          "end_date": "2026-12-24T00:00:00Z",
+          "closed": false
+        },
+        {
+          "question": "Will Mexico\u2019s November unemployment rate be greater than or equal to 3.3%?",
+          "yes_price": 0.0445,
+          "no_price": 0.9555,
+          "last_trade": 0.05,
+          "volume24h": 108.64,
+          "volume": 650.321,
+          "liquidity": 821.4422,
+          "end_date": "2026-12-24T00:00:00Z",
+          "closed": false
+        }
+      ],
+      "headline": {
+        "question": "Will Mexico\u2019s November unemployment rate be less than or equal to 2.8%?",
+        "yes_price": 0.44,
+        "no_price": 0.56,
+        "last_trade": 0.46,
+        "volume24h": 1688.749294,
+        "volume": 4572.853687,
+        "liquidity": 1719.2708,
+        "end_date": "2026-12-24T00:00:00Z",
+        "closed": false
+      }
     }
   },
   "flags": [],
   "note": "Context layer \u2014 informs, never triggers trades alone.",
   "probs": {
     "fomc_next": 0.0,
-    "fed_dec": 0.0145,
-    "rate_hikes_2026": 0.974,
-    "recession_2026": 0.0195
+    "fed_dec": 0.0,
+    "rate_hikes_2026": 0.996,
+    "recession_2026": 0.0115,
+    "jobs_next": 0.44
   }
 }
