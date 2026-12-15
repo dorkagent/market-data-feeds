@@ -1,8 +1,8 @@
 {
  "subreddit": "thetagang",
- "generated_at": "2026-12-14T03:54:30.580236+00:00",
+ "generated_at": "2026-12-15T10:11:54.001547+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-10-01T21:35:50+00:00",
+ "window_start": "2026-10-02T22:47:11+00:00",
  "top_tickers": [
   {
    "ticker": "USD",
@@ -61,6 +61,13 @@
    "engagement": 2
   },
   {
+   "ticker": "CRM",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 2
+  },
+  {
    "ticker": "AMC",
    "mentions": 1,
    "bull": 0,
@@ -69,13 +76,6 @@
   },
   {
    "ticker": "SNOW",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 2
-  },
-  {
-   "ticker": "CRM",
    "mentions": 1,
    "bull": 0,
    "bear": 0,

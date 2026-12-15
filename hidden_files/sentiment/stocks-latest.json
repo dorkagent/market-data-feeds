@@ -1,22 +1,22 @@
 {
  "subreddit": "stocks",
- "generated_at": "2026-12-14T03:53:18.104745+00:00",
+ "generated_at": "2026-12-15T10:10:47.482069+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-12-02T07:54:24+00:00",
+ "window_start": "2026-12-03T09:11:27+00:00",
  "top_tickers": [
   {
    "ticker": "NVDA",
-   "mentions": 22,
+   "mentions": 25,
    "bull": 10,
-   "bear": 4,
-   "engagement": 1318
+   "bear": 7,
+   "engagement": 1389
   },
   {
    "ticker": "SPY",
-   "mentions": 5,
-   "bull": 1,
-   "bear": 1,
-   "engagement": 83
+   "mentions": 6,
+   "bull": 2,
+   "bear": 2,
+   "engagement": 84
   },
   {
    "ticker": "ORCL",
@@ -26,11 +26,25 @@
    "engagement": 67
   },
   {
+   "ticker": "MSFT",
+   "mentions": 3,
+   "bull": 1,
+   "bear": 1,
+   "engagement": 94
+  },
+  {
    "ticker": "SMCI",
    "mentions": 3,
    "bull": 0,
    "bear": 0,
    "engagement": 4
+  },
+  {
+   "ticker": "NFLX",
+   "mentions": 2,
+   "bull": 1,
+   "bear": 1,
+   "engagement": 94
   },
   {
    "ticker": "META",
@@ -61,13 +75,6 @@
    "engagement": 71
   },
   {
-   "ticker": "CELH",
-   "mentions": 2,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 335
-  },
-  {
    "ticker": "RDDT",
    "mentions": 1,
    "bull": 0,
@@ -89,14 +96,14 @@
    "engagement": 70
   },
   {
-   "ticker": "BTC",
+   "ticker": "MSTR",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
    "engagement": 61
   },
   {
-   "ticker": "MSTR",
+   "ticker": "BTC",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
@@ -136,23 +143,9 @@
    "bull": 0,
    "bear": 0,
    "engagement": 1
-  },
-  {
-   "ticker": "CRWV",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 64
   }
  ],
  "top_posts": [
-  {
-   "title": "Senator Bernie Sanders will declare AI a national emergency on the Senate floor. He'll call for an immediate pause on advanced AI",
-   "score": 5946,
-   "num_comments": 1319,
-   "created_utc": 1796223907,
-   "url": "https://www.reddit.com/r/stocks/comments/1yb0wt2/"
-  },
   {
    "title": "Yesterdays manipulation was absolutely disgusting to see as a trader of 6 years.",
    "score": 4517,
@@ -162,8 +155,8 @@
   },
   {
    "title": "Nvidia made a \"secret agreement\" in 2020 with the Chinese government that helped state-controlled companies circumvent U.S. export controls",
-   "score": 2843,
-   "num_comments": 290,
+   "score": 3113,
+   "num_comments": 308,
    "created_utc": 1796665779,
    "url": "https://www.reddit.com/r/stocks/comments/1yf9mn7/"
   },
@@ -196,6 +189,13 @@
    "url": "https://www.reddit.com/r/stocks/comments/1yc8nc1/"
   },
   {
+   "title": "OpenAI reportedly sees major revenue slowdown",
+   "score": 987,
+   "num_comments": 354,
+   "created_utc": 1797131678,
+   "url": "https://www.reddit.com/r/stocks/comments/1yjkxm6/"
+  },
+  {
    "title": "Fed approves rate hike, signals two more coming in 2027 despite Trump\u2019s protests",
    "score": 974,
    "num_comments": 281,
@@ -203,18 +203,18 @@
    "url": "https://www.reddit.com/r/stocks/comments/1ygy0nd/"
   },
   {
-   "title": "OpenAI reportedly sees major revenue slowdown",
-   "score": 900,
-   "num_comments": 329,
-   "created_utc": 1797131678,
-   "url": "https://www.reddit.com/r/stocks/comments/1yjkxm6/"
-  },
-  {
    "title": "Nvidia CEO Huang told House lawmakers he met up with Alice Huang during his May 2026 trip to Beijing with President Trump",
    "score": 867,
    "num_comments": 84,
    "created_utc": 1796496764,
    "url": "https://www.reddit.com/r/stocks/comments/1ydp6j3/"
+  },
+  {
+   "title": "Anthropic Is Now Valued at $2.31 Trillion while NVIDIA\u2019s Valuation is down to $3.07 Trillion.",
+   "score": 814,
+   "num_comments": 236,
+   "created_utc": 1797266373,
+   "url": "https://www.reddit.com/r/stocks/comments/1ykrh1j/"
   },
   {
    "title": "NVIDIA files 10-Q, Jensen reduced his annual salary to $1",
@@ -246,7 +246,7 @@
   },
   {
    "title": "Tesla and SpaceX call off merger",
-   "score": 552,
+   "score": 565,
    "num_comments": 161,
    "created_utc": 1796647615,
    "url": "https://www.reddit.com/r/stocks/comments/1yf2bgm/"

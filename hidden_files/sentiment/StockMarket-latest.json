@@ -1,8 +1,8 @@
 {
  "subreddit": "StockMarket",
- "generated_at": "2026-12-14T03:53:36.197353+00:00",
+ "generated_at": "2026-12-15T10:11:01.123027+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-11-18T13:28:31+00:00",
+ "window_start": "2026-11-18T23:36:23+00:00",
  "top_tickers": [
   {
    "ticker": "NVDA",
@@ -12,18 +12,11 @@
    "engagement": 3481
   },
   {
-   "ticker": "GOAI",
-   "mentions": 3,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 10
-  },
-  {
    "ticker": "SPY",
-   "mentions": 2,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 2
+   "mentions": 3,
+   "bull": 1,
+   "bear": 1,
+   "engagement": 11
   },
   {
    "ticker": "QQQ",
@@ -33,46 +26,46 @@
    "engagement": 1
   },
   {
-   "ticker": "MAIN",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 1,
-   "engagement": 32
-  },
-  {
-   "ticker": "QQQI",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 1,
-   "engagement": 32
-  },
-  {
-   "ticker": "SPYI",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 1,
-   "engagement": 32
-  },
-  {
    "ticker": "ET",
    "mentions": 1,
    "bull": 0,
    "bear": 1,
-   "engagement": 32
+   "engagement": 38
   },
   {
-   "ticker": "NRIM",
+   "ticker": "MAIN",
    "mentions": 1,
    "bull": 0,
    "bear": 1,
-   "engagement": 32
+   "engagement": 38
   },
   {
    "ticker": "SGOV",
    "mentions": 1,
    "bull": 0,
    "bear": 1,
-   "engagement": 32
+   "engagement": 38
+  },
+  {
+   "ticker": "QQQI",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 1,
+   "engagement": 38
+  },
+  {
+   "ticker": "SPYI",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 1,
+   "engagement": 38
+  },
+  {
+   "ticker": "NRIM",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 1,
+   "engagement": 38
   },
   {
    "ticker": "META",
@@ -80,13 +73,6 @@
    "bull": 1,
    "bear": 0,
    "engagement": 4
-  },
-  {
-   "ticker": "AMD",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 2
   },
   {
    "ticker": "AAPL",
@@ -97,6 +83,13 @@
   },
   {
    "ticker": "AVGO",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 2
+  },
+  {
+   "ticker": "AMD",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
@@ -129,6 +122,13 @@
    "bull": 0,
    "bear": 0,
    "engagement": 197
+  },
+  {
+   "ticker": "GOAI",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 8
   },
   {
    "ticker": "MRVL",
@@ -238,18 +238,18 @@
    "url": "https://www.reddit.com/r/StockMarket/comments/1ybzl0s/"
   },
   {
+   "title": "Scam Altman strikes again!",
+   "score": 2060,
+   "num_comments": 107,
+   "created_utc": 1796421323,
+   "url": "https://www.reddit.com/r/StockMarket/comments/1yd0ket/"
+  },
+  {
    "title": "Trump accounts traded NVIDIA stock 44 times this year, report says",
    "score": 1908,
    "num_comments": 82,
    "created_utc": 1795726734,
    "url": "https://www.reddit.com/r/StockMarket/comments/1y6bn7u/"
-  },
-  {
-   "title": "Scam Altman strikes again!",
-   "score": 1854,
-   "num_comments": 91,
-   "created_utc": 1796421323,
-   "url": "https://www.reddit.com/r/StockMarket/comments/1yd0ket/"
   }
  ]
 }

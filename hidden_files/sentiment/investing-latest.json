@@ -1,15 +1,15 @@
 {
  "subreddit": "investing",
- "generated_at": "2026-12-14T03:52:55.256585+00:00",
+ "generated_at": "2026-12-15T10:10:33.424488+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-11-25T14:04:54+00:00",
+ "window_start": "2026-11-26T07:45:44+00:00",
  "top_tickers": [
   {
    "ticker": "NVDA",
-   "mentions": 6,
+   "mentions": 5,
    "bull": 2,
    "bear": 0,
-   "engagement": 48
+   "engagement": 46
   },
   {
    "ticker": "AMD",
@@ -54,49 +54,56 @@
    "engagement": 15
   },
   {
-   "ticker": "MAIN",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 1,
-   "engagement": 39
-  },
-  {
-   "ticker": "QQQI",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 1,
-   "engagement": 39
-  },
-  {
-   "ticker": "SPYI",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 1,
-   "engagement": 39
-  },
-  {
    "ticker": "ET",
    "mentions": 1,
    "bull": 0,
    "bear": 1,
-   "engagement": 39
+   "engagement": 51
   },
   {
-   "ticker": "NRIM",
+   "ticker": "MAIN",
    "mentions": 1,
    "bull": 0,
    "bear": 1,
-   "engagement": 39
+   "engagement": 51
   },
   {
    "ticker": "SGOV",
    "mentions": 1,
    "bull": 0,
    "bear": 1,
-   "engagement": 39
+   "engagement": 51
+  },
+  {
+   "ticker": "QQQI",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 1,
+   "engagement": 51
+  },
+  {
+   "ticker": "SPYI",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 1,
+   "engagement": 51
+  },
+  {
+   "ticker": "NRIM",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 1,
+   "engagement": 51
   },
   {
    "ticker": "BYND",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 1
+  },
+  {
+   "ticker": "WDC",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
@@ -117,13 +124,6 @@
    "engagement": 1
   },
   {
-   "ticker": "WDC",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 1
-  },
-  {
    "ticker": "DRS",
    "mentions": 1,
    "bull": 0,
@@ -138,7 +138,7 @@
    "engagement": 1
   },
   {
-   "ticker": "ALGN",
+   "ticker": "DVN",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
@@ -155,8 +155,8 @@
   },
   {
    "title": "Thank you, Warren Buffett.",
-   "score": 763,
-   "num_comments": 94,
+   "score": 955,
+   "num_comments": 111,
    "created_utc": 1796181217,
    "url": "https://www.reddit.com/r/investing/comments/1yanl80/"
   },
@@ -194,6 +194,13 @@
    "num_comments": 124,
    "created_utc": 1796843289,
    "url": "https://www.reddit.com/r/investing/comments/1ygy4dh/"
+  },
+  {
+   "title": "I invested in stocks across the Neocloud, Space, and Defense sectors, and my portfolio has lost approximately 50% of its value.",
+   "score": 430,
+   "num_comments": 288,
+   "created_utc": 1797165596,
+   "url": "https://www.reddit.com/r/investing/comments/1yju1ze/"
   },
   {
    "title": "Anthropic gifts kids stock in Trump account",
@@ -238,18 +245,11 @@
    "url": "https://www.reddit.com/r/investing/comments/1yeo1zm/"
   },
   {
-   "title": "Fed\u2019s Waller Says He Read Trump\u2019s Email and Then Deleted It",
-   "score": 268,
-   "num_comments": 33,
-   "created_utc": 1797047714,
-   "url": "https://www.reddit.com/r/investing/comments/1yiun90/"
-  },
-  {
-   "title": "What is the best Warren Buffett quote you\u2019ve heard?",
-   "score": 246,
-   "num_comments": 245,
-   "created_utc": 1796168302,
-   "url": "https://www.reddit.com/r/investing/comments/1yaiv21/"
+   "title": "OpenAI reportedly sees major revenue slowdown",
+   "score": 285,
+   "num_comments": 124,
+   "created_utc": 1797136878,
+   "url": "https://www.reddit.com/r/investing/comments/1yjmfu7/"
   }
  ]
 }

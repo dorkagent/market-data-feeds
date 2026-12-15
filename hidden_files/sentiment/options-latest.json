@@ -1,15 +1,15 @@
 {
  "subreddit": "options",
- "generated_at": "2026-12-14T03:55:07.078261+00:00",
+ "generated_at": "2026-12-15T10:12:04.912072+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-11-04T02:36:41+00:00",
+ "window_start": "2026-11-05T02:23:39+00:00",
  "top_tickers": [
   {
    "ticker": "SPY",
-   "mentions": 20,
+   "mentions": 21,
    "bull": 13,
    "bear": 15,
-   "engagement": 970
+   "engagement": 988
   },
   {
    "ticker": "NVDA",
@@ -19,11 +19,18 @@
    "engagement": 2147
   },
   {
+   "ticker": "ORCL",
+   "mentions": 5,
+   "bull": 3,
+   "bear": 4,
+   "engagement": 71
+  },
+  {
    "ticker": "QQQ",
    "mentions": 5,
    "bull": 3,
    "bear": 4,
-   "engagement": 41
+   "engagement": 57
   },
   {
    "ticker": "ANT",
@@ -47,13 +54,6 @@
    "engagement": 14
   },
   {
-   "ticker": "ORCL",
-   "mentions": 3,
-   "bull": 2,
-   "bear": 3,
-   "engagement": 16
-  },
-  {
    "ticker": "MSTR",
    "mentions": 2,
    "bull": 2,
@@ -68,11 +68,25 @@
    "engagement": 31
   },
   {
-   "ticker": "META",
-   "mentions": 2,
-   "bull": 2,
-   "bear": 2,
-   "engagement": 339
+   "ticker": "LEN",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 10
+  },
+  {
+   "ticker": "BB",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 10
+  },
+  {
+   "ticker": "MU",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 10
   },
   {
    "ticker": "AMD",
@@ -89,7 +103,7 @@
    "engagement": 238
   },
   {
-   "ticker": "SNOW",
+   "ticker": "CRM",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
@@ -110,7 +124,7 @@
    "engagement": 2
   },
   {
-   "ticker": "CRM",
+   "ticker": "SNOW",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
@@ -124,25 +138,11 @@
    "engagement": 46
   },
   {
-   "ticker": "AAPL",
+   "ticker": "META",
    "mentions": 1,
    "bull": 1,
-   "bear": 0,
-   "engagement": 14
-  },
-  {
-   "ticker": "ETH",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 2
-  },
-  {
-   "ticker": "SOFI",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 33
+   "bear": 1,
+   "engagement": 25
   }
  ],
  "top_posts": [
@@ -152,13 +152,6 @@
    "num_comments": 851,
    "created_utc": 1795978398,
    "url": "https://www.reddit.com/r/options/comments/1y8mah2/"
-  },
-  {
-   "title": "Boyfriend lost all money to trading options. Again. Our relationship is in deep dookie.",
-   "score": 461,
-   "num_comments": 461,
-   "created_utc": 1793759801,
-   "url": "https://www.reddit.com/r/options/comments/1xncptw/"
   },
   {
    "title": "NVDA puts in the aftermarket, millionaires were made",
@@ -180,13 +173,6 @@
    "num_comments": 423,
    "created_utc": 1794705322,
    "url": "https://www.reddit.com/r/options/comments/1xwio6f/"
-  },
-  {
-   "title": "Dummy's guide to financing LEAPs for free",
-   "score": 244,
-   "num_comments": 70,
-   "created_utc": 1793827044,
-   "url": "https://www.reddit.com/r/options/comments/1xo07k3/"
   },
   {
    "title": "Last 24 hours, 2 biggest mistakes of my life!!!",
@@ -250,6 +236,20 @@
    "num_comments": 37,
    "created_utc": 1795803090,
    "url": "https://www.reddit.com/r/options/comments/1y6zynn/"
+  },
+  {
+   "title": "PFOF should be banned",
+   "score": 114,
+   "num_comments": 187,
+   "created_utc": 1794679609,
+   "url": "https://www.reddit.com/r/options/comments/1xw905f/"
+  },
+  {
+   "title": "The real challenge in options trading isn't finding setups, it's managing boredom.",
+   "score": 109,
+   "num_comments": 96,
+   "created_utc": 1794371327,
+   "url": "https://www.reddit.com/r/options/comments/1xt8fjz/"
   }
  ]
 }
