@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2026-12-08T04:34:41.731013+00:00",
+  "generated_utc": "2026-12-15T12:10:04.640549+00:00",
   "note": "Context layer \u2014 informs, never triggers trades alone. Weekly 8-K/10-K/10-Q keyword radar; a hit is a flag for the news pass, not a trade signal.",
   "source": "SEC EDGAR full-text search (efts.sec.gov, keyless)",
   "status": "ok",
   "window": {
-    "startdt": "2026-12-01",
-    "enddt": "2026-12-08",
+    "startdt": "2026-12-08",
+    "enddt": "2026-12-15",
     "forms": "8-K,10-K,10-Q"
   },
   "keywords": {
@@ -20,124 +20,124 @@
       "other_sample": []
     },
     "going concern": {
-      "total_hits": 93,
+      "total_hits": 155,
       "watchlist_hits": [],
       "other_sample": [
         {
           "ticker": null,
-          "company": "ACRO BIOMEDICAL CO., LTD.  (CIK 0001622996)",
+          "company": "Unity Forge Inc  (CIK 0002084272)",
+          "form": "10-K",
+          "file_date": "2026-12-08",
+          "watchlist": false
+        },
+        {
+          "ticker": null,
+          "company": "Leopard Energy, Inc.  (LEEN)  (CIK 0001230524)",
           "form": "10-Q",
-          "file_date": "2026-12-02",
+          "file_date": "2026-12-11",
           "watchlist": false
         },
         {
           "ticker": null,
-          "company": "APEX 11 INC.  (CIK 0001578329)",
+          "company": "HONG YUAN HOLDING GROUP  (HGYN)  (CIK 0001324759)",
           "form": "10-Q",
-          "file_date": "2026-12-02",
+          "file_date": "2026-12-10",
           "watchlist": false
         },
         {
           "ticker": null,
-          "company": "Artificial Intelligence Technology Solutions Inc.  (AITX)  (CIK 0001498148)",
-          "form": "8-K",
-          "file_date": "2026-12-03",
+          "company": "Incordex Corp.  (CIK 0001818550)",
+          "form": "10-K",
+          "file_date": "2026-12-14",
           "watchlist": false
         },
         {
           "ticker": null,
-          "company": "Exodus Movement, Inc.  (EXOD)  (CIK 0001821534)",
-          "form": "8-K/A",
-          "file_date": "2026-12-04",
-          "watchlist": false
-        },
-        {
-          "ticker": null,
-          "company": "Goliath Film & Media Holdings  (GFMH)  (CIK 0000820771)",
+          "company": "ProtoKinetix, Inc.  (CIK 0001128189)",
           "form": "10-Q",
-          "file_date": "2026-12-01",
+          "file_date": "2026-12-10",
           "watchlist": false
         }
       ]
     },
     "restatement": {
-      "total_hits": 92,
+      "total_hits": 111,
       "watchlist_hits": [],
       "other_sample": [
         {
           "ticker": null,
-          "company": "VISIUM TECHNOLOGIES, INC.  (VISM)  (CIK 0001082733)",
+          "company": "NTH CYCLE HOLDINGS, INC.  (NTH, NTH-WT)  (CIK 0002102713)",
           "form": "8-K",
-          "file_date": "2026-12-01",
+          "file_date": "2026-12-09",
           "watchlist": false
         },
         {
           "ticker": null,
-          "company": "Netcapital Inc.  (NCPL, NCPLW)  (CIK 0001414767)",
-          "form": "8-K",
-          "file_date": "2026-12-03",
+          "company": "JOHNSON OUTDOORS INC  (JOUT)  (CIK 0000788329)",
+          "form": "10-K",
+          "file_date": "2026-12-11",
           "watchlist": false
         },
         {
           "ticker": null,
-          "company": "COPART INC  (CPRT)  (CIK 0000900075)",
+          "company": "TRIO-TECH INTERNATIONAL  (TRT)  (CIK 0000732026)",
           "form": "8-K",
-          "file_date": "2026-12-07",
+          "file_date": "2026-12-11",
           "watchlist": false
         },
         {
           "ticker": null,
-          "company": "Rainmaker Worldwide Inc.  (RAKR)  (CIK 0001872292)",
-          "form": "10-Q",
-          "file_date": "2026-12-03",
+          "company": "Maison Solutions Inc.  (MSS)  (CIK 0001892292)",
+          "form": "8-K",
+          "file_date": "2026-12-14",
           "watchlist": false
         },
         {
           "ticker": null,
-          "company": "CHARLES RIVER LABORATORIES INTERNATIONAL, INC.  (CRL)  (CIK 0001100682)",
+          "company": "Fold Holdings, Inc.  (FLD, FLDDW)  (CIK 0001889123)",
           "form": "8-K",
-          "file_date": "2026-12-04",
+          "file_date": "2026-12-08",
           "watchlist": false
         }
       ]
     },
     "Chapter 11": {
-      "total_hits": 19,
+      "total_hits": 10,
       "watchlist_hits": [],
       "other_sample": [
         {
           "ticker": null,
-          "company": "Innventure, Inc.  (INV, INVLW)  (CIK 0002001557)",
+          "company": "LiveWire Group, Inc.  (LVWR, LVWRW)  (CIK 0001898795)",
           "form": "8-K",
-          "file_date": "2026-12-03",
+          "file_date": "2026-12-10",
           "watchlist": false
         },
         {
           "ticker": null,
-          "company": "Innventure, Inc.  (INV, INVLW)  (CIK 0002001557)",
+          "company": "LiveWire Group, Inc.  (LVWR, LVWRW)  (CIK 0001898795)",
           "form": "8-K",
-          "file_date": "2026-12-04",
+          "file_date": "2026-12-10",
           "watchlist": false
         },
         {
           "ticker": null,
-          "company": "Innventure, Inc.  (INV, INVLW)  (CIK 0002001557)",
+          "company": "HARLEY-DAVIDSON, INC.  (HOG)  (CIK 0000793952)",
           "form": "8-K",
-          "file_date": "2026-12-03",
+          "file_date": "2026-12-10",
           "watchlist": false
         },
         {
           "ticker": null,
-          "company": "AMERICAS CARMART INC  (CRMT)  (CIK 0000799850)",
+          "company": "Zeo Energy Corp.  (ZEO, ZEOWW)  (CIK 0001865506)",
           "form": "8-K",
-          "file_date": "2026-12-03",
+          "file_date": "2026-12-08",
           "watchlist": false
         },
         {
           "ticker": null,
-          "company": "AMERICAS CARMART INC  (CRMT)  (CIK 0000799850)",
-          "form": "8-K",
-          "file_date": "2026-12-03",
+          "company": "HONG YUAN HOLDING GROUP  (HGYN)  (CIK 0001324759)",
+          "form": "10-K/A",
+          "file_date": "2026-12-14",
           "watchlist": false
         }
       ]
