@@ -15,8 +15,8 @@
     "BTCUSD"
   ],
   "window": {
-    "startdt": "2026-12-01",
-    "enddt": "2026-12-08"
+    "startdt": "2026-12-08",
+    "enddt": "2026-12-15"
   },
   "days": 7,
   "companies": [
@@ -24,9 +24,41 @@
       "ticker": "NVDA",
       "cik": "0001045810",
       "title": "NVIDIA CORP",
-      "filings_8k": [],
-      "filings_8k_count": 0,
-      "notable": []
+      "filings_8k": [
+        {
+          "company": "NVIDIA CORP  (NVDA)  (CIK 0001045810)",
+          "form": "8-K",
+          "file_date": "2026-12-09",
+          "items": [
+            "5.02"
+          ],
+          "event_tags": [
+            "leadership"
+          ],
+          "ciks": [
+            "0001045810"
+          ],
+          "ticker": "NVDA"
+        }
+      ],
+      "filings_8k_count": 1,
+      "notable": [
+        {
+          "company": "NVIDIA CORP  (NVDA)  (CIK 0001045810)",
+          "form": "8-K",
+          "file_date": "2026-12-09",
+          "items": [
+            "5.02"
+          ],
+          "event_tags": [
+            "leadership"
+          ],
+          "ciks": [
+            "0001045810"
+          ],
+          "ticker": "NVDA"
+        }
+      ]
     },
     {
       "ticker": "SPY",
@@ -45,8 +77,24 @@
       "ticker": "MSFT",
       "cik": "0000789019",
       "title": "MICROSOFT CORP",
-      "filings_8k": [],
-      "filings_8k_count": 0,
+      "filings_8k": [
+        {
+          "company": "MICROSOFT CORP  (MSFT)  (CIK 0000789019)",
+          "form": "8-K",
+          "file_date": "2026-12-09",
+          "items": [
+            "5.07"
+          ],
+          "event_tags": [
+            "other"
+          ],
+          "ciks": [
+            "0000789019"
+          ],
+          "ticker": "MSFT"
+        }
+      ],
+      "filings_8k_count": 1,
       "notable": []
     },
     {
@@ -69,97 +117,91 @@
       "ticker": "OKTA",
       "cik": "0001660134",
       "title": "Okta, Inc.",
-      "filings_8k": [
-        {
-          "company": "Okta, Inc.  (OKTA)  (CIK 0001660134)",
-          "form": "8-K",
-          "file_date": "2026-12-01",
-          "items": [
-            "2.02",
-            "9.01"
-          ],
-          "event_tags": [
-            "earnings",
-            "other"
-          ],
-          "ciks": [
-            "0001660134"
-          ],
-          "ticker": "OKTA"
-        }
-      ],
-      "filings_8k_count": 1,
-      "notable": [
-        {
-          "company": "Okta, Inc.  (OKTA)  (CIK 0001660134)",
-          "form": "8-K",
-          "file_date": "2026-12-01",
-          "items": [
-            "2.02",
-            "9.01"
-          ],
-          "event_tags": [
-            "earnings",
-            "other"
-          ],
-          "ciks": [
-            "0001660134"
-          ],
-          "ticker": "OKTA"
-        }
-      ]
-    },
-    {
-      "ticker": "SNPS",
-      "cik": "0000883241",
-      "title": "SYNOPSYS INC",
       "filings_8k": [],
       "filings_8k_count": 0,
       "notable": []
     },
     {
+      "ticker": "SNPS",
+      "cik": "0000883241",
+      "title": "SYNOPSYS INC",
+      "filings_8k": [
+        {
+          "company": "SYNOPSYS INC  (SNPS)  (CIK 0000883241)",
+          "form": "8-K",
+          "file_date": "2026-12-14",
+          "items": [
+            "5.02"
+          ],
+          "event_tags": [
+            "leadership"
+          ],
+          "ciks": [
+            "0000883241"
+          ],
+          "ticker": "SNPS"
+        },
+        {
+          "company": "SYNOPSYS INC  (SNPS)  (CIK 0000883241)",
+          "form": "8-K",
+          "file_date": "2026-12-08",
+          "items": [
+            "2.02",
+            "9.01"
+          ],
+          "event_tags": [
+            "earnings",
+            "other"
+          ],
+          "ciks": [
+            "0000883241"
+          ],
+          "ticker": "SNPS"
+        }
+      ],
+      "filings_8k_count": 2,
+      "notable": [
+        {
+          "company": "SYNOPSYS INC  (SNPS)  (CIK 0000883241)",
+          "form": "8-K",
+          "file_date": "2026-12-14",
+          "items": [
+            "5.02"
+          ],
+          "event_tags": [
+            "leadership"
+          ],
+          "ciks": [
+            "0000883241"
+          ],
+          "ticker": "SNPS"
+        },
+        {
+          "company": "SYNOPSYS INC  (SNPS)  (CIK 0000883241)",
+          "form": "8-K",
+          "file_date": "2026-12-08",
+          "items": [
+            "2.02",
+            "9.01"
+          ],
+          "event_tags": [
+            "earnings",
+            "other"
+          ],
+          "ciks": [
+            "0000883241"
+          ],
+          "ticker": "SNPS"
+        }
+      ]
+    },
+    {
       "ticker": "ACN",
       "cik": "0001467373",
       "title": "Accenture plc",
-      "filings_8k": [
-        {
-          "company": "Accenture plc  (ACN)  (CIK 0001467373)",
-          "form": "8-K",
-          "file_date": "2026-12-07",
-          "items": [
-            "5.02",
-            "9.01"
-          ],
-          "event_tags": [
-            "leadership",
-            "other"
-          ],
-          "ciks": [
-            "0001467373"
-          ],
-          "ticker": "ACN"
-        }
-      ],
-      "filings_8k_count": 1,
-      "notable": [
-        {
-          "company": "Accenture plc  (ACN)  (CIK 0001467373)",
-          "form": "8-K",
-          "file_date": "2026-12-07",
-          "items": [
-            "5.02",
-            "9.01"
-          ],
-          "event_tags": [
-            "leadership",
-            "other"
-          ],
-          "ciks": [
-            "0001467373"
-          ],
-          "ticker": "ACN"
-        }
-      ]
+      "filings_8k": [],
+      "filings_8k_count": 0,
+      "notable": []
     },
     {
       "ticker": "AMAT",
@@ -181,9 +223,47 @@
       "ticker": "PANW",
       "cik": "0001327567",
       "title": "Palo Alto Networks Inc",
-      "filings_8k": [],
-      "filings_8k_count": 0,
-      "notable": []
+      "filings_8k": [
+        {
+          "company": "Palo Alto Networks Inc  (PANW)  (CIK 0001327567)",
+          "form": "8-K",
+          "file_date": "2026-12-10",
+          "items": [
+            "5.02",
+            "5.07",
+            "9.01"
+          ],
+          "event_tags": [
+            "leadership",
+            "other"
+          ],
+          "ciks": [
+            "0001327567"
+          ],
+          "ticker": "PANW"
+        }
+      ],
+      "filings_8k_count": 1,
+      "notable": [
+        {
+          "company": "Palo Alto Networks Inc  (PANW)  (CIK 0001327567)",
+          "form": "8-K",
+          "file_date": "2026-12-10",
+          "items": [
+            "5.02",
+            "5.07",
+            "9.01"
+          ],
+          "event_tags": [
+            "leadership",
+            "other"
+          ],
+          "ciks": [
+            "0001327567"
+          ],
+          "ticker": "PANW"
+        }
+      ]
     },
     {
       "ticker": "BTCUSD",
@@ -193,60 +273,131 @@
   ],
   "flagged": [
     {
-      "ticker": "OKTA",
-      "cik": "0001660134",
-      "title": "Okta, Inc.",
+      "ticker": "NVDA",
+      "cik": "0001045810",
+      "title": "NVIDIA CORP",
       "filings_8k": [
         {
-          "company": "Okta, Inc.  (OKTA)  (CIK 0001660134)",
+          "company": "NVIDIA CORP  (NVDA)  (CIK 0001045810)",
           "form": "8-K",
-          "file_date": "2026-12-01",
+          "file_date": "2026-12-09",
           "items": [
-            "2.02",
-            "9.01"
+            "5.02"
           ],
           "event_tags": [
-            "earnings",
-            "other"
+            "leadership"
           ],
           "ciks": [
-            "0001660134"
+            "0001045810"
           ],
-          "ticker": "OKTA"
+          "ticker": "NVDA"
         }
       ],
       "filings_8k_count": 1,
       "notable": [
         {
-          "company": "Okta, Inc.  (OKTA)  (CIK 0001660134)",
+          "company": "NVIDIA CORP  (NVDA)  (CIK 0001045810)",
           "form": "8-K",
-          "file_date": "2026-12-01",
+          "file_date": "2026-12-09",
           "items": [
-            "2.02",
-            "9.01"
+            "5.02"
           ],
           "event_tags": [
-            "earnings",
-            "other"
+            "leadership"
           ],
           "ciks": [
-            "0001660134"
+            "0001045810"
           ],
-          "ticker": "OKTA"
+          "ticker": "NVDA"
         }
       ]
     },
     {
-      "ticker": "ACN",
-      "cik": "0001467373",
-      "title": "Accenture plc",
+      "ticker": "SNPS",
+      "cik": "0000883241",
+      "title": "SYNOPSYS INC",
       "filings_8k": [
         {
-          "company": "Accenture plc  (ACN)  (CIK 0001467373)",
+          "company": "SYNOPSYS INC  (SNPS)  (CIK 0000883241)",
           "form": "8-K",
-          "file_date": "2026-12-07",
+          "file_date": "2026-12-14",
+          "items": [
+            "5.02"
+          ],
+          "event_tags": [
+            "leadership"
+          ],
+          "ciks": [
+            "0000883241"
+          ],
+          "ticker": "SNPS"
+        },
+        {
+          "company": "SYNOPSYS INC  (SNPS)  (CIK 0000883241)",
+          "form": "8-K",
+          "file_date": "2026-12-08",
+          "items": [
+            "2.02",
+            "9.01"
+          ],
+          "event_tags": [
+            "earnings",
+            "other"
+          ],
+          "ciks": [
+            "0000883241"
+          ],
+          "ticker": "SNPS"
+        }
+      ],
+      "filings_8k_count": 2,
+      "notable": [
+        {
+          "company": "SYNOPSYS INC  (SNPS)  (CIK 0000883241)",
+          "form": "8-K",
+          "file_date": "2026-12-14",
+          "items": [
+            "5.02"
+          ],
+          "event_tags": [
+            "leadership"
+          ],
+          "ciks": [
+            "0000883241"
+          ],
+          "ticker": "SNPS"
+        },
+        {
+          "company": "SYNOPSYS INC  (SNPS)  (CIK 0000883241)",
+          "form": "8-K",
+          "file_date": "2026-12-08",
+          "items": [
+            "2.02",
+            "9.01"
+          ],
+          "event_tags": [
+            "earnings",
+            "other"
+          ],
+          "ciks": [
+            "0000883241"
+          ],
+          "ticker": "SNPS"
+        }
+      ]
+    },
+    {
+      "ticker": "PANW",
+      "cik": "0001327567",
+      "title": "Palo Alto Networks Inc",
+      "filings_8k": [
+        {
+          "company": "Palo Alto Networks Inc  (PANW)  (CIK 0001327567)",
+          "form": "8-K",
+          "file_date": "2026-12-10",
           "items": [
             "5.02",
+            "5.07",
             "9.01"
           ],
           "event_tags": [
@@ -254,19 +405,20 @@
             "other"
           ],
           "ciks": [
-            "0001467373"
+            "0001327567"
           ],
-          "ticker": "ACN"
+          "ticker": "PANW"
         }
       ],
       "filings_8k_count": 1,
       "notable": [
         {
-          "company": "Accenture plc  (ACN)  (CIK 0001467373)",
+          "company": "Palo Alto Networks Inc  (PANW)  (CIK 0001327567)",
           "form": "8-K",
-          "file_date": "2026-12-07",
+          "file_date": "2026-12-10",
           "items": [
             "5.02",
+            "5.07",
             "9.01"
           ],
           "event_tags": [
@@ -274,14 +426,14 @@
             "other"
           ],
           "ciks": [
-            "0001467373"
+            "0001327567"
           ],
-          "ticker": "ACN"
+          "ticker": "PANW"
         }
       ]
     }
   ],
   "source": "SEC EDGAR full-text search (efts.sec.gov, keyless)",
-  "generated_utc": "2026-12-08T05:08:23.619203+00:00",
+  "generated_utc": "2026-12-15T12:47:23.129225+00:00",
   "note": "Data feed only \u2014 context layer, never a trade trigger. 8-K/Form-4 event trigger informs the Monday rotation and the premarket brief; it never fires a trade alone."
 }
