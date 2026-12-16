@@ -1,8 +1,8 @@
 {
  "subreddit": "ValueInvesting",
- "generated_at": "2026-12-15T10:11:33.592349+00:00",
+ "generated_at": "2026-12-16T06:02:04.072771+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-11-30T10:00:37+00:00",
+ "window_start": "2026-12-01T20:07:33+00:00",
  "top_tickers": [
   {
    "ticker": "NVDA",
@@ -10,6 +10,13 @@
    "bull": 3,
    "bear": 2,
    "engagement": 591
+  },
+  {
+   "ticker": "NFLX",
+   "mentions": 4,
+   "bull": 2,
+   "bear": 1,
+   "engagement": 212
   },
   {
    "ticker": "TSLA",
@@ -26,11 +33,25 @@
    "engagement": 54
   },
   {
+   "ticker": "RDDT",
+   "mentions": 3,
+   "bull": 3,
+   "bear": 3,
+   "engagement": 241
+  },
+  {
    "ticker": "SMCI",
    "mentions": 3,
    "bull": 0,
    "bear": 0,
    "engagement": 25
+  },
+  {
+   "ticker": "ORCL",
+   "mentions": 2,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 3
   },
   {
    "ticker": "META",
@@ -40,27 +61,6 @@
    "engagement": 11
   },
   {
-   "ticker": "AMD",
-   "mentions": 2,
-   "bull": 1,
-   "bear": 1,
-   "engagement": 105
-  },
-  {
-   "ticker": "SPY",
-   "mentions": 2,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 9
-  },
-  {
-   "ticker": "RDDT",
-   "mentions": 2,
-   "bull": 2,
-   "bear": 2,
-   "engagement": 188
-  },
-  {
    "ticker": "ASTS",
    "mentions": 2,
    "bull": 0,
@@ -68,25 +68,32 @@
    "engagement": 117
   },
   {
-   "ticker": "NFLX",
-   "mentions": 2,
-   "bull": 1,
-   "bear": 1,
-   "engagement": 122
-  },
-  {
-   "ticker": "ORCL",
+   "ticker": "GOOGL",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
-   "engagement": 1
+   "engagement": 248
+  },
+  {
+   "ticker": "UBER",
+   "mentions": 1,
+   "bull": 1,
+   "bear": 0,
+   "engagement": 88
+  },
+  {
+   "ticker": "PFE",
+   "mentions": 1,
+   "bull": 1,
+   "bear": 0,
+   "engagement": 61
   },
   {
    "ticker": "PYPL",
    "mentions": 1,
    "bull": 1,
    "bear": 1,
-   "engagement": 15
+   "engagement": 38
   },
   {
    "ticker": "MET",
@@ -131,18 +138,11 @@
    "engagement": 1
   },
   {
-   "ticker": "MRVL",
+   "ticker": "AMD",
    "mentions": 1,
    "bull": 1,
-   "bear": 0,
-   "engagement": 9
-  },
-  {
-   "ticker": "CI",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 17
+   "bear": 1,
+   "engagement": 104
   }
  ],
  "top_posts": [
@@ -180,13 +180,6 @@
    "num_comments": 455,
    "created_utc": 1796476771,
    "url": "https://www.reddit.com/r/ValueInvesting/comments/1ydhmhl/"
-  },
-  {
-   "title": "23hr stock market trading is a bad thing for retail investors",
-   "score": 341,
-   "num_comments": 142,
-   "created_utc": 1796145738,
-   "url": "https://www.reddit.com/r/ValueInvesting/comments/1ya98d2/"
   },
   {
    "title": "Not a single stock on my actual value list gets talked about on here",
@@ -245,11 +238,18 @@
    "url": "https://www.reddit.com/r/ValueInvesting/comments/1yc054i/"
   },
   {
-   "title": "Deep dive into Nvidia's circular financing numbers.",
-   "score": 138,
-   "num_comments": 63,
-   "created_utc": 1796095403,
-   "url": "https://www.reddit.com/r/ValueInvesting/comments/1y9shiv/"
+   "title": "Why is Google trading below 52 week low at 260$?",
+   "score": 141,
+   "num_comments": 226,
+   "created_utc": 1797359072,
+   "url": "https://www.reddit.com/r/ValueInvesting/comments/1ylne9x/"
+  },
+  {
+   "title": "I invested in AXP just because Buffet did and I am up by 30 times.",
+   "score": 137,
+   "num_comments": 44,
+   "created_utc": 1796236364,
+   "url": "https://www.reddit.com/r/ValueInvesting/comments/1yb6lom/"
   }
  ]
 }

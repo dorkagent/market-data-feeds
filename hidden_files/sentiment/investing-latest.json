@@ -1,8 +1,8 @@
 {
  "subreddit": "investing",
- "generated_at": "2026-12-15T10:10:33.424488+00:00",
+ "generated_at": "2026-12-16T06:00:46.998670+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-11-26T07:45:44+00:00",
+ "window_start": "2026-11-27T19:08:59+00:00",
  "top_tickers": [
   {
    "ticker": "NVDA",
@@ -10,13 +10,6 @@
    "bull": 2,
    "bear": 0,
    "engagement": 46
-  },
-  {
-   "ticker": "AMD",
-   "mentions": 3,
-   "bull": 0,
-   "bear": 1,
-   "engagement": 56
   },
   {
    "ticker": "BTC",
@@ -31,6 +24,13 @@
    "bull": 1,
    "bear": 0,
    "engagement": 76
+  },
+  {
+   "ticker": "AMD",
+   "mentions": 2,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 40
   },
   {
    "ticker": "NFLX",
@@ -54,13 +54,6 @@
    "engagement": 15
   },
   {
-   "ticker": "ET",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 1,
-   "engagement": 51
-  },
-  {
    "ticker": "MAIN",
    "mentions": 1,
    "bull": 0,
@@ -75,14 +68,14 @@
    "engagement": 51
   },
   {
-   "ticker": "QQQI",
+   "ticker": "SPYI",
    "mentions": 1,
    "bull": 0,
    "bear": 1,
    "engagement": 51
   },
   {
-   "ticker": "SPYI",
+   "ticker": "ET",
    "mentions": 1,
    "bull": 0,
    "bear": 1,
@@ -96,6 +89,13 @@
    "engagement": 51
   },
   {
+   "ticker": "QQQI",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 1,
+   "engagement": 51
+  },
+  {
    "ticker": "BYND",
    "mentions": 1,
    "bull": 0,
@@ -103,21 +103,7 @@
    "engagement": 1
   },
   {
-   "ticker": "WDC",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 1
-  },
-  {
    "ticker": "CAH",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 1
-  },
-  {
-   "ticker": "DINO",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
@@ -138,7 +124,21 @@
    "engagement": 1
   },
   {
-   "ticker": "DVN",
+   "ticker": "DINO",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 1
+  },
+  {
+   "ticker": "WDC",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 1
+  },
+  {
+   "ticker": "MRNA",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
@@ -154,18 +154,18 @@
    "url": "https://www.reddit.com/r/investing/comments/1yai6p7/"
   },
   {
+   "title": "S&P500 only up 3.5% year to date",
+   "score": 979,
+   "num_comments": 376,
+   "created_utc": 1797265479,
+   "url": "https://www.reddit.com/r/investing/comments/1ykr3ph/"
+  },
+  {
    "title": "Thank you, Warren Buffett.",
    "score": 955,
    "num_comments": 111,
    "created_utc": 1796181217,
    "url": "https://www.reddit.com/r/investing/comments/1yanl80/"
-  },
-  {
-   "title": "Not good for Jensen Huang and Nvidia",
-   "score": 662,
-   "num_comments": 205,
-   "created_utc": 1795794210,
-   "url": "https://www.reddit.com/r/investing/comments/1y6wcfg/"
   },
   {
    "title": "Why would anyone build their portfolio in single family homes?",
@@ -210,18 +210,18 @@
    "url": "https://www.reddit.com/r/investing/comments/1yihw1a/"
   },
   {
+   "title": "That 4% unemployment rate looks shaky once you check the labor force",
+   "score": 373,
+   "num_comments": 124,
+   "created_utc": 1796738464,
+   "url": "https://www.reddit.com/r/investing/comments/1yfy07h/"
+  },
+  {
    "title": "Tesla and SpaceX called off the merger over valuation. Interesting how lopsided the reaction was",
    "score": 356,
    "num_comments": 135,
    "created_utc": 1796681967,
    "url": "https://www.reddit.com/r/investing/comments/1yfgddq/"
-  },
-  {
-   "title": "That 4% unemployment rate looks shaky once you check the labor force",
-   "score": 351,
-   "num_comments": 120,
-   "created_utc": 1796738464,
-   "url": "https://www.reddit.com/r/investing/comments/1yfy07h/"
   },
   {
    "title": "Does anyone really lives from the 4% rule?",

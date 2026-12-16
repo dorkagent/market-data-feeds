@@ -1,8 +1,8 @@
 {
  "subreddit": "StockMarket",
- "generated_at": "2026-12-15T10:11:01.123027+00:00",
+ "generated_at": "2026-12-16T06:01:51.422848+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-11-18T23:36:23+00:00",
+ "window_start": "2026-11-19T20:21:30+00:00",
  "top_tickers": [
   {
    "ticker": "NVDA",
@@ -16,7 +16,14 @@
    "mentions": 3,
    "bull": 1,
    "bear": 1,
-   "engagement": 11
+   "engagement": 16
+  },
+  {
+   "ticker": "AMD",
+   "mentions": 2,
+   "bull": 0,
+   "bear": 1,
+   "engagement": 77
   },
   {
    "ticker": "QQQ",
@@ -24,13 +31,6 @@
    "bull": 0,
    "bear": 0,
    "engagement": 1
-  },
-  {
-   "ticker": "ET",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 1,
-   "engagement": 38
   },
   {
    "ticker": "MAIN",
@@ -47,13 +47,6 @@
    "engagement": 38
   },
   {
-   "ticker": "QQQI",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 1,
-   "engagement": 38
-  },
-  {
    "ticker": "SPYI",
    "mentions": 1,
    "bull": 0,
@@ -61,7 +54,21 @@
    "engagement": 38
   },
   {
+   "ticker": "ET",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 1,
+   "engagement": 38
+  },
+  {
    "ticker": "NRIM",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 1,
+   "engagement": 38
+  },
+  {
+   "ticker": "QQQI",
    "mentions": 1,
    "bull": 0,
    "bear": 1,
@@ -83,13 +90,6 @@
   },
   {
    "ticker": "AVGO",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 2
-  },
-  {
-   "ticker": "AMD",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
@@ -217,13 +217,6 @@
    "url": "https://www.reddit.com/r/StockMarket/comments/1yhp2or/"
   },
   {
-   "title": "It\u2019s only the first day, and already so many stocks have crashed. What a bloodbath.",
-   "score": 2547,
-   "num_comments": 484,
-   "created_utc": 1795109232,
-   "url": "https://www.reddit.com/r/StockMarket/comments/1y0f9w0/"
-  },
-  {
    "title": "Bye Ubisoft, you will not be missed",
    "score": 2438,
    "num_comments": 254,
@@ -250,6 +243,13 @@
    "num_comments": 82,
    "created_utc": 1795726734,
    "url": "https://www.reddit.com/r/StockMarket/comments/1y6bn7u/"
+  },
+  {
+   "title": "Bitcoin falls below $51,000 after encryption warning",
+   "score": 1785,
+   "num_comments": 217,
+   "created_utc": 1796312392,
+   "url": "https://www.reddit.com/r/StockMarket/comments/1ybx59z/"
   }
  ]
 }
