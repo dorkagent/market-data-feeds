@@ -1,15 +1,15 @@
 {
  "subreddit": "options",
- "generated_at": "2026-12-16T06:03:15.427375+00:00",
+ "generated_at": "2026-12-16T21:16:16.865449+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-11-05T23:09:19+00:00",
+ "window_start": "2026-11-06T16:59:35+00:00",
  "top_tickers": [
   {
    "ticker": "SPY",
-   "mentions": 20,
+   "mentions": 19,
    "bull": 12,
-   "bear": 14,
-   "engagement": 950
+   "bear": 13,
+   "engagement": 600
   },
   {
    "ticker": "NVDA",
@@ -30,7 +30,7 @@
    "mentions": 5,
    "bull": 0,
    "bear": 1,
-   "engagement": 28
+   "engagement": 37
   },
   {
    "ticker": "QQQ",
@@ -100,21 +100,7 @@
    "mentions": 1,
    "bull": 1,
    "bear": 0,
-   "engagement": 238
-  },
-  {
-   "ticker": "CRM",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 2
-  },
-  {
-   "ticker": "MDB",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 2
+   "engagement": 246
   },
   {
    "ticker": "SNOW",
@@ -124,7 +110,21 @@
    "engagement": 2
   },
   {
+   "ticker": "CRM",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 2
+  },
+  {
    "ticker": "OKTA",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 2
+  },
+  {
+   "ticker": "MDB",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
@@ -175,13 +175,6 @@
    "url": "https://www.reddit.com/r/options/comments/1xwio6f/"
   },
   {
-   "title": "Last 24 hours, 2 biggest mistakes of my life!!!",
-   "score": 241,
-   "num_comments": 109,
-   "created_utc": 1793942016,
-   "url": "https://www.reddit.com/r/options/comments/1xp4l5d/"
-  },
-  {
    "title": "My friend made $15k in one month buying NVDA LEAPS and now thinks he's figured out the stock market.",
    "score": 224,
    "num_comments": 89,
@@ -218,8 +211,8 @@
   },
   {
    "title": "I'm sick to my stomach: Seeking advice on deep OTM call debit spread that is prompting a margin call",
-   "score": 133,
-   "num_comments": 105,
+   "score": 145,
+   "num_comments": 101,
    "created_utc": 1796848371,
    "url": "https://www.reddit.com/r/options/comments/1yh06cs/"
   },
@@ -250,6 +243,13 @@
    "num_comments": 96,
    "created_utc": 1794371327,
    "url": "https://www.reddit.com/r/options/comments/1xt8fjz/"
+  },
+  {
+   "title": "If your goal is to collect premium, the short strangle is the best way to do it. Prove me wrong",
+   "score": 103,
+   "num_comments": 117,
+   "created_utc": 1794253354,
+   "url": "https://www.reddit.com/r/options/comments/1xs1jtp/"
   }
  ]
 }

@@ -1,22 +1,22 @@
 {
  "subreddit": "ValueInvesting",
- "generated_at": "2026-12-16T06:02:04.072771+00:00",
+ "generated_at": "2026-12-16T21:15:44.468139+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-12-01T20:07:33+00:00",
+ "window_start": "2026-12-02T05:41:32+00:00",
  "top_tickers": [
   {
    "ticker": "NVDA",
-   "mentions": 6,
-   "bull": 3,
+   "mentions": 7,
+   "bull": 4,
    "bear": 2,
-   "engagement": 591
+   "engagement": 593
   },
   {
    "ticker": "NFLX",
    "mentions": 4,
    "bull": 2,
    "bear": 1,
-   "engagement": 212
+   "engagement": 257
   },
   {
    "ticker": "TSLA",
@@ -37,7 +37,7 @@
    "mentions": 3,
    "bull": 3,
    "bear": 3,
-   "engagement": 241
+   "engagement": 280
   },
   {
    "ticker": "SMCI",
@@ -68,25 +68,46 @@
    "engagement": 117
   },
   {
+   "ticker": "SKYH",
+   "mentions": 1,
+   "bull": 1,
+   "bear": 0,
+   "engagement": 1
+  },
+  {
+   "ticker": "CRCL",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 6
+  },
+  {
+   "ticker": "INTU",
+   "mentions": 1,
+   "bull": 1,
+   "bear": 0,
+   "engagement": 8
+  },
+  {
    "ticker": "GOOGL",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
-   "engagement": 248
+   "engagement": 590
   },
   {
    "ticker": "UBER",
    "mentions": 1,
    "bull": 1,
    "bear": 0,
-   "engagement": 88
+   "engagement": 133
   },
   {
    "ticker": "PFE",
    "mentions": 1,
    "bull": 1,
    "bear": 0,
-   "engagement": 61
+   "engagement": 62
   },
   {
    "ticker": "PYPL",
@@ -122,50 +143,15 @@
    "bull": 1,
    "bear": 0,
    "engagement": 35
-  },
-  {
-   "ticker": "NXH",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 5
-  },
-  {
-   "ticker": "REX",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 1
-  },
-  {
-   "ticker": "AMD",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 1,
-   "engagement": 104
   }
  ],
  "top_posts": [
-  {
-   "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
-   "score": 1915,
-   "num_comments": 266,
-   "created_utc": 1796166558,
-   "url": "https://www.reddit.com/r/ValueInvesting/comments/1yai6ot/"
-  },
   {
    "title": "Buffett's $20B Japan trick",
    "score": 1238,
    "num_comments": 110,
    "created_utc": 1796216842,
    "url": "https://www.reddit.com/r/ValueInvesting/comments/1yay455/"
-  },
-  {
-   "title": "Warren Buffett Appreciation Mega-Thread.",
-   "score": 753,
-   "num_comments": 179,
-   "created_utc": 1796168335,
-   "url": "https://www.reddit.com/r/ValueInvesting/comments/1yaivhv/"
   },
   {
    "title": "Warren Buffett said the most important financial decision you can make has nothing to do with the stock market",
@@ -189,6 +175,13 @@
    "url": "https://www.reddit.com/r/ValueInvesting/comments/1yc658p/"
   },
   {
+   "title": "$GOOGL is a no brainer at this price",
+   "score": 299,
+   "num_comments": 291,
+   "created_utc": 1797387700,
+   "url": "https://www.reddit.com/r/ValueInvesting/comments/1yly6lq/"
+  },
+  {
    "title": "Anthropic and OpenAI are going to end up as the Rogers, Bell, and Telus of AI",
    "score": 296,
    "num_comments": 117,
@@ -210,11 +203,11 @@
    "url": "https://www.reddit.com/r/ValueInvesting/comments/1ydo725/"
   },
   {
-   "title": "Warren Buffett, legendary investor and the 'Oracle of Omaha,' dies at 96",
-   "score": 233,
-   "num_comments": 35,
-   "created_utc": 1796166813,
-   "url": "https://www.reddit.com/r/ValueInvesting/comments/1yaia9k/"
+   "title": "Why is Google trading below 52 week low at 260$?",
+   "score": 218,
+   "num_comments": 315,
+   "created_utc": 1797359072,
+   "url": "https://www.reddit.com/r/ValueInvesting/comments/1ylne9x/"
   },
   {
    "title": "GOOG is very undervalued even in the bad case scenarios",
@@ -231,6 +224,13 @@
    "url": "https://www.reddit.com/r/ValueInvesting/comments/1yddo10/"
   },
   {
+   "title": "Warren Buffett built one of the world\u2019s greatest fortunes but didn\u2019t live to see the \u2018Buffett Rule\u2019 make millionaires pay more taxes",
+   "score": 171,
+   "num_comments": 35,
+   "created_utc": 1796826725,
+   "url": "https://www.reddit.com/r/ValueInvesting/comments/1ygrerj/"
+  },
+  {
    "title": "What Buffett Actually Did That You Can Copy",
    "score": 164,
    "num_comments": 36,
@@ -238,18 +238,18 @@
    "url": "https://www.reddit.com/r/ValueInvesting/comments/1yc054i/"
   },
   {
-   "title": "Why is Google trading below 52 week low at 260$?",
-   "score": 141,
-   "num_comments": 226,
-   "created_utc": 1797359072,
-   "url": "https://www.reddit.com/r/ValueInvesting/comments/1ylne9x/"
-  },
-  {
    "title": "I invested in AXP just because Buffet did and I am up by 30 times.",
    "score": 137,
    "num_comments": 44,
    "created_utc": 1796236364,
    "url": "https://www.reddit.com/r/ValueInvesting/comments/1yb6lom/"
+  },
+  {
+   "title": "The Fed projects two more rate hikes in 2027. Time to rethink your portfolio?",
+   "score": 134,
+   "num_comments": 111,
+   "created_utc": 1796851353,
+   "url": "https://www.reddit.com/r/ValueInvesting/comments/1yh1bhu/"
   }
  ]
 }
