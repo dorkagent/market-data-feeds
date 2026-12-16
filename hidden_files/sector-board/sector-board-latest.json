@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-15T10:12:46+00:00",
+  "fetched_at_utc": "2026-12-16T06:03:29+00:00",
   "status": "ok",
   "note": "Context layer - informs, never triggers trades alone. Answers 'is the rally broad or narrow?' for the premarket scan.",
   "breadth": {
@@ -15,7 +15,7 @@
       "price": 42.15,
       "chg_1d_pct": 0.81,
       "mom_5d_pct": -4.55,
-      "quote_time_utc": "2026-12-14T21:00:00+00:00"
+      "quote_time_utc": "2026-12-15T21:00:00+00:00"
     },
     {
       "symbol": "XLY",
@@ -23,7 +23,7 @@
       "price": 115.43,
       "chg_1d_pct": 0.14,
       "mom_5d_pct": -1.62,
-      "quote_time_utc": "2026-12-14T21:00:00+00:00"
+      "quote_time_utc": "2026-12-15T21:00:00+00:00"
     },
     {
       "symbol": "XLRE",
@@ -31,7 +31,7 @@
       "price": 43.54,
       "chg_1d_pct": -0.07,
       "mom_5d_pct": -1.47,
-      "quote_time_utc": "2026-12-14T21:00:00+00:00"
+      "quote_time_utc": "2026-12-15T21:00:00+00:00"
     },
     {
       "symbol": "XLP",
@@ -39,7 +39,7 @@
       "price": 89.05,
       "chg_1d_pct": -0.26,
       "mom_5d_pct": -3.68,
-      "quote_time_utc": "2026-12-14T21:00:00+00:00"
+      "quote_time_utc": "2026-12-15T21:00:00+00:00"
     },
     {
       "symbol": "XLV",
@@ -47,7 +47,7 @@
       "price": 178.4,
       "chg_1d_pct": -0.59,
       "mom_5d_pct": -3.74,
-      "quote_time_utc": "2026-12-14T21:00:00+00:00"
+      "quote_time_utc": "2026-12-15T21:00:00+00:00"
     },
     {
       "symbol": "XLI",
@@ -55,7 +55,7 @@
       "price": 162.15,
       "chg_1d_pct": -0.84,
       "mom_5d_pct": -2.85,
-      "quote_time_utc": "2026-12-14T21:00:00+00:00"
+      "quote_time_utc": "2026-12-15T21:00:00+00:00"
     },
     {
       "symbol": "XLE",
@@ -63,7 +63,7 @@
       "price": 58.28,
       "chg_1d_pct": -0.92,
       "mom_5d_pct": -6.74,
-      "quote_time_utc": "2026-12-14T21:00:00+00:00"
+      "quote_time_utc": "2026-12-15T21:00:00+00:00"
     },
     {
       "symbol": "XLF",
@@ -71,7 +71,7 @@
       "price": 53.66,
       "chg_1d_pct": -1.2,
       "mom_5d_pct": -4.6,
-      "quote_time_utc": "2026-12-14T21:00:00+00:00"
+      "quote_time_utc": "2026-12-15T21:00:00+00:00"
     },
     {
       "symbol": "XLB",
@@ -79,7 +79,7 @@
       "price": 49.1,
       "chg_1d_pct": -1.52,
       "mom_5d_pct": -5.07,
-      "quote_time_utc": "2026-12-14T21:00:00+00:00"
+      "quote_time_utc": "2026-12-15T21:00:00+00:00"
     },
     {
       "symbol": "XLK",
@@ -87,7 +87,7 @@
       "price": 153.19,
       "chg_1d_pct": -1.85,
       "mom_5d_pct": -2.57,
-      "quote_time_utc": "2026-12-14T21:00:00+00:00"
+      "quote_time_utc": "2026-12-15T21:00:00+00:00"
     },
     {
       "symbol": "XLC",
@@ -95,7 +95,7 @@
       "price": 108.85,
       "chg_1d_pct": -1.92,
       "mom_5d_pct": -0.96,
-      "quote_time_utc": "2026-12-14T21:00:00+00:00"
+      "quote_time_utc": "2026-12-15T21:00:00+00:00"
     }
   ]
 }
