@@ -1,148 +1,73 @@
 {
- "generated_at": "2026-12-15T08:48:56.060035+00:00",
+ "generated_at": "2026-12-16T05:07:07.854008+00:00",
  "universe": "US-listed, price >= $5, |move| >= 3% (premarket: no volume filter)",
  "top_movers": [
   {
-   "symbol": "INTC",
-   "pct_change": -5.2,
-   "price": 51.82,
-   "market_cap": "275,423,300,000",
-   "direction": "down"
-  },
-  {
-   "symbol": "TXN",
-   "pct_change": -5.1,
-   "price": 261.8,
-   "market_cap": "239,225,068,729",
-   "direction": "down"
-  },
-  {
-   "symbol": "KLAC",
-   "pct_change": -4.8,
-   "price": 135.3,
-   "market_cap": "176,290,817,456",
-   "direction": "down"
-  },
-  {
-   "symbol": "QCOM",
-   "pct_change": -4.7,
-   "price": 148.34,
-   "market_cap": "158,723,800,000",
-   "direction": "down"
-  },
-  {
-   "symbol": "BHP",
-   "pct_change": -4.4,
-   "price": 70.7,
-   "market_cap": "179,738,558,650",
-   "direction": "down"
-  },
-  {
-   "symbol": "LRCX",
-   "pct_change": -4.2,
-   "price": 174.44,
-   "market_cap": "217,905,389,240",
-   "direction": "down"
-  },
-  {
-   "symbol": "NFLX",
-   "pct_change": -4.1,
-   "price": 59.38,
-   "market_cap": "243,833,632,120",
-   "direction": "down"
-  },
-  {
-   "symbol": "AMAT",
-   "pct_change": -4.1,
-   "price": 297.04,
-   "market_cap": "233,808,373,690",
-   "direction": "down"
-  },
-  {
-   "symbol": "META",
-   "pct_change": -4.0,
-   "price": 659.07,
-   "market_cap": "1,684,741,922,615",
-   "direction": "down"
-  },
-  {
-   "symbol": "GILD",
-   "pct_change": -4.0,
-   "price": 159.64,
-   "market_cap": "198,006,416,000",
-   "direction": "down"
-  },
-  {
-   "symbol": "TSLA",
-   "pct_change": 3.8,
-   "price": 362.43,
-   "market_cap": "1,432,598,062,369",
+   "symbol": "ORCL",
+   "pct_change": 9.9,
+   "price": 108.36,
+   "market_cap": "327,636,914,280",
    "direction": "up"
   },
   {
    "symbol": "SKHY",
-   "pct_change": -3.7,
-   "price": 124.1,
-   "market_cap": "904,522,085,500",
+   "pct_change": -5.4,
+   "price": 117.45,
+   "market_cap": "856,052,529,750",
    "direction": "down"
   },
   {
-   "symbol": "PEP",
-   "pct_change": 3.6,
-   "price": 138.81,
-   "market_cap": "191,343,499,570",
+   "symbol": "ANT",
+   "pct_change": 4.9,
+   "price": 129.22,
+   "market_cap": "1,708,242,174,905",
    "direction": "up"
   },
   {
-   "symbol": "ADI",
-   "pct_change": -3.5,
-   "price": 326.71,
-   "market_cap": "157,695,210,891",
-   "direction": "down"
-  },
-  {
-   "symbol": "ASML",
-   "pct_change": -3.2,
-   "price": 1271.18,
-   "market_cap": "489,935,227,395",
-   "direction": "down"
-  },
-  {
-   "symbol": "ARM",
-   "pct_change": -3.2,
-   "price": 151.85,
-   "market_cap": "161,576,790,016",
-   "direction": "down"
-  },
-  {
    "symbol": "NVDA",
-   "pct_change": -3.1,
-   "price": 123.55,
-   "market_cap": "2,965,200,000,000",
+   "pct_change": -3.6,
+   "price": 119.13,
+   "market_cap": "2,859,120,000,000",
+   "direction": "down"
+  },
+  {
+   "symbol": "AXP",
+   "pct_change": -3.5,
+   "price": 289.6,
+   "market_cap": "194,191,797,358",
+   "direction": "down"
+  },
+  {
+   "symbol": "APH",
+   "pct_change": -3.3,
+   "price": 70.38,
+   "market_cap": "173,786,602,411",
+   "direction": "down"
+  },
+  {
+   "symbol": "XOM",
+   "pct_change": -3.0,
+   "price": 146.66,
+   "market_cap": "598,258,763,637",
    "direction": "down"
   }
  ],
  "setup_routing": {
   "setup_a_candidates": [
-   "TSLA",
-   "PEP"
+   "ORCL",
+   "ANT"
   ],
   "setup_b_candidates": [
-   "TSLA",
-   "PEP"
+   "ORCL",
+   "ANT"
   ],
   "setup_c_candidates": [
-   "INTC",
-   "TXN",
-   "KLAC",
-   "QCOM",
-   "BHP",
-   "LRCX",
-   "NFLX",
-   "AMAT",
-   "META",
-   "GILD"
+   "SKHY",
+   "NVDA",
+   "AXP",
+   "APH",
+   "XOM"
   ]
  },
- "count": 17
+ "count": 7
 }
