@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-17",
+  "built_at": "2026-12-17T09:18:12.606822-08:00",
+  "source": "https://stockanalysis.com/markets/premarket/",
+  "names": [
+    {
+      "ticker": "WOLF",
+      "name": "Wolfspeed, Inc.",
+      "pct": 31.33,
+      "price": 28.42,
+      "volume": 2092603,
+      "mcap": "1.58B"
+    },
+    {
+      "ticker": "MRNA",
+      "name": "Moderna, Inc.",
+      "pct": 20.14,
+      "price": 265.3,
+      "volume": 6196858,
+      "mcap": "110.66B"
+    }
+  ]
+}
