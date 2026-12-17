@@ -1,73 +1,11 @@
 {
- "generated_at": "2026-12-16T20:22:00.484492+00:00",
+ "generated_at": "2026-12-17T17:16:23.679110+00:00",
  "universe": "US-listed, price >= $5, |move| >= 3% (premarket: no volume filter)",
- "top_movers": [
-  {
-   "symbol": "ORCL",
-   "pct_change": 9.9,
-   "price": 108.36,
-   "market_cap": "327,636,914,280",
-   "direction": "up"
-  },
-  {
-   "symbol": "SKHY",
-   "pct_change": -5.4,
-   "price": 117.45,
-   "market_cap": "856,052,529,750",
-   "direction": "down"
-  },
-  {
-   "symbol": "ANT",
-   "pct_change": 4.9,
-   "price": 129.22,
-   "market_cap": "1,708,242,174,905",
-   "direction": "up"
-  },
-  {
-   "symbol": "NVDA",
-   "pct_change": -3.6,
-   "price": 119.13,
-   "market_cap": "2,859,120,000,000",
-   "direction": "down"
-  },
-  {
-   "symbol": "AXP",
-   "pct_change": -3.5,
-   "price": 289.6,
-   "market_cap": "194,191,797,358",
-   "direction": "down"
-  },
-  {
-   "symbol": "APH",
-   "pct_change": -3.3,
-   "price": 70.38,
-   "market_cap": "173,786,602,411",
-   "direction": "down"
-  },
-  {
-   "symbol": "XOM",
-   "pct_change": -3.0,
-   "price": 146.66,
-   "market_cap": "598,258,763,637",
-   "direction": "down"
-  }
- ],
+ "top_movers": [],
  "setup_routing": {
-  "setup_a_candidates": [
-   "ORCL",
-   "ANT"
-  ],
-  "setup_b_candidates": [
-   "ORCL",
-   "ANT"
-  ],
-  "setup_c_candidates": [
-   "SKHY",
-   "NVDA",
-   "AXP",
-   "APH",
-   "XOM"
-  ]
+  "setup_a_candidates": [],
+  "setup_b_candidates": [],
+  "setup_c_candidates": []
  },
- "count": 7
+ "count": 0
 }
