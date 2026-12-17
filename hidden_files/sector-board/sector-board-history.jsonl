@@ -47,3 +47,4 @@
 {"t": "2026-12-15T10:12:46+00:00", "status": "ok", "breadth": {"advancers": 2, "decliners": 9, "avg_chg_1d_pct": -0.75, "read": "broad selloff"}, "top3": ["XLU", "XLY", "XLRE"], "bottom3": ["XLB", "XLK", "XLC"]}
 {"t": "2026-12-16T06:03:29+00:00", "status": "ok", "breadth": {"advancers": 2, "decliners": 9, "avg_chg_1d_pct": -0.75, "read": "broad selloff"}, "top3": ["XLU", "XLY", "XLRE"], "bottom3": ["XLB", "XLK", "XLC"]}
 {"t": "2026-12-16T21:17:08+00:00", "status": "ok", "breadth": {"advancers": 8, "decliners": 3, "avg_chg_1d_pct": 0.52, "read": "mixed / narrow"}, "top3": ["XLK", "XLC", "XLF"], "bottom3": ["XLB", "XLP", "XLY"]}
+{"t": "2026-12-17T17:59:52+00:00", "status": "ok", "breadth": {"advancers": 11, "decliners": 0, "avg_chg_1d_pct": 1.73, "read": "broad rally"}, "top3": ["XLK", "XLE", "XLI"], "bottom3": ["XLRE", "XLV", "XLP"]}
