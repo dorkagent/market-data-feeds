@@ -1,22 +1,29 @@
 {
  "subreddit": "options",
- "generated_at": "2026-12-16T21:16:16.865449+00:00",
+ "generated_at": "2026-12-17T17:59:37.130515+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-11-06T16:59:35+00:00",
+ "window_start": "2026-11-08T07:07:58+00:00",
  "top_tickers": [
   {
-   "ticker": "SPY",
-   "mentions": 19,
-   "bull": 12,
-   "bear": 13,
-   "engagement": 600
+   "ticker": "NVDA",
+   "mentions": 20,
+   "bull": 8,
+   "bear": 12,
+   "engagement": 2241
   },
   {
-   "ticker": "NVDA",
-   "mentions": 19,
-   "bull": 7,
+   "ticker": "SPY",
+   "mentions": 18,
+   "bull": 11,
    "bear": 12,
-   "engagement": 2223
+   "engagement": 574
+  },
+  {
+   "ticker": "QQQ",
+   "mentions": 6,
+   "bull": 3,
+   "bear": 5,
+   "engagement": 59
   },
   {
    "ticker": "ORCL",
@@ -30,14 +37,7 @@
    "mentions": 5,
    "bull": 0,
    "bear": 1,
-   "engagement": 37
-  },
-  {
-   "ticker": "QQQ",
-   "mentions": 5,
-   "bull": 3,
-   "bear": 4,
-   "engagement": 57
+   "engagement": 41
   },
   {
    "ticker": "TSLA",
@@ -52,13 +52,6 @@
    "bull": 2,
    "bear": 1,
    "engagement": 14
-  },
-  {
-   "ticker": "MSTR",
-   "mentions": 2,
-   "bull": 2,
-   "bear": 2,
-   "engagement": 7
   },
   {
    "ticker": "BTC",
@@ -103,7 +96,14 @@
    "engagement": 246
   },
   {
-   "ticker": "SNOW",
+   "ticker": "MSTR",
+   "mentions": 1,
+   "bull": 1,
+   "bear": 1,
+   "engagement": 1
+  },
+  {
+   "ticker": "OKTA",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
@@ -117,7 +117,7 @@
    "engagement": 2
   },
   {
-   "ticker": "OKTA",
+   "ticker": "SNOW",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
@@ -154,6 +154,13 @@
    "url": "https://www.reddit.com/r/options/comments/1y8mah2/"
   },
   {
+   "title": "my 71 yo mom has been selling puts on dividend stocks since 2020, she's up more than me",
+   "score": 464,
+   "num_comments": 57,
+   "created_utc": 1797493381,
+   "url": "https://www.reddit.com/r/options/comments/1ymx2y1/"
+  },
+  {
    "title": "NVDA puts in the aftermarket, millionaires were made",
    "score": 306,
    "num_comments": 60,
@@ -175,6 +182,13 @@
    "url": "https://www.reddit.com/r/options/comments/1xwio6f/"
   },
   {
+   "title": "I'm making money selling 0dtes. Wake me up from my dream",
+   "score": 260,
+   "num_comments": 125,
+   "created_utc": 1796872744,
+   "url": "https://www.reddit.com/r/options/comments/1yh8ney/"
+  },
+  {
    "title": "My friend made $15k in one month buying NVDA LEAPS and now thinks he's figured out the stock market.",
    "score": 224,
    "num_comments": 89,
@@ -187,13 +201,6 @@
    "num_comments": 160,
    "created_utc": 1794759649,
    "url": "https://www.reddit.com/r/options/comments/1xwzk8u/"
-  },
-  {
-   "title": "I'm making money selling 0dtes. Wake me up from my dream",
-   "score": 181,
-   "num_comments": 101,
-   "created_utc": 1796872744,
-   "url": "https://www.reddit.com/r/options/comments/1yh8ney/"
   },
   {
    "title": "Anthropic (ANT) options to begin trading Monday",
@@ -243,13 +250,6 @@
    "num_comments": 96,
    "created_utc": 1794371327,
    "url": "https://www.reddit.com/r/options/comments/1xt8fjz/"
-  },
-  {
-   "title": "If your goal is to collect premium, the short strangle is the best way to do it. Prove me wrong",
-   "score": 103,
-   "num_comments": 117,
-   "created_utc": 1794253354,
-   "url": "https://www.reddit.com/r/options/comments/1xs1jtp/"
   }
  ]
 }

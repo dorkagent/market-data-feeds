@@ -1,8 +1,8 @@
 {
  "subreddit": "investing",
- "generated_at": "2026-12-16T21:14:57.504069+00:00",
+ "generated_at": "2026-12-17T17:58:17.172196+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-11-29T05:09:47+00:00",
+ "window_start": "2026-11-30T03:50:55+00:00",
  "top_tickers": [
   {
    "ticker": "NVDA",
@@ -13,10 +13,10 @@
   },
   {
    "ticker": "SPY",
-   "mentions": 3,
-   "bull": 1,
+   "mentions": 4,
+   "bull": 2,
    "bear": 0,
-   "engagement": 94
+   "engagement": 95
   },
   {
    "ticker": "QQQ",
@@ -33,18 +33,18 @@
    "engagement": 5
   },
   {
-   "ticker": "NFLX",
-   "mentions": 2,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 16
-  },
-  {
    "ticker": "AMD",
    "mentions": 2,
    "bull": 0,
    "bear": 0,
    "engagement": 40
+  },
+  {
+   "ticker": "NFLX",
+   "mentions": 2,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 16
   },
   {
    "ticker": "GGGOF",
@@ -54,21 +54,7 @@
    "engagement": 15
   },
   {
-   "ticker": "SPYI",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 1,
-   "engagement": 51
-  },
-  {
    "ticker": "ET",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 1,
-   "engagement": 51
-  },
-  {
-   "ticker": "MAIN",
    "mentions": 1,
    "bull": 0,
    "bear": 1,
@@ -82,14 +68,28 @@
    "engagement": 51
   },
   {
-   "ticker": "SGOV",
+   "ticker": "QQQI",
    "mentions": 1,
    "bull": 0,
    "bear": 1,
    "engagement": 51
   },
   {
-   "ticker": "QQQI",
+   "ticker": "SPYI",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 1,
+   "engagement": 51
+  },
+  {
+   "ticker": "MAIN",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 1,
+   "engagement": 51
+  },
+  {
+   "ticker": "SGOV",
    "mentions": 1,
    "bull": 0,
    "bear": 1,
@@ -110,14 +110,14 @@
    "engagement": 1
   },
   {
-   "ticker": "EXPD",
+   "ticker": "CAH",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
    "engagement": 1
   },
   {
-   "ticker": "CAH",
+   "ticker": "EXPD",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
@@ -138,7 +138,7 @@
    "engagement": 1
   },
   {
-   "ticker": "ALGN",
+   "ticker": "PLTR",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
@@ -224,13 +224,6 @@
    "url": "https://www.reddit.com/r/investing/comments/1yfgddq/"
   },
   {
-   "title": "If AI breaks encryption will buying physical assets help?",
-   "score": 297,
-   "num_comments": 399,
-   "created_utc": 1796006308,
-   "url": "https://www.reddit.com/r/investing/comments/1y8wo31/"
-  },
-  {
    "title": "For the first time, Sunday night is opening night for Nasdaq and NYSE Arca\u2019s new 23-hour trading week. Here\u2019s what changes tonight",
    "score": 294,
    "num_comments": 68,
@@ -250,6 +243,13 @@
    "num_comments": 590,
    "created_utc": 1796669145,
    "url": "https://www.reddit.com/r/investing/comments/1yfb3jv/"
+  },
+  {
+   "title": "Fed\u2019s Waller Says He Read Trump\u2019s Email and Then Deleted It",
+   "score": 271,
+   "num_comments": 33,
+   "created_utc": 1797047714,
+   "url": "https://www.reddit.com/r/investing/comments/1yiun90/"
   }
  ]
 }

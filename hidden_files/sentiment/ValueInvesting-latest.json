@@ -1,22 +1,36 @@
 {
  "subreddit": "ValueInvesting",
- "generated_at": "2026-12-16T21:15:44.468139+00:00",
+ "generated_at": "2026-12-17T17:59:00.065308+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-12-02T05:41:32+00:00",
+ "window_start": "2026-12-02T18:50:31+00:00",
  "top_tickers": [
   {
    "ticker": "NVDA",
    "mentions": 7,
    "bull": 4,
    "bear": 2,
-   "engagement": 593
+   "engagement": 612
+  },
+  {
+   "ticker": "AVGO",
+   "mentions": 5,
+   "bull": 2,
+   "bear": 0,
+   "engagement": 55
+  },
+  {
+   "ticker": "SMCI",
+   "mentions": 4,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 26
   },
   {
    "ticker": "NFLX",
    "mentions": 4,
    "bull": 2,
-   "bear": 1,
-   "engagement": 257
+   "bear": 2,
+   "engagement": 290
   },
   {
    "ticker": "TSLA",
@@ -26,32 +40,32 @@
    "engagement": 12
   },
   {
-   "ticker": "AVGO",
-   "mentions": 4,
-   "bull": 2,
-   "bear": 0,
-   "engagement": 54
-  },
-  {
    "ticker": "RDDT",
    "mentions": 3,
    "bull": 3,
    "bear": 3,
-   "engagement": 280
+   "engagement": 299
   },
   {
-   "ticker": "SMCI",
-   "mentions": 3,
+   "ticker": "GOOG",
+   "mentions": 2,
+   "bull": 1,
+   "bear": 0,
+   "engagement": 39
+  },
+  {
+   "ticker": "GOOGL",
+   "mentions": 2,
    "bull": 0,
    "bear": 0,
-   "engagement": 25
+   "engagement": 783
   },
   {
    "ticker": "ORCL",
    "mentions": 2,
    "bull": 0,
-   "bear": 0,
-   "engagement": 3
+   "bear": 1,
+   "engagement": 11
   },
   {
    "ticker": "META",
@@ -68,18 +82,39 @@
    "engagement": 117
   },
   {
-   "ticker": "SKYH",
+   "ticker": "MU",
    "mentions": 1,
    "bull": 1,
    "bear": 0,
    "engagement": 1
   },
   {
+   "ticker": "FELE",
+   "mentions": 1,
+   "bull": 1,
+   "bear": 1,
+   "engagement": 1
+  },
+  {
+   "ticker": "CHGG",
+   "mentions": 1,
+   "bull": 1,
+   "bear": 0,
+   "engagement": 8
+  },
+  {
+   "ticker": "SKYH",
+   "mentions": 1,
+   "bull": 1,
+   "bear": 0,
+   "engagement": 2
+  },
+  {
    "ticker": "CRCL",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
-   "engagement": 6
+   "engagement": 13
   },
   {
    "ticker": "INTU",
@@ -89,25 +124,18 @@
    "engagement": 8
   },
   {
-   "ticker": "GOOGL",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 590
-  },
-  {
    "ticker": "UBER",
    "mentions": 1,
    "bull": 1,
    "bear": 0,
-   "engagement": 133
+   "engagement": 158
   },
   {
    "ticker": "PFE",
    "mentions": 1,
    "bull": 1,
    "bear": 0,
-   "engagement": 62
+   "engagement": 66
   },
   {
    "ticker": "PYPL",
@@ -115,43 +143,15 @@
    "bull": 1,
    "bear": 1,
    "engagement": 38
-  },
-  {
-   "ticker": "MET",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 1,
-   "engagement": 8
-  },
-  {
-   "ticker": "OPY",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 22
-  },
-  {
-   "ticker": "BRBR",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 12
-  },
-  {
-   "ticker": "GOOG",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 35
   }
  ],
  "top_posts": [
   {
-   "title": "Buffett's $20B Japan trick",
-   "score": 1238,
-   "num_comments": 110,
-   "created_utc": 1796216842,
-   "url": "https://www.reddit.com/r/ValueInvesting/comments/1yay455/"
+   "title": "$GOOGL is a no brainer at this price",
+   "score": 416,
+   "num_comments": 363,
+   "created_utc": 1797387700,
+   "url": "https://www.reddit.com/r/ValueInvesting/comments/1yly6lq/"
   },
   {
    "title": "Warren Buffett said the most important financial decision you can make has nothing to do with the stock market",
@@ -175,25 +175,11 @@
    "url": "https://www.reddit.com/r/ValueInvesting/comments/1yc658p/"
   },
   {
-   "title": "$GOOGL is a no brainer at this price",
-   "score": 299,
-   "num_comments": 291,
-   "created_utc": 1797387700,
-   "url": "https://www.reddit.com/r/ValueInvesting/comments/1yly6lq/"
-  },
-  {
    "title": "Anthropic and OpenAI are going to end up as the Rogers, Bell, and Telus of AI",
    "score": 296,
    "num_comments": 117,
    "created_utc": 1796428945,
    "url": "https://www.reddit.com/r/ValueInvesting/comments/1yd3fjy/"
-  },
-  {
-   "title": "Right now, Apple's home page is a tribute to Warren Buffett",
-   "score": 262,
-   "num_comments": 13,
-   "created_utc": 1796221823,
-   "url": "https://www.reddit.com/r/ValueInvesting/comments/1yb01ge/"
   },
   {
    "title": "GOOG PE IS NOT 14!!!",
@@ -204,8 +190,8 @@
   },
   {
    "title": "Why is Google trading below 52 week low at 260$?",
-   "score": 218,
-   "num_comments": 315,
+   "score": 233,
+   "num_comments": 322,
    "created_utc": 1797359072,
    "url": "https://www.reddit.com/r/ValueInvesting/comments/1ylne9x/"
   },
@@ -238,18 +224,32 @@
    "url": "https://www.reddit.com/r/ValueInvesting/comments/1yc054i/"
   },
   {
-   "title": "I invested in AXP just because Buffet did and I am up by 30 times.",
-   "score": 137,
-   "num_comments": 44,
-   "created_utc": 1796236364,
-   "url": "https://www.reddit.com/r/ValueInvesting/comments/1yb6lom/"
-  },
-  {
    "title": "The Fed projects two more rate hikes in 2027. Time to rethink your portfolio?",
    "score": 134,
    "num_comments": 111,
    "created_utc": 1796851353,
    "url": "https://www.reddit.com/r/ValueInvesting/comments/1yh1bhu/"
+  },
+  {
+   "title": "6 weeks ago I posted here that Google was still too expensive. Around $260, I am opening a position ($350 PT)",
+   "score": 131,
+   "num_comments": 76,
+   "created_utc": 1797070575,
+   "url": "https://www.reddit.com/r/ValueInvesting/comments/1yj0q60/"
+  },
+  {
+   "title": "Sold all my stocks",
+   "score": 129,
+   "num_comments": 99,
+   "created_utc": 1796921454,
+   "url": "https://www.reddit.com/r/ValueInvesting/comments/1yhneqq/"
+  },
+  {
+   "title": "Lynch said: Invest in the best company in the worst industry. Let\u2019s discuss.",
+   "score": 125,
+   "num_comments": 68,
+   "created_utc": 1797396785,
+   "url": "https://www.reddit.com/r/ValueInvesting/comments/1ym13y5/"
   }
  ]
 }

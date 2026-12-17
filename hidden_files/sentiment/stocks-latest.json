@@ -1,15 +1,15 @@
 {
  "subreddit": "stocks",
- "generated_at": "2026-12-16T21:15:19.275404+00:00",
+ "generated_at": "2026-12-17T17:58:28.384972+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-12-04T13:15:56+00:00",
+ "window_start": "2026-12-05T08:45:07+00:00",
  "top_tickers": [
   {
    "ticker": "NVDA",
-   "mentions": 22,
+   "mentions": 23,
    "bull": 8,
    "bear": 7,
-   "engagement": 2326
+   "engagement": 2327
   },
   {
    "ticker": "SPY",
@@ -20,10 +20,10 @@
   },
   {
    "ticker": "ORCL",
-   "mentions": 4,
-   "bull": 0,
+   "mentions": 5,
+   "bull": 1,
    "bear": 1,
-   "engagement": 67
+   "engagement": 373
   },
   {
    "ticker": "ANT",
@@ -33,13 +33,6 @@
    "engagement": 73
   },
   {
-   "ticker": "MSFT",
-   "mentions": 3,
-   "bull": 1,
-   "bear": 1,
-   "engagement": 103
-  },
-  {
    "ticker": "SMCI",
    "mentions": 3,
    "bull": 0,
@@ -47,11 +40,32 @@
    "engagement": 4
   },
   {
+   "ticker": "MRNA",
+   "mentions": 2,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 94
+  },
+  {
+   "ticker": "CRWV",
+   "mentions": 2,
+   "bull": 1,
+   "bear": 0,
+   "engagement": 65
+  },
+  {
    "ticker": "PUMP",
    "mentions": 2,
    "bull": 0,
    "bear": 0,
    "engagement": 2
+  },
+  {
+   "ticker": "MSFT",
+   "mentions": 2,
+   "bull": 1,
+   "bear": 1,
+   "engagement": 103
   },
   {
    "ticker": "NFLX",
@@ -89,6 +103,13 @@
    "engagement": 71
   },
   {
+   "ticker": "ETH",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 1
+  },
+  {
    "ticker": "AMC",
    "mentions": 1,
    "bull": 0,
@@ -122,27 +143,6 @@
    "bull": 0,
    "bear": 0,
    "engagement": 61
-  },
-  {
-   "ticker": "ACHR",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 1
-  },
-  {
-   "ticker": "NQ",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 1,
-   "engagement": 596
-  },
-  {
-   "ticker": "HHH",
-   "mentions": 1,
-   "bull": 1,
-   "bear": 1,
-   "engagement": 33
   }
  ],
  "top_posts": [
@@ -162,17 +162,24 @@
   },
   {
    "title": "Kash Patel bought risky chip stock fund the day Trump paused tariffs",
-   "score": 1732,
-   "num_comments": 67,
+   "score": 2005,
+   "num_comments": 74,
    "created_utc": 1796879970,
    "url": "https://www.reddit.com/r/stocks/comments/1yhaudh/"
   },
   {
    "title": "Dow tumbles nearly 800 points and wipes out 2026 gains as Nvidia shares drop",
-   "score": 1697,
-   "num_comments": 457,
+   "score": 1721,
+   "num_comments": 464,
    "created_utc": 1797368818,
    "url": "https://www.reddit.com/r/stocks/comments/1ylrdbv/"
+  },
+  {
+   "title": "Nvidia's Huang discloses more foreign affairs, deepening security concerns",
+   "score": 1353,
+   "num_comments": 297,
+   "created_utc": 1797392727,
+   "url": "https://www.reddit.com/r/stocks/comments/1ylzudz/"
   },
   {
    "title": "Breaking: Attorney General Blanche says DOJ has no evidence Nvidia or Jensen Huang committed crimes",
@@ -180,20 +187,6 @@
    "num_comments": 377,
    "created_utc": 1796572675,
    "url": "https://www.reddit.com/r/stocks/comments/1yedcdl/"
-  },
-  {
-   "title": "Nvidia's Huang discloses more foreign affairs, deepening security concerns",
-   "score": 1120,
-   "num_comments": 262,
-   "created_utc": 1797392727,
-   "url": "https://www.reddit.com/r/stocks/comments/1ylzudz/"
-  },
-  {
-   "title": "U.S. payrolls unexpectedly fell by 6,000 in November; unemployment rate at 4%",
-   "score": 1080,
-   "num_comments": 272,
-   "created_utc": 1796391372,
-   "url": "https://www.reddit.com/r/stocks/comments/1ycob2z/"
   },
   {
    "title": "Anthropic Is Now Valued at $2.31 Trillion while NVIDIA\u2019s Valuation is down to $3.07 Trillion.",
@@ -224,9 +217,16 @@
    "url": "https://www.reddit.com/r/stocks/comments/1ydp6j3/"
   },
   {
+   "title": "Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
+   "score": 720,
+   "num_comments": 96,
+   "created_utc": 1797440667,
+   "url": "https://www.reddit.com/r/stocks/comments/1ymeouf/"
+  },
+  {
    "title": "NVIDIA files 10-Q, Jensen reduced his annual salary to $1",
-   "score": 692,
-   "num_comments": 238,
+   "score": 702,
+   "num_comments": 240,
    "created_utc": 1796853097,
    "url": "https://www.reddit.com/r/stocks/comments/1yh1yjs/"
   },
