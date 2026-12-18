@@ -1,15 +1,15 @@
 {
  "subreddit": "wallstreetbets",
- "generated_at": "2026-12-17T17:57:59.085784+00:00",
+ "generated_at": "2026-12-18T17:45:56.654108+00:00",
  "posts_analyzed": 500,
- "window_start": "2026-12-14T19:14:15+00:00",
+ "window_start": "2026-12-14T19:36:16+00:00",
  "top_tickers": [
   {
    "ticker": "NVDA",
-   "mentions": 19,
+   "mentions": 20,
    "bull": 4,
    "bear": 2,
-   "engagement": 92
+   "engagement": 93
   },
   {
    "ticker": "TSLA",
@@ -68,13 +68,6 @@
    "engagement": 0
   },
   {
-   "ticker": "QQQ",
-   "mentions": 2,
-   "bull": 1,
-   "bear": 1,
-   "engagement": 42
-  },
-  {
    "ticker": "MSTR",
    "mentions": 2,
    "bull": 1,
@@ -108,6 +101,13 @@
    "bull": 2,
    "bear": 2,
    "engagement": 35
+  },
+  {
+   "ticker": "GME",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 1
   },
   {
    "ticker": "MRNA",
@@ -159,13 +159,6 @@
    "num_comments": 992,
    "created_utc": 1797395077,
    "url": "https://www.reddit.com/r/wallstreetbets/comments/1ym0lc0/"
-  },
-  {
-   "title": "Billionaire Warren Buffett leaves money for his family and all the longtime employees at his HQ",
-   "score": 13794,
-   "num_comments": 1371,
-   "created_utc": 1797276292,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1ykvoaf/"
   },
   {
    "title": "Nvidia stock sinks further, erases 50% of its market cap value since October peak",
@@ -250,6 +243,13 @@
    "num_comments": 1007,
    "created_utc": 1797276976,
    "url": "https://www.reddit.com/r/wallstreetbets/comments/1ykvye5/"
+  },
+  {
+   "title": "Oracle stock pops on earnings beat and 80% jump in cloud revenue",
+   "score": 1819,
+   "num_comments": 317,
+   "created_utc": 1797283510,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1ykymsn/"
   }
  ]
 }
