@@ -1,6 +1,6 @@
 {
  "subreddit": "investing",
- "generated_at": "2026-12-18T17:46:07.273729+00:00",
+ "generated_at": "2026-12-19T17:12:21.420506+00:00",
  "posts_analyzed": 500,
  "window_start": "2026-11-30T04:39:22+00:00",
  "top_tickers": [
@@ -33,18 +33,18 @@
    "engagement": 5
   },
   {
-   "ticker": "AMD",
-   "mentions": 2,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 40
-  },
-  {
    "ticker": "NFLX",
    "mentions": 2,
    "bull": 0,
    "bear": 0,
    "engagement": 16
+  },
+  {
+   "ticker": "AMD",
+   "mentions": 2,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 40
   },
   {
    "ticker": "GGGOF",
@@ -54,27 +54,6 @@
    "engagement": 15
   },
   {
-   "ticker": "SGOV",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 1,
-   "engagement": 51
-  },
-  {
-   "ticker": "NRIM",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 1,
-   "engagement": 51
-  },
-  {
-   "ticker": "ET",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 1,
-   "engagement": 51
-  },
-  {
    "ticker": "QQQI",
    "mentions": 1,
    "bull": 0,
@@ -82,7 +61,7 @@
    "engagement": 51
   },
   {
-   "ticker": "SPYI",
+   "ticker": "SGOV",
    "mentions": 1,
    "bull": 0,
    "bear": 1,
@@ -96,21 +75,28 @@
    "engagement": 51
   },
   {
+   "ticker": "SPYI",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 1,
+   "engagement": 51
+  },
+  {
+   "ticker": "ET",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 1,
+   "engagement": 51
+  },
+  {
+   "ticker": "NRIM",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 1,
+   "engagement": 51
+  },
+  {
    "ticker": "BYND",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 1
-  },
-  {
-   "ticker": "DRS",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 1
-  },
-  {
-   "ticker": "WDC",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
@@ -124,7 +110,14 @@
    "engagement": 1
   },
   {
-   "ticker": "EXPD",
+   "ticker": "WDC",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 1
+  },
+  {
+   "ticker": "DRS",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
@@ -138,7 +131,14 @@
    "engagement": 1
   },
   {
-   "ticker": "SNDK",
+   "ticker": "EXPD",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 1
+  },
+  {
+   "ticker": "PLTR",
    "mentions": 1,
    "bull": 0,
    "bear": 0,

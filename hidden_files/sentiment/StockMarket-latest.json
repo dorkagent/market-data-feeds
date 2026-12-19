@@ -1,6 +1,6 @@
 {
  "subreddit": "StockMarket",
- "generated_at": "2026-12-18T17:46:27.763692+00:00",
+ "generated_at": "2026-12-19T17:12:42.409962+00:00",
  "posts_analyzed": 500,
  "window_start": "2026-11-20T16:36:37+00:00",
  "top_tickers": [
@@ -33,27 +33,6 @@
    "engagement": 1
   },
   {
-   "ticker": "SGOV",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 1,
-   "engagement": 38
-  },
-  {
-   "ticker": "NRIM",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 1,
-   "engagement": 38
-  },
-  {
-   "ticker": "ET",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 1,
-   "engagement": 38
-  },
-  {
    "ticker": "QQQI",
    "mentions": 1,
    "bull": 0,
@@ -61,7 +40,7 @@
    "engagement": 38
   },
   {
-   "ticker": "SPYI",
+   "ticker": "SGOV",
    "mentions": 1,
    "bull": 0,
    "bear": 1,
@@ -75,6 +54,27 @@
    "engagement": 38
   },
   {
+   "ticker": "SPYI",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 1,
+   "engagement": 38
+  },
+  {
+   "ticker": "ET",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 1,
+   "engagement": 38
+  },
+  {
+   "ticker": "NRIM",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 1,
+   "engagement": 38
+  },
+  {
    "ticker": "META",
    "mentions": 1,
    "bull": 1,
@@ -82,14 +82,14 @@
    "engagement": 4
   },
   {
-   "ticker": "AAPL",
+   "ticker": "AVGO",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
    "engagement": 2
   },
   {
-   "ticker": "AVGO",
+   "ticker": "AAPL",
    "mentions": 1,
    "bull": 0,
    "bear": 0,

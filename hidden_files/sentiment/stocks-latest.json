@@ -1,6 +1,6 @@
 {
  "subreddit": "stocks",
- "generated_at": "2026-12-18T17:46:17.203930+00:00",
+ "generated_at": "2026-12-19T17:12:31.753851+00:00",
  "posts_analyzed": 500,
  "window_start": "2026-12-05T08:45:07+00:00",
  "top_tickers": [
@@ -131,14 +131,14 @@
    "engagement": 1
   },
   {
-   "ticker": "MSTR",
+   "ticker": "BTC",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
    "engagement": 61
   },
   {
-   "ticker": "BTC",
+   "ticker": "MSTR",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
