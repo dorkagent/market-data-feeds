@@ -1,6 +1,6 @@
 {
  "subreddit": "options",
- "generated_at": "2026-12-19T17:13:16.313503+00:00",
+ "generated_at": "2026-12-20T17:25:32.266821+00:00",
  "posts_analyzed": 500,
  "window_start": "2026-11-08T07:07:58+00:00",
  "top_tickers": [
@@ -61,6 +61,13 @@
    "engagement": 31
   },
   {
+   "ticker": "LEN",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 9
+  },
+  {
    "ticker": "MU",
    "mentions": 1,
    "bull": 0,
@@ -69,13 +76,6 @@
   },
   {
    "ticker": "BB",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 9
-  },
-  {
-   "ticker": "LEN",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
@@ -103,6 +103,13 @@
    "engagement": 1
   },
   {
+   "ticker": "CRM",
+   "mentions": 1,
+   "bull": 0,
+   "bear": 0,
+   "engagement": 2
+  },
+  {
    "ticker": "OKTA",
    "mentions": 1,
    "bull": 0,
@@ -118,13 +125,6 @@
   },
   {
    "ticker": "MDB",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 2
-  },
-  {
-   "ticker": "CRM",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
