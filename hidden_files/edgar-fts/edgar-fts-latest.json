@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2026-12-15T12:10:04.640549+00:00",
+  "generated_utc": "2026-12-21T22:43:07.079272+00:00",
   "note": "Context layer \u2014 informs, never triggers trades alone. Weekly 8-K/10-K/10-Q keyword radar; a hit is a flag for the news pass, not a trade signal.",
   "source": "SEC EDGAR full-text search (efts.sec.gov, keyless)",
   "status": "ok",
   "window": {
-    "startdt": "2026-12-08",
-    "enddt": "2026-12-15",
+    "startdt": "2026-12-14",
+    "enddt": "2026-12-21",
     "forms": "8-K,10-K,10-Q"
   },
   "keywords": {
@@ -20,124 +20,124 @@
       "other_sample": []
     },
     "going concern": {
-      "total_hits": 155,
+      "total_hits": 228,
       "watchlist_hits": [],
       "other_sample": [
         {
           "ticker": null,
-          "company": "Unity Forge Inc  (CIK 0002084272)",
+          "company": "Guru App Factory Corp  (GAFC)  (CIK 0001989788)",
+          "form": "10-Q",
+          "file_date": "2026-12-21",
+          "watchlist": false
+        },
+        {
+          "ticker": null,
+          "company": "VITASPRING BIOMEDICAL CO. LTD.  (VSBC)  (CIK 0001697884)",
+          "form": "10-Q",
+          "file_date": "2026-12-21",
+          "watchlist": false
+        },
+        {
+          "ticker": null,
+          "company": "Natics Corp.  (NTCS)  (CIK 0001933359)",
+          "form": "10-Q",
+          "file_date": "2026-12-16",
+          "watchlist": false
+        },
+        {
+          "ticker": null,
+          "company": "Rapid Line Inc.  (RPDL)  (CIK 0001910975)",
+          "form": "10-Q",
+          "file_date": "2026-12-21",
+          "watchlist": false
+        },
+        {
+          "ticker": null,
+          "company": "OXO, Inc  (CIK 0002107170)",
           "form": "10-K",
-          "file_date": "2026-12-08",
-          "watchlist": false
-        },
-        {
-          "ticker": null,
-          "company": "Leopard Energy, Inc.  (LEEN)  (CIK 0001230524)",
-          "form": "10-Q",
-          "file_date": "2026-12-11",
-          "watchlist": false
-        },
-        {
-          "ticker": null,
-          "company": "HONG YUAN HOLDING GROUP  (HGYN)  (CIK 0001324759)",
-          "form": "10-Q",
-          "file_date": "2026-12-10",
-          "watchlist": false
-        },
-        {
-          "ticker": null,
-          "company": "Incordex Corp.  (CIK 0001818550)",
-          "form": "10-K",
-          "file_date": "2026-12-14",
-          "watchlist": false
-        },
-        {
-          "ticker": null,
-          "company": "ProtoKinetix, Inc.  (CIK 0001128189)",
-          "form": "10-Q",
-          "file_date": "2026-12-10",
+          "file_date": "2026-12-15",
           "watchlist": false
         }
       ]
     },
     "restatement": {
-      "total_hits": 111,
+      "total_hits": 144,
       "watchlist_hits": [],
       "other_sample": [
         {
           "ticker": null,
-          "company": "NTH CYCLE HOLDINGS, INC.  (NTH, NTH-WT)  (CIK 0002102713)",
-          "form": "8-K",
-          "file_date": "2026-12-09",
-          "watchlist": false
-        },
-        {
-          "ticker": null,
-          "company": "JOHNSON OUTDOORS INC  (JOUT)  (CIK 0000788329)",
+          "company": "RF Acquisition Corp III  (RFAM, RFAMR, RFAMU)  (CIK 0002091712)",
           "form": "10-K",
-          "file_date": "2026-12-11",
+          "file_date": "2026-12-15",
           "watchlist": false
         },
         {
           "ticker": null,
-          "company": "TRIO-TECH INTERNATIONAL  (TRT)  (CIK 0000732026)",
+          "company": "Veradigm Inc.  (CIK 0001124804)",
           "form": "8-K",
-          "file_date": "2026-12-11",
+          "file_date": "2026-12-16",
           "watchlist": false
         },
         {
           "ticker": null,
-          "company": "Maison Solutions Inc.  (MSS)  (CIK 0001892292)",
+          "company": "Ocean Power Technologies, Inc.  (OPTT)  (CIK 0001378140)",
           "form": "8-K",
-          "file_date": "2026-12-14",
+          "file_date": "2026-12-21",
           "watchlist": false
         },
         {
           "ticker": null,
-          "company": "Fold Holdings, Inc.  (FLD, FLDDW)  (CIK 0001889123)",
+          "company": "DeFi Capital Markets, Inc.  (DCM)  (CIK 0000102109)",
           "form": "8-K",
-          "file_date": "2026-12-08",
+          "file_date": "2026-12-15",
+          "watchlist": false
+        },
+        {
+          "ticker": null,
+          "company": "Interactive Strength, Inc.  (TRNR)  (CIK 0001785056)",
+          "form": "8-K",
+          "file_date": "2026-12-16",
           "watchlist": false
         }
       ]
     },
     "Chapter 11": {
-      "total_hits": 10,
+      "total_hits": 40,
       "watchlist_hits": [],
       "other_sample": [
         {
           "ticker": null,
-          "company": "LiveWire Group, Inc.  (LVWR, LVWRW)  (CIK 0001898795)",
+          "company": "Innventure, Inc.  (INV, INVLQ, INVVQ)  (CIK 0002001557)",
           "form": "8-K",
-          "file_date": "2026-12-10",
+          "file_date": "2026-12-17",
           "watchlist": false
         },
         {
           "ticker": null,
-          "company": "LiveWire Group, Inc.  (LVWR, LVWRW)  (CIK 0001898795)",
+          "company": "Optimum Communications, Inc.  (OPTU)  (CIK 0001702780)",
           "form": "8-K",
-          "file_date": "2026-12-10",
+          "file_date": "2026-12-17",
           "watchlist": false
         },
         {
           "ticker": null,
-          "company": "HARLEY-DAVIDSON, INC.  (HOG)  (CIK 0000793952)",
+          "company": "MERCER INTERNATIONAL INC.  (MERCQ)  (CIK 0001333274)",
           "form": "8-K",
-          "file_date": "2026-12-10",
+          "file_date": "2026-12-17",
           "watchlist": false
         },
         {
           "ticker": null,
-          "company": "Zeo Energy Corp.  (ZEO, ZEOWW)  (CIK 0001865506)",
+          "company": "Cornerstone Building Brands, Inc.  (CIK 0000883902)",
           "form": "8-K",
-          "file_date": "2026-12-08",
+          "file_date": "2026-12-21",
           "watchlist": false
         },
         {
           "ticker": null,
-          "company": "HONG YUAN HOLDING GROUP  (HGYN)  (CIK 0001324759)",
-          "form": "10-K/A",
-          "file_date": "2026-12-14",
+          "company": "Optimum Communications, Inc.  (OPTU)  (CIK 0001702780)",
+          "form": "8-K",
+          "file_date": "2026-12-17",
           "watchlist": false
         }
       ]
