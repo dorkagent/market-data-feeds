@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-15T11:32:49.944833+00:00",
+  "fetched_at": "2026-12-21T22:08:19.721818+00:00",
   "feed": "polymarket-events",
   "events": {
     "fomc_next": {
@@ -158,29 +158,29 @@
       "event_id": "626860",
       "title": "How many Fed rate hikes in 2026?",
       "end_date": "2027-01-01T04:59:00Z",
-      "volume24h": 2152.656066,
-      "volume": 2239137.5090030003,
+      "volume24h": 0.45,
+      "volume": 2245963.973055,
       "n_markets": 6,
       "markets": [
         {
           "question": "Will 2 Fed rate hikes happen in 2026?",
-          "yes_price": 0.996,
-          "no_price": 0.004,
-          "last_trade": 0.997,
-          "volume24h": 2134.072066,
-          "volume": 387069.879291,
-          "liquidity": 37879.500424,
+          "yes_price": 0.9985,
+          "no_price": 0.0015,
+          "last_trade": 0.998,
+          "volume24h": 0.45,
+          "volume": 391901.680343,
+          "liquidity": 32115.399876948,
           "end_date": "2026-12-31T23:59:00Z",
           "closed": false
         },
         {
           "question": "Will 3 Fed rate hikes happen in 2026?",
-          "yes_price": 0.0015,
-          "no_price": 0.9985,
+          "yes_price": 0.0005,
+          "no_price": 0.9995,
           "last_trade": 0.001,
-          "volume24h": 18.584,
-          "volume": 267570.9961,
-          "liquidity": 58025.439313,
+          "volume24h": 0.0,
+          "volume": 268745.0191,
+          "liquidity": 49242.820583,
           "end_date": "2026-12-31T23:59:00Z",
           "closed": false
         },
@@ -190,8 +190,8 @@
           "no_price": 0.9995,
           "last_trade": 0.001,
           "volume24h": 0.0,
-          "volume": 104321.446478,
-          "liquidity": 55347.55729,
+          "volume": 104683.666478,
+          "liquidity": 50453.1784,
           "end_date": "2026-12-31T23:59:00Z",
           "closed": false
         },
@@ -201,8 +201,8 @@
           "no_price": 0.9995,
           "last_trade": 0.001,
           "volume24h": 0.0,
-          "volume": 91938.53499299998,
-          "liquidity": 48152.22744,
+          "volume": 92396.954993,
+          "liquidity": 47201.78973,
           "end_date": "2026-12-31T23:59:00Z",
           "closed": false
         },
@@ -231,12 +231,12 @@
       ],
       "headline": {
         "question": "Will 2 Fed rate hikes happen in 2026?",
-        "yes_price": 0.996,
-        "no_price": 0.004,
-        "last_trade": 0.997,
-        "volume24h": 2134.072066,
-        "volume": 387069.879291,
-        "liquidity": 37879.500424,
+        "yes_price": 0.9985,
+        "no_price": 0.0015,
+        "last_trade": 0.998,
+        "volume24h": 0.45,
+        "volume": 391901.680343,
+        "liquidity": 32115.399876948,
         "end_date": "2026-12-31T23:59:00Z",
         "closed": false
       }
@@ -245,18 +245,18 @@
       "event_id": "48802",
       "title": "US recession by end of 2026?",
       "end_date": "2026-12-31T00:00:00Z",
-      "volume24h": 3569.87,
-      "volume": 2647297.731749,
+      "volume24h": 7120.489509,
+      "volume": 2659557.962731,
       "n_markets": 1,
       "markets": [
         {
           "question": "US recession by end of 2026?",
           "yes_price": 0.0115,
           "no_price": 0.9885,
-          "last_trade": 0.01,
-          "volume24h": 3569.87,
-          "volume": 2647297.731749,
-          "liquidity": 142342.51855,
+          "last_trade": 0.013,
+          "volume24h": 7120.489509,
+          "volume": 2659557.962731,
+          "liquidity": 127910.724154,
           "end_date": "2027-01-31T00:00:00Z",
           "closed": false
         }
@@ -265,10 +265,10 @@
         "question": "US recession by end of 2026?",
         "yes_price": 0.0115,
         "no_price": 0.9885,
-        "last_trade": 0.01,
-        "volume24h": 3569.87,
-        "volume": 2647297.731749,
-        "liquidity": 142342.51855,
+        "last_trade": 0.013,
+        "volume24h": 7120.489509,
+        "volume": 2659557.962731,
+        "liquidity": 127910.724154,
         "end_date": "2027-01-31T00:00:00Z",
         "closed": false
       }
@@ -277,75 +277,85 @@
       "event_id": "1546268",
       "title": "November Unemployment Rate - Mexico",
       "end_date": "2026-12-24T00:00:00Z",
-      "volume24h": 2480.708961,
-      "volume": 9009.719151,
+      "volume24h": 5148.862302,
+      "volume": 20471.416298,
       "n_markets": 4,
       "markets": [
         {
           "question": "Will Mexico\u2019s November unemployment rate be less than or equal to 2.8%?",
-          "yes_price": 0.44,
-          "no_price": 0.56,
-          "last_trade": 0.46,
-          "volume24h": 1688.749294,
-          "volume": 4572.853687,
-          "liquidity": 1719.2708,
+          "yes_price": 0.565,
+          "no_price": 0.435,
+          "last_trade": 0.56,
+          "volume24h": 3055.000875,
+          "volume": 10369.767836,
+          "liquidity": 484.8293,
           "end_date": "2026-12-24T00:00:00Z",
           "closed": false
         },
         {
           "question": "Will Mexico\u2019s November unemployment rate be between 2.9% and 3.0%?",
-          "yes_price": 0.27,
-          "no_price": 0.73,
-          "last_trade": 0.35,
-          "volume24h": 502.744715,
-          "volume": 2121.70929,
-          "liquidity": 612.177,
+          "yes_price": 0.34,
+          "no_price": 0.66,
+          "last_trade": 0.29,
+          "volume24h": 1597.694249,
+          "volume": 5768.24621,
+          "liquidity": 334.2166,
           "end_date": "2026-12-24T00:00:00Z",
           "closed": false
         },
         {
           "question": "Will Mexico\u2019s November unemployment rate be between 3.1% and 3.2%?",
-          "yes_price": 0.185,
-          "no_price": 0.815,
-          "last_trade": 0.19,
-          "volume24h": 180.574952,
-          "volume": 1664.835174,
-          "liquidity": 1045.09311904,
+          "yes_price": 0.06,
+          "no_price": 0.94,
+          "last_trade": 0.12,
+          "volume24h": 319.808198,
+          "volume": 2846.657379,
+          "liquidity": 824.5183,
           "end_date": "2026-12-24T00:00:00Z",
           "closed": false
         },
         {
           "question": "Will Mexico\u2019s November unemployment rate be greater than or equal to 3.3%?",
-          "yes_price": 0.0445,
-          "no_price": 0.9555,
-          "last_trade": 0.05,
-          "volume24h": 108.64,
-          "volume": 650.321,
-          "liquidity": 821.4422,
+          "yes_price": 0.049,
+          "no_price": 0.951,
+          "last_trade": 0.057,
+          "volume24h": 176.35898,
+          "volume": 1486.744873,
+          "liquidity": 644.32975,
           "end_date": "2026-12-24T00:00:00Z",
           "closed": false
         }
       ],
       "headline": {
         "question": "Will Mexico\u2019s November unemployment rate be less than or equal to 2.8%?",
-        "yes_price": 0.44,
-        "no_price": 0.56,
-        "last_trade": 0.46,
-        "volume24h": 1688.749294,
-        "volume": 4572.853687,
-        "liquidity": 1719.2708,
+        "yes_price": 0.565,
+        "no_price": 0.435,
+        "last_trade": 0.56,
+        "volume24h": 3055.000875,
+        "volume": 10369.767836,
+        "liquidity": 484.8293,
         "end_date": "2026-12-24T00:00:00Z",
         "closed": false
       }
     }
   },
-  "flags": [],
+  "flags": [
+    {
+      "key": "jobs_next",
+      "event": "November Unemployment Rate - Mexico",
+      "market": "Will Mexico\u2019s November unemployment rate be less than or equal to 2.8%?",
+      "prev_prob_pct": 44.0,
+      "cur_prob_pct": 56.5,
+      "swing_pts": 12.5,
+      "meaning": "event-risk repricing worth noting ahead of the print; pairs with the no-trade-within-30-min-of-FOMC/CPI/jobs-print blackout rule (context, not a trigger)."
+    }
+  ],
   "note": "Context layer \u2014 informs, never triggers trades alone.",
   "probs": {
     "fomc_next": 0.0,
     "fed_dec": 0.0,
-    "rate_hikes_2026": 0.996,
+    "rate_hikes_2026": 0.9985,
     "recession_2026": 0.0115,
-    "jobs_next": 0.44
+    "jobs_next": 0.565
   }
 }

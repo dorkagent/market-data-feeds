@@ -15,3 +15,4 @@
 {"fetched_at": "2026-12-01T04:47:08.237185+00:00", "probs": {"fomc_next": 0.0, "fed_dec": 0.0205, "rate_hikes_2026": 0.951, "recession_2026": 0.023, "jobs_next": 0.345}}
 {"fetched_at": "2026-12-08T03:39:28.515625+00:00", "probs": {"fomc_next": 0.0, "fed_dec": 0.0145, "rate_hikes_2026": 0.974, "recession_2026": 0.0195}}
 {"fetched_at": "2026-12-15T11:32:49.944833+00:00", "probs": {"fomc_next": 0.0, "fed_dec": 0.0, "rate_hikes_2026": 0.996, "recession_2026": 0.0115, "jobs_next": 0.44}}
+{"fetched_at": "2026-12-21T22:08:19.721818+00:00", "probs": {"fomc_next": 0.0, "fed_dec": 0.0, "rate_hikes_2026": 0.9985, "recession_2026": 0.0115, "jobs_next": 0.565}}
