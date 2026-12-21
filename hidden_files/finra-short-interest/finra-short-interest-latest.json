@@ -1,8 +1,8 @@
 {
-  "generated_utc": "2026-12-15T12:08:07.486346+00:00",
+  "generated_utc": "2026-12-21T22:41:15.690645+00:00",
   "note": "Context layer \u2014 informs, never triggers trades alone. Biweekly short positions; unverified symbols are flagged, never trusted.",
   "source": "FINRA consolidatedShortInterest (api.finra.org keyless)",
-  "status": "ok",
+  "status": "no_new_data",
   "tickers": {
     "SPY": {
       "status": "verified",
