@@ -1,12 +1,12 @@
 {
-  "generated_utc": "2026-12-20T01:12:05.306843+00:00",
+  "generated_utc": "2026-12-21T01:23:05.729791+00:00",
   "note": "Context layer \u2014 informs, never triggers trades alone. GDELT news tone/volume; throttled from this VM \u2014 cache-first, degrades silently on 429.",
   "source": "GDELT DOC 2.1 API (keyless, cache-first, 15s pacing)",
   "status": "ok",
   "tickers": {
     "SPY": {
       "timelinetone": {
-        "error": "throttled (429)"
+        "error": "Expecting value: line 1 column 1 (char 0)"
       },
       "timelinevol": {
         "error": "throttled (429)"
@@ -19,7 +19,8 @@
         "avg_7d": -0.19,
         "min_7d": -1.19,
         "max_7d": 0.0,
-        "from_cache": false
+        "from_cache": true,
+        "stale": true
       },
       "timelinevol": {
         "points": 12,
@@ -38,7 +39,8 @@
         "avg_7d": -1.28,
         "min_7d": -4.46,
         "max_7d": 0.99,
-        "from_cache": true
+        "from_cache": true,
+        "stale": true
       },
       "timelinevol": {
         "points": 12,
@@ -61,13 +63,12 @@
         "stale": true
       },
       "timelinevol": {
-        "points": 12,
-        "latest": 0.1,
-        "avg_7d": 0.02,
+        "points": 11,
+        "latest": 0.0,
+        "avg_7d": 0.01,
         "min_7d": 0.0,
         "max_7d": 0.1,
-        "from_cache": true,
-        "stale": true
+        "from_cache": false
       }
     },
     "MSFT": {
@@ -77,7 +78,8 @@
         "avg_7d": -0.88,
         "min_7d": -3.69,
         "max_7d": 4.76,
-        "from_cache": false
+        "from_cache": true,
+        "stale": true
       },
       "timelinevol": {
         "points": 12,
@@ -85,7 +87,8 @@
         "avg_7d": 0.58,
         "min_7d": 0.0,
         "max_7d": 1.46,
-        "from_cache": false
+        "from_cache": true,
+        "stale": true
       }
     }
   },
