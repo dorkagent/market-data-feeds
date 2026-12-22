@@ -1,39 +1,11 @@
 {
  "subreddit": "stocks",
- "generated_at": "2026-12-20T17:24:55.806267+00:00",
- "posts_analyzed": 500,
- "window_start": "2026-12-05T08:45:07+00:00",
+ "generated_at": "2026-12-22T19:28:55.378548+00:00",
+ "posts_analyzed": 100,
+ "window_start": "2026-12-15T20:27:56+00:00",
  "top_tickers": [
   {
    "ticker": "NVDA",
-   "mentions": 23,
-   "bull": 8,
-   "bear": 7,
-   "engagement": 2327
-  },
-  {
-   "ticker": "SPY",
-   "mentions": 6,
-   "bull": 2,
-   "bear": 2,
-   "engagement": 84
-  },
-  {
-   "ticker": "ORCL",
-   "mentions": 5,
-   "bull": 1,
-   "bear": 1,
-   "engagement": 373
-  },
-  {
-   "ticker": "ANT",
-   "mentions": 3,
-   "bull": 3,
-   "bear": 0,
-   "engagement": 73
-  },
-  {
-   "ticker": "SMCI",
    "mentions": 3,
    "bull": 0,
    "bear": 0,
@@ -47,13 +19,6 @@
    "engagement": 186
   },
   {
-   "ticker": "CRWV",
-   "mentions": 2,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 65
-  },
-  {
    "ticker": "PUMP",
    "mentions": 2,
    "bull": 0,
@@ -61,46 +26,11 @@
    "engagement": 2
   },
   {
-   "ticker": "MSFT",
-   "mentions": 2,
-   "bull": 1,
-   "bear": 1,
-   "engagement": 103
-  },
-  {
-   "ticker": "NFLX",
-   "mentions": 2,
-   "bull": 1,
-   "bear": 1,
-   "engagement": 103
-  },
-  {
-   "ticker": "META",
+   "ticker": "ANT",
    "mentions": 2,
    "bull": 2,
    "bear": 0,
-   "engagement": 71
-  },
-  {
-   "ticker": "PLTR",
-   "mentions": 2,
-   "bull": 0,
-   "bear": 0,
    "engagement": 3
-  },
-  {
-   "ticker": "TSLA",
-   "mentions": 2,
-   "bull": 0,
-   "bear": 1,
-   "engagement": 54
-  },
-  {
-   "ticker": "AMD",
-   "mentions": 2,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 71
   },
   {
    "ticker": "ETH",
@@ -110,63 +40,28 @@
    "engagement": 1
   },
   {
+   "ticker": "CRWV",
+   "mentions": 1,
+   "bull": 1,
+   "bear": 0,
+   "engagement": 1
+  },
+  {
+   "ticker": "ORCL",
+   "mentions": 1,
+   "bull": 1,
+   "bear": 0,
+   "engagement": 306
+  },
+  {
    "ticker": "AMC",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
    "engagement": 2
-  },
-  {
-   "ticker": "RDDT",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 2
-  },
-  {
-   "ticker": "QQQ",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 1,
-   "engagement": 1
-  },
-  {
-   "ticker": "BTC",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 61
-  },
-  {
-   "ticker": "MSTR",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 61
   }
  ],
  "top_posts": [
-  {
-   "title": "Yesterdays manipulation was absolutely disgusting to see as a trader of 6 years.",
-   "score": 4517,
-   "num_comments": 920,
-   "created_utc": 1796894848,
-   "url": "https://www.reddit.com/r/stocks/comments/1yheogq/"
-  },
-  {
-   "title": "Nvidia made a \"secret agreement\" in 2020 with the Chinese government that helped state-controlled companies circumvent U.S. export controls",
-   "score": 3113,
-   "num_comments": 308,
-   "created_utc": 1796665779,
-   "url": "https://www.reddit.com/r/stocks/comments/1yf9mn7/"
-  },
-  {
-   "title": "Kash Patel bought risky chip stock fund the day Trump paused tariffs",
-   "score": 2005,
-   "num_comments": 74,
-   "created_utc": 1796879970,
-   "url": "https://www.reddit.com/r/stocks/comments/1yhaudh/"
-  },
   {
    "title": "Dow tumbles nearly 800 points and wipes out 2026 gains as Nvidia shares drop",
    "score": 1721,
@@ -182,41 +77,6 @@
    "url": "https://www.reddit.com/r/stocks/comments/1ylzudz/"
   },
   {
-   "title": "Breaking: Attorney General Blanche says DOJ has no evidence Nvidia or Jensen Huang committed crimes",
-   "score": 1284,
-   "num_comments": 377,
-   "created_utc": 1796572675,
-   "url": "https://www.reddit.com/r/stocks/comments/1yedcdl/"
-  },
-  {
-   "title": "Anthropic Is Now Valued at $2.31 Trillion while NVIDIA\u2019s Valuation is down to $3.07 Trillion.",
-   "score": 1010,
-   "num_comments": 283,
-   "created_utc": 1797266373,
-   "url": "https://www.reddit.com/r/stocks/comments/1ykrh1j/"
-  },
-  {
-   "title": "OpenAI reportedly sees major revenue slowdown",
-   "score": 987,
-   "num_comments": 354,
-   "created_utc": 1797131678,
-   "url": "https://www.reddit.com/r/stocks/comments/1yjkxm6/"
-  },
-  {
-   "title": "Fed approves rate hike, signals two more coming in 2027 despite Trump\u2019s protests",
-   "score": 974,
-   "num_comments": 281,
-   "created_utc": 1796843051,
-   "url": "https://www.reddit.com/r/stocks/comments/1ygy0nd/"
-  },
-  {
-   "title": "Nvidia CEO Huang told House lawmakers he met up with Alice Huang during his May 2026 trip to Beijing with President Trump",
-   "score": 867,
-   "num_comments": 84,
-   "created_utc": 1796496764,
-   "url": "https://www.reddit.com/r/stocks/comments/1ydp6j3/"
-  },
-  {
    "title": "Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
    "score": 720,
    "num_comments": 96,
@@ -224,32 +84,88 @@
    "url": "https://www.reddit.com/r/stocks/comments/1ymeouf/"
   },
   {
-   "title": "NVIDIA files 10-Q, Jensen reduced his annual salary to $1",
-   "score": 702,
-   "num_comments": 240,
-   "created_utc": 1796853097,
-   "url": "https://www.reddit.com/r/stocks/comments/1yh1yjs/"
+   "title": "NVIDIA Stock: Do We Keep Buying?",
+   "score": 310,
+   "num_comments": 349,
+   "created_utc": 1797442317,
+   "url": "https://www.reddit.com/r/stocks/comments/1ymfe2u/"
   },
   {
-   "title": "Dow tumbles 1,400 points as AI sell-off picks up again with Nvidia nearing new 2026 low",
-   "score": 671,
-   "num_comments": 198,
-   "created_utc": 1796929886,
-   "url": "https://www.reddit.com/r/stocks/comments/1yhqvds/"
+   "title": "Apple announces $8.5 billion deal with Micron for memory",
+   "score": 277,
+   "num_comments": 39,
+   "created_utc": 1797432164,
+   "url": "https://www.reddit.com/r/stocks/comments/1ymb8mc/"
   },
   {
-   "title": "GOOG is The Most Undervalued Stock in the Magnificent Seven",
-   "score": 648,
-   "num_comments": 330,
-   "created_utc": 1796997377,
-   "url": "https://www.reddit.com/r/stocks/comments/1yic2wu/"
+   "title": "OpenAI may owe ORCL more than it's current annual revenue",
+   "score": 236,
+   "num_comments": 70,
+   "created_utc": 1797471310,
+   "url": "https://www.reddit.com/r/stocks/comments/1ymqih7/"
   },
   {
-   "title": "Breaking: Texas grid operator ERCOT has approved 344 data center projects totaling roughly 180 GW of load with 95% passed rate",
-   "score": 639,
-   "num_comments": 68,
-   "created_utc": 1797013638,
-   "url": "https://www.reddit.com/r/stocks/comments/1yiio05/"
+   "title": "Principal CEO: Signs \u2018AI was involved\u2019 in cyberattack",
+   "score": 154,
+   "num_comments": 58,
+   "created_utc": 1797449625,
+   "url": "https://www.reddit.com/r/stocks/comments/1ymif0e/"
+  },
+  {
+   "title": "$MRNA up 31% ($289) in premarket after positive phase 2 trial",
+   "score": 147,
+   "num_comments": 37,
+   "created_utc": 1797508838,
+   "url": "https://www.reddit.com/r/stocks/comments/1yn10bw/"
+  },
+  {
+   "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
+   "score": 119,
+   "num_comments": 29,
+   "created_utc": 1797431463,
+   "url": "https://www.reddit.com/r/stocks/comments/1ymaz9b/"
+  },
+  {
+   "title": "Dow jumps 200 points to snap 5-day slide; S&P 500 clings to 2026 gain as tech rebounds",
+   "score": 102,
+   "num_comments": 15,
+   "created_utc": 1797455259,
+   "url": "https://www.reddit.com/r/stocks/comments/1ymkofx/"
+  },
+  {
+   "title": "Will Google Cloud surpass Azure and AWS?",
+   "score": 76,
+   "num_comments": 30,
+   "created_utc": 1797475963,
+   "url": "https://www.reddit.com/r/stocks/comments/1yms0nm/"
+  },
+  {
+   "title": "Google Went \u2018Hardcore\u2019 in\u00a0Bringing\u00a0AI to Kids, Documents Show",
+   "score": 75,
+   "num_comments": 11,
+   "created_utc": 1797473150,
+   "url": "https://www.reddit.com/r/stocks/comments/1ymr3n5/"
+  },
+  {
+   "title": "With AI stocks selling off, what are you actually watching: chip demand or whether the spending pays back?",
+   "score": 45,
+   "num_comments": 61,
+   "created_utc": 1797393630,
+   "url": "https://www.reddit.com/r/stocks/comments/1ym04rb/"
+  },
+  {
+   "title": "U.S. life insurers\u2019 risky debt could be the next flashpoint in private markets - and one hedge fund manager warns the blow-up could rival pr",
+   "score": 20,
+   "num_comments": 4,
+   "created_utc": 1797492192,
+   "url": "https://www.reddit.com/r/stocks/comments/1ymwrzc/"
+  },
+  {
+   "title": "Lattice Semiconductor (LSCC)'s absurd valuation.",
+   "score": 15,
+   "num_comments": 4,
+   "created_utc": 1797448744,
+   "url": "https://www.reddit.com/r/stocks/comments/1ymi26g/"
   }
  ]
 }

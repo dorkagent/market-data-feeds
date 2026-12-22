@@ -1,41 +1,20 @@
 {
  "subreddit": "wallstreetbets",
- "generated_at": "2026-12-20T17:24:41.740418+00:00",
- "posts_analyzed": 500,
- "window_start": "2026-12-14T19:36:16+00:00",
+ "generated_at": "2026-12-22T19:28:14.521873+00:00",
+ "posts_analyzed": 100,
+ "window_start": "2026-12-17T04:31:29+00:00",
  "top_tickers": [
   {
    "ticker": "NVDA",
-   "mentions": 20,
-   "bull": 4,
-   "bear": 2,
-   "engagement": 93
-  },
-  {
-   "ticker": "TSLA",
-   "mentions": 4,
-   "bull": 3,
-   "bear": 2,
-   "engagement": 113
-  },
-  {
-   "ticker": "AMC",
-   "mentions": 4,
-   "bull": 2,
+   "mentions": 7,
+   "bull": 0,
    "bear": 0,
-   "engagement": 9
+   "engagement": 48
   },
   {
    "ticker": "OPEN",
    "mentions": 2,
    "bull": 2,
-   "bear": 0,
-   "engagement": 2
-  },
-  {
-   "ticker": "AMD",
-   "mentions": 2,
-   "bull": 0,
    "bear": 0,
    "engagement": 2
   },
@@ -61,46 +40,11 @@
    "engagement": 2
   },
   {
-   "ticker": "SMCI",
-   "mentions": 2,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 0
-  },
-  {
-   "ticker": "MSTR",
-   "mentions": 2,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 2
-  },
-  {
-   "ticker": "SPY",
-   "mentions": 2,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 19
-  },
-  {
-   "ticker": "ASTS",
-   "mentions": 2,
-   "bull": 2,
-   "bear": 0,
-   "engagement": 3
-  },
-  {
-   "ticker": "AMZN",
-   "mentions": 2,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 14
-  },
-  {
-   "ticker": "WHR",
+   "ticker": "TSLA",
    "mentions": 2,
    "bull": 2,
    "bear": 2,
-   "engagement": 35
+   "engagement": 2
   },
   {
    "ticker": "GME",
@@ -113,6 +57,13 @@
    "ticker": "MRNA",
    "mentions": 1,
    "bull": 1,
+   "bear": 0,
+   "engagement": 1
+  },
+  {
+   "ticker": "AMD",
+   "mentions": 1,
+   "bull": 0,
    "bear": 0,
    "engagement": 1
   },
@@ -147,109 +98,109 @@
  ],
  "top_posts": [
   {
-   "title": "I was tempted to buy but didn't. Did you buy?.",
-   "score": 26599,
-   "num_comments": 849,
-   "created_utc": 1797392528,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1ylzs7e/"
+   "title": "Nvda rips today \ud83c\udf89",
+   "score": 652,
+   "num_comments": 82,
+   "created_utc": 1797500999,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1ymyyac/"
   },
   {
-   "title": "Jensen admitted to more affair with foreign women",
-   "score": 18078,
-   "num_comments": 992,
-   "created_utc": 1797395077,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1ym0lc0/"
+   "title": "Daily Discussion Thread for December 17, 2026",
+   "score": 133,
+   "num_comments": 8733,
+   "created_utc": 1797505238,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1yn01h0/"
   },
   {
-   "title": "Nvidia stock sinks further, erases 50% of its market cap value since October peak",
-   "score": 13106,
-   "num_comments": 990,
-   "created_utc": 1797370160,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1ylrw5w/"
+   "title": "Bain Capital\u2019s head of real estate just named private aircraft hangars as a \u201cfrontier\u201d asset class on CNBC $SKYH",
+   "score": 109,
+   "num_comments": 44,
+   "created_utc": 1797518960,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1yn4fs0/"
   },
   {
-   "title": "\u201cJust buy the dip\u201d Brother this is the 1059th dip of the year",
-   "score": 8465,
-   "num_comments": 317,
-   "created_utc": 1797367776,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1ylqyas/"
+   "title": "He did it again",
+   "score": 72,
+   "num_comments": 17,
+   "created_utc": 1797503520,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1ymzliw/"
   },
   {
-   "title": "Jensen Huang Admitted Sex With More Foreign Women, Prompting Concerns (Gift Article)",
-   "score": 5546,
-   "num_comments": 825,
-   "created_utc": 1797380587,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1ylvsz4/"
+   "title": "~$17K from 0 DTE Puts on Monday",
+   "score": 60,
+   "num_comments": 16,
+   "created_utc": 1797501801,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1ymz5kj/"
   },
   {
-   "title": "30 day suspension for trying to pick up chicks on IB CHAT, wtf",
-   "score": 3936,
-   "num_comments": 408,
-   "created_utc": 1797365484,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1ylq1tv/"
+   "title": "They release part 2... not as good as part 1.",
+   "score": 11,
+   "num_comments": 0,
+   "created_utc": 1797521385,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1yn5e2l/"
   },
   {
-   "title": "\u201cCall or Put, either way we lose\u201d",
-   "score": 3354,
-   "num_comments": 122,
-   "created_utc": 1797398504,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1ym1mzv/"
+   "title": "Market feels like it's heating back up \u2014 back to Greed already?",
+   "score": 9,
+   "num_comments": 86,
+   "created_utc": 1797520552,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1yn52it/"
   },
   {
-   "title": "Anthropic in talks to buy $17 billion in Nvidia chips",
-   "score": 3313,
-   "num_comments": 504,
-   "created_utc": 1797441529,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1ymf21x/"
+   "title": "Why NVDA is up:",
+   "score": 7,
+   "num_comments": 9,
+   "created_utc": 1797519544,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1yn4nox/"
   },
   {
-   "title": "OpenAI\u2019s Fourth-Quarter Revenue Is a Disaster",
-   "score": 3222,
-   "num_comments": 810,
-   "created_utc": 1797352591,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1ylko57/"
+   "title": "I'mma climb everest or drown in Trench",
+   "score": 6,
+   "num_comments": 5,
+   "created_utc": 1797483460,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1ymuazk/"
   },
   {
-   "title": "Dow Jones erased all 2026 gains - now negative YTD",
-   "score": 2639,
-   "num_comments": 302,
-   "created_utc": 1797370018,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1ylru36/"
+   "title": "Breaking News!",
+   "score": 6,
+   "num_comments": 1,
+   "created_utc": 1797482539,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1ymu173/"
   },
   {
-   "title": "Apple starts shipping first U.S.-made Mac minis from Houston",
-   "score": 2475,
-   "num_comments": 376,
-   "created_utc": 1797342039,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1ylgk13/"
+   "title": "Peak nasdaqistan bull case just dropped; we missed the Iranian spy he was having an affair with",
+   "score": 2,
+   "num_comments": 0,
+   "created_utc": 1797526626,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1yn7ja9/"
   },
   {
-   "title": "More foreign affairs just came out \ud83e\udd26\u200d\u2642\ufe0f",
-   "score": 2362,
-   "num_comments": 269,
-   "created_utc": 1797384558,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1ylx5ab/"
+   "title": "$GOOGL",
+   "score": 2,
+   "num_comments": 1,
+   "created_utc": 1797520516,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1yn521r/"
   },
   {
-   "title": "Jensen Huang's daily schedule",
-   "score": 2289,
-   "num_comments": 79,
-   "created_utc": 1797467384,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1ymp6wq/"
+   "title": "Nvidia",
+   "score": 2,
+   "num_comments": 0,
+   "created_utc": 1797512788,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1yn28iq/"
   },
   {
-   "title": "Can someone explain how this is possible?",
-   "score": 2081,
-   "num_comments": 1007,
-   "created_utc": 1797276976,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1ykvye5/"
+   "title": "GME potential \ud83e\uddd0",
+   "score": 1,
+   "num_comments": 0,
+   "created_utc": 1797530805,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1yn9a4o/"
   },
   {
-   "title": "Oracle stock pops on earnings beat and 80% jump in cloud revenue",
-   "score": 1819,
-   "num_comments": 317,
-   "created_utc": 1797283510,
-   "url": "https://www.reddit.com/r/wallstreetbets/comments/1ykymsn/"
+   "title": "I\u2019m new to this. How this look",
+   "score": 1,
+   "num_comments": 0,
+   "created_utc": 1797530790,
+   "url": "https://www.reddit.com/r/wallstreetbets/comments/1yn99wa/"
   }
  ]
 }

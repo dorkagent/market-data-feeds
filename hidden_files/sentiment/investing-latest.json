@@ -1,158 +1,25 @@
 {
  "subreddit": "investing",
- "generated_at": "2026-12-20T17:24:49.167049+00:00",
- "posts_analyzed": 500,
- "window_start": "2026-11-30T04:39:22+00:00",
+ "generated_at": "2026-12-22T19:28:34.726747+00:00",
+ "posts_analyzed": 100,
+ "window_start": "2026-12-14T14:00:03+00:00",
  "top_tickers": [
   {
-   "ticker": "NVDA",
-   "mentions": 5,
-   "bull": 2,
-   "bear": 0,
-   "engagement": 46
-  },
-  {
    "ticker": "SPY",
-   "mentions": 4,
-   "bull": 2,
+   "mentions": 2,
+   "bull": 1,
    "bear": 0,
-   "engagement": 95
+   "engagement": 19
   },
   {
    "ticker": "QQQ",
-   "mentions": 3,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 52
-  },
-  {
-   "ticker": "BTC",
-   "mentions": 3,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 5
-  },
-  {
-   "ticker": "AMD",
-   "mentions": 2,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 40
-  },
-  {
-   "ticker": "NFLX",
-   "mentions": 2,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 16
-  },
-  {
-   "ticker": "GGGOF",
-   "mentions": 2,
-   "bull": 1,
-   "bear": 0,
-   "engagement": 15
-  },
-  {
-   "ticker": "MAIN",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 1,
-   "engagement": 51
-  },
-  {
-   "ticker": "SGOV",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 1,
-   "engagement": 51
-  },
-  {
-   "ticker": "SPYI",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 1,
-   "engagement": 51
-  },
-  {
-   "ticker": "QQQI",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 1,
-   "engagement": 51
-  },
-  {
-   "ticker": "NRIM",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 1,
-   "engagement": 51
-  },
-  {
-   "ticker": "ET",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 1,
-   "engagement": 51
-  },
-  {
-   "ticker": "BYND",
    "mentions": 1,
    "bull": 0,
    "bear": 0,
-   "engagement": 1
-  },
-  {
-   "ticker": "EXPD",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 1
-  },
-  {
-   "ticker": "DRS",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 1
-  },
-  {
-   "ticker": "WDC",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 1
-  },
-  {
-   "ticker": "DINO",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 1
-  },
-  {
-   "ticker": "CAH",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 1
-  },
-  {
-   "ticker": "DVN",
-   "mentions": 1,
-   "bull": 0,
-   "bear": 0,
-   "engagement": 14
+   "engagement": 18
   }
  ],
  "top_posts": [
-  {
-   "title": "Warren Buffett has passed away at the age of 96.",
-   "score": 3028,
-   "num_comments": 377,
-   "created_utc": 1796166559,
-   "url": "https://www.reddit.com/r/investing/comments/1yai6p7/"
-  },
   {
    "title": "S&P500 only up 3.5% year to date",
    "score": 979,
@@ -161,95 +28,102 @@
    "url": "https://www.reddit.com/r/investing/comments/1ykr3ph/"
   },
   {
-   "title": "Thank you, Warren Buffett.",
-   "score": 955,
-   "num_comments": 111,
-   "created_utc": 1796181217,
-   "url": "https://www.reddit.com/r/investing/comments/1yanl80/"
+   "title": "Why in the world is ANT pumping?",
+   "score": 249,
+   "num_comments": 324,
+   "created_utc": 1797348512,
+   "url": "https://www.reddit.com/r/investing/comments/1ylj0cl/"
   },
   {
-   "title": "Why would anyone build their portfolio in single family homes?",
-   "score": 563,
-   "num_comments": 438,
-   "created_utc": 1796249152,
-   "url": "https://www.reddit.com/r/investing/comments/1ybc68d/"
+   "title": "Anybody Moving Cash Position Into The Market Right Now?",
+   "score": 227,
+   "num_comments": 417,
+   "created_utc": 1797364443,
+   "url": "https://www.reddit.com/r/investing/comments/1ylpm2l/"
   },
   {
-   "title": "CBS: Commerce Sec. Lutnick & deputies impeded \"50-60\" BIS investigations into potential export control evasion involving Nvidia chips. Plus ",
-   "score": 488,
-   "num_comments": 54,
-   "created_utc": 1796325282,
-   "url": "https://www.reddit.com/r/investing/comments/1yc2nws/"
+   "title": "Google Launches Gemini AI Agent to Compete With Meta, OpenAI",
+   "score": 109,
+   "num_comments": 37,
+   "created_utc": 1797274804,
+   "url": "https://www.reddit.com/r/investing/comments/1ykv1n1/"
   },
   {
-   "title": "Nvidia Fell 4.45% Premarket After Warren Warned Huang Could Face Prosecution and Floated a Breakup",
-   "score": 486,
-   "num_comments": 345,
-   "created_utc": 1796389378,
-   "url": "https://www.reddit.com/r/investing/comments/1ycnlya/"
+   "title": "Waste of time following stock markets",
+   "score": 79,
+   "num_comments": 140,
+   "created_utc": 1797389561,
+   "url": "https://www.reddit.com/r/investing/comments/1ylyt79/"
   },
   {
-   "title": "Fed approves rate hike by a quarter percentage point, signals two more coming in 2027 despite Trump\u2019s protests",
-   "score": 483,
-   "num_comments": 124,
-   "created_utc": 1796843289,
-   "url": "https://www.reddit.com/r/investing/comments/1ygy4dh/"
+   "title": "Google Went \u2018Hardcore\u2019 in\u00a0Bringing\u00a0AI to Kids, Documents Show",
+   "score": 70,
+   "num_comments": 5,
+   "created_utc": 1797472971,
+   "url": "https://www.reddit.com/r/investing/comments/1ymr1j0/"
   },
   {
-   "title": "I invested in stocks across the Neocloud, Space, and Defense sectors, and my portfolio has lost approximately 50% of its value.",
-   "score": 430,
-   "num_comments": 288,
-   "created_utc": 1797165596,
-   "url": "https://www.reddit.com/r/investing/comments/1yju1ze/"
+   "title": "CoreWeave leaves the Nasdaq-100 six months after joining: how much does index selling matter next to $46.9bn of debt?",
+   "score": 62,
+   "num_comments": 11,
+   "created_utc": 1797300195,
+   "url": "https://www.reddit.com/r/investing/comments/1yl4oog/"
   },
   {
-   "title": "Anthropic gifts kids stock in Trump account",
-   "score": 395,
-   "num_comments": 592,
-   "created_utc": 1797011771,
-   "url": "https://www.reddit.com/r/investing/comments/1yihw1a/"
+   "title": "Same stocks, same returns, different results. A lesson for non-US investors.",
+   "score": 44,
+   "num_comments": 9,
+   "created_utc": 1797451253,
+   "url": "https://www.reddit.com/r/investing/comments/1ymj3p2/"
   },
   {
-   "title": "That 4% unemployment rate looks shaky once you check the labor force",
-   "score": 373,
-   "num_comments": 124,
-   "created_utc": 1796738464,
-   "url": "https://www.reddit.com/r/investing/comments/1yfy07h/"
+   "title": "OpenAI Will Let Users Control Computers by Voice at Human Speed",
+   "score": 41,
+   "num_comments": 34,
+   "created_utc": 1797277141,
+   "url": "https://www.reddit.com/r/investing/comments/1ykw0w3/"
   },
   {
-   "title": "Tesla and SpaceX called off the merger over valuation. Interesting how lopsided the reaction was",
-   "score": 356,
-   "num_comments": 135,
-   "created_utc": 1796681967,
-   "url": "https://www.reddit.com/r/investing/comments/1yfgddq/"
+   "title": "Australia's central bank sold nearly half its gold while central banks overall are still buying. What does that say about gold as a reserve ",
+   "score": 33,
+   "num_comments": 17,
+   "created_utc": 1797383114,
+   "url": "https://www.reddit.com/r/investing/comments/1ylwntp/"
   },
   {
-   "title": "For the first time, Sunday night is opening night for Nasdaq and NYSE Arca\u2019s new 23-hour trading week. Here\u2019s what changes tonight",
-   "score": 294,
-   "num_comments": 68,
-   "created_utc": 1796600123,
-   "url": "https://www.reddit.com/r/investing/comments/1yeo1zm/"
+   "title": "After Six Years of Bond Losses, 5% Yields Lure Wall Street Back",
+   "score": 31,
+   "num_comments": 3,
+   "created_utc": 1797471757,
+   "url": "https://www.reddit.com/r/investing/comments/1ymqnmp/"
   },
   {
-   "title": "OpenAI reportedly sees major revenue slowdown",
-   "score": 285,
-   "num_comments": 124,
-   "created_utc": 1797136878,
-   "url": "https://www.reddit.com/r/investing/comments/1yjmfu7/"
+   "title": "What do you think Berkshire is buying?",
+   "score": 31,
+   "num_comments": 32,
+   "created_utc": 1797362013,
+   "url": "https://www.reddit.com/r/investing/comments/1ylomvv/"
   },
   {
-   "title": "Is anyone buying NVIDIA or is the general consensus still to hold?",
-   "score": 276,
-   "num_comments": 590,
-   "created_utc": 1796669145,
-   "url": "https://www.reddit.com/r/investing/comments/1yfb3jv/"
+   "title": "Can AI be a technological revolution without delivering the economic returns investors expect?",
+   "score": 23,
+   "num_comments": 42,
+   "created_utc": 1797285388,
+   "url": "https://www.reddit.com/r/investing/comments/1ykzcbq/"
   },
   {
-   "title": "Fed\u2019s Waller Says He Read Trump\u2019s Email and Then Deleted It",
-   "score": 271,
-   "num_comments": 33,
-   "created_utc": 1797047714,
-   "url": "https://www.reddit.com/r/investing/comments/1yiun90/"
+   "title": "Guggenheim, Walter\u2019s Insurers No Longer Subject of DOJ Probe",
+   "score": 22,
+   "num_comments": 2,
+   "created_utc": 1797449202,
+   "url": "https://www.reddit.com/r/investing/comments/1ymi8ry/"
+  },
+  {
+   "title": "U.S. life insurers\u2019 risky debt could be the next flashpoint in private markets - and one hedge fund manager warns the blow-up could rival pr",
+   "score": 21,
+   "num_comments": 9,
+   "created_utc": 1797491806,
+   "url": "https://www.reddit.com/r/investing/comments/1ymwoc4/"
   }
  ]
 }
