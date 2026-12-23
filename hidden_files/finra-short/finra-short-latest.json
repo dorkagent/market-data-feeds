@@ -1,69 +1,72 @@
 {
-  "generated_utc": "2026-12-21T22:39:36.187879+00:00",
+  "generated_utc": "2026-12-23T20:45:16.598134+00:00",
   "note": "Context layer \u2014 informs, never triggers trades alone. FINRA data is T+1, laggy-but-official.",
   "source": "FINRA Reg SHO Daily (api.finra.org keyless Query API)",
   "status": "ok",
-  "latest_finra_date": "2026-12-21",
+  "latest_finra_date": "2026-12-22",
   "tickers": {
     "SPY": {
       "dates_covered": 31,
       "flags": [],
       "holding": null,
-      "short_pct": 0.3872,
-      "latest_date": "2026-12-21",
-      "short_pct_z": -1.05,
-      "baseline_mean": 0.4857,
+      "short_pct": 0.4243,
+      "latest_date": "2026-12-22",
+      "short_pct_z": -0.54,
+      "baseline_mean": 0.473,
       "baseline_days": 20,
-      "dod_pp": -0.2368,
-      "prior_date": "2026-12-18"
+      "dod_pp": 0.0371,
+      "prior_date": "2026-12-21"
     },
     "QQQ": {
       "dates_covered": 31,
-      "flags": [],
+      "flags": [
+        "squeeze_risk",
+        "short_pct_spike"
+      ],
       "holding": null,
-      "short_pct": 0.4896,
-      "latest_date": "2026-12-21",
-      "short_pct_z": -0.81,
-      "baseline_mean": 0.5325,
+      "short_pct": 0.6256,
+      "latest_date": "2026-12-22",
+      "short_pct_z": 2.05,
+      "baseline_mean": 0.5257,
       "baseline_days": 20,
-      "dod_pp": -0.1212,
-      "prior_date": "2026-12-18"
+      "dod_pp": 0.136,
+      "prior_date": "2026-12-21"
     },
     "NVDA": {
       "dates_covered": 31,
       "flags": [],
       "holding": null,
-      "short_pct": 0.3617,
-      "latest_date": "2026-12-21",
-      "short_pct_z": 0.67,
-      "baseline_mean": 0.3281,
+      "short_pct": 0.3454,
+      "latest_date": "2026-12-22",
+      "short_pct_z": 0.26,
+      "baseline_mean": 0.3333,
       "baseline_days": 20,
-      "dod_pp": -0.0005,
-      "prior_date": "2026-12-18"
+      "dod_pp": -0.0162,
+      "prior_date": "2026-12-21"
     },
     "AAPL": {
       "dates_covered": 31,
       "flags": [],
       "holding": null,
-      "short_pct": 0.4429,
-      "latest_date": "2026-12-21",
-      "short_pct_z": -0.91,
-      "baseline_mean": 0.5174,
+      "short_pct": 0.3261,
+      "latest_date": "2026-12-22",
+      "short_pct_z": -2.25,
+      "baseline_mean": 0.5144,
       "baseline_days": 20,
-      "dod_pp": -0.1411,
-      "prior_date": "2026-12-18"
+      "dod_pp": -0.1168,
+      "prior_date": "2026-12-21"
     },
     "MSFT": {
       "dates_covered": 31,
       "flags": [],
       "holding": null,
-      "short_pct": 0.4126,
-      "latest_date": "2026-12-21",
-      "short_pct_z": 0.76,
-      "baseline_mean": 0.3621,
+      "short_pct": 0.3748,
+      "latest_date": "2026-12-22",
+      "short_pct_z": 0.14,
+      "baseline_mean": 0.3653,
       "baseline_days": 20,
-      "dod_pp": -0.0222,
-      "prior_date": "2026-12-18"
+      "dod_pp": -0.0379,
+      "prior_date": "2026-12-21"
     }
   }
 }
