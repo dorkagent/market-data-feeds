@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-24T16:52:34+00:00",
+  "fetched_at_utc": "2026-12-24T22:13:03+00:00",
   "note": "Context layer - informs, never triggers trades alone.",
   "sources": {
     "hyperliquid": "live (metaAndAssetCtxs + fundingHistory)",
@@ -13,28 +13,28 @@
       "venues": {
         "hyperliquid": {
           "funding_8h_pct": 0.01,
-          "open_interest_coins": 49232.72192,
-          "mark_px_usd": 49911.0,
+          "open_interest_coins": 48338.4778800001,
+          "mark_px_usd": 48741.0,
           "funding_trend_48h": {
-            "avg_8h_pct": 0.009449006666666667,
-            "rising": true
+            "avg_8h_pct": 0.009933860000000001,
+            "rising": false
           }
         },
         "binance_via_coingecko": {
-          "funding_8h_pct": 0.01,
-          "open_interest_usd": 5817967009.06,
-          "volume_24h_usd": 12054193583.04895,
-          "last_traded_at": 1798130975
+          "funding_8h_pct": 0.0071860000000000005,
+          "open_interest_usd": 5591942706.56,
+          "volume_24h_usd": 13798567828.242733,
+          "last_traded_at": 1798150296
         },
         "kraken": {
-          "funding_8h_pct": 0.007087596666666399,
-          "funding_rate_prediction_8h_pct": -0.01515358,
-          "mark_px_usd": 49895.62020688949,
-          "open_interest_coins": 2322.1304,
+          "funding_8h_pct": 0.0026694566666664,
+          "funding_rate_prediction_8h_pct": 0.005217299999999999,
+          "mark_px_usd": 48713.03782821534,
+          "open_interest_coins": 2301.6059,
           "source_note": "relativeFundingRate per 1h, x8 to %/8h"
         },
         "okx": {
-          "funding_8h_pct": 0.01,
+          "funding_8h_pct": -0.0030818876971900003,
           "funding_time": "1798156800000"
         }
       },
@@ -45,29 +45,29 @@
     "ETH": {
       "venues": {
         "hyperliquid": {
-          "funding_8h_pct": 0.01,
-          "open_interest_coins": 683994.598,
-          "mark_px_usd": 1585.5,
+          "funding_8h_pct": 0.0037836000000000002,
+          "open_interest_coins": 674981.4028,
+          "mark_px_usd": 1553.13,
           "funding_trend_48h": {
-            "avg_8h_pct": 0.0072228433333333345,
+            "avg_8h_pct": 0.007544968333333333,
             "rising": true
           }
         },
         "binance_via_coingecko": {
-          "funding_8h_pct": 0.01,
-          "open_interest_usd": 4530751922.63,
-          "volume_24h_usd": 7917353698.07634,
-          "last_traded_at": 1798130975
+          "funding_8h_pct": 0.002644,
+          "open_interest_usd": 4312753709.26,
+          "volume_24h_usd": 9041976057.297134,
+          "last_traded_at": 1798150296
         },
         "kraken": {
-          "funding_8h_pct": 0.00903856,
-          "funding_rate_prediction_8h_pct": -0.013894076666666401,
-          "mark_px_usd": 1584.89280435712,
-          "open_interest_coins": 23554.736,
+          "funding_8h_pct": -0.0045074433333336,
+          "funding_rate_prediction_8h_pct": 0.0006445,
+          "mark_px_usd": 1552.19957059782,
+          "open_interest_coins": 24063.709,
           "source_note": "relativeFundingRate per 1h, x8 to %/8h"
         },
         "okx": {
-          "funding_8h_pct": 0.00705814809494,
+          "funding_8h_pct": 0.00043028716714,
           "funding_time": "1798156800000"
         }
       },
@@ -78,29 +78,29 @@
     "SOL": {
       "venues": {
         "hyperliquid": {
-          "funding_8h_pct": 0.000122,
-          "open_interest_coins": 4825499.499999999,
-          "mark_px_usd": 61.785,
+          "funding_8h_pct": 0.00213232,
+          "open_interest_coins": 4830422.260000004,
+          "mark_px_usd": 60.505,
           "funding_trend_48h": {
-            "avg_8h_pct": 0.007003576666666666,
+            "avg_8h_pct": 0.005457546666666667,
             "rising": false
           }
         },
         "binance_via_coingecko": {
-          "funding_8h_pct": 0.01,
-          "open_interest_usd": 592234194.52,
-          "volume_24h_usd": 1138182615.253498,
-          "last_traded_at": 1798130975
+          "funding_8h_pct": 0.005161000000000001,
+          "open_interest_usd": 578668575.11,
+          "volume_24h_usd": 1217235211.5532818,
+          "last_traded_at": 1798150296
         },
         "kraken": {
-          "funding_8h_pct": 0.0037989533333336,
-          "funding_rate_prediction_8h_pct": -0.006499716666666401,
-          "mark_px_usd": 61.76515885411,
-          "open_interest_coins": 336988.42,
+          "funding_8h_pct": 0.0052537733333336,
+          "funding_rate_prediction_8h_pct": 0.0165481,
+          "mark_px_usd": 60.47636395288,
+          "open_interest_coins": 356005.95,
           "source_note": "relativeFundingRate per 1h, x8 to %/8h"
         },
         "okx": {
-          "funding_8h_pct": 0.00748760276599,
+          "funding_8h_pct": 0.0007221931693799999,
           "funding_time": "1798156800000"
         }
       },
