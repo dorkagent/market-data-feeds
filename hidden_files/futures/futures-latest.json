@@ -1,61 +1,61 @@
 {
-  "fetched_at_utc": "2026-12-23T19:12:30+00:00",
+  "fetched_at_utc": "2026-12-24T19:02:37+00:00",
   "status": "ok",
   "note": "Context layer - informs, never triggers trades alone. Futures trade nearly 24/5; quotes are the overnight read into the 06:00 PT premarket scan.",
   "symbols": {
     "ES=F": {
       "name": "S&P 500 e-mini",
-      "price": 7427.0,
-      "change_pct": 0.59,
-      "quote_time_utc": "2026-12-23T19:02:28+00:00"
+      "price": 7494.25,
+      "change_pct": 0.71,
+      "quote_time_utc": "2026-12-24T18:14:59+00:00"
     },
     "NQ=F": {
       "name": "Nasdaq-100 e-mini",
-      "price": 28051.5,
-      "change_pct": 0.85,
-      "quote_time_utc": "2026-12-23T19:02:29+00:00"
+      "price": 28272.5,
+      "change_pct": 0.46,
+      "quote_time_utc": "2026-12-24T18:14:59+00:00"
     },
     "YM=F": {
       "name": "Dow e-mini",
-      "price": 50431.0,
-      "change_pct": 0.51,
-      "quote_time_utc": "2026-12-23T19:02:25+00:00"
+      "price": 50880.0,
+      "change_pct": 0.78,
+      "quote_time_utc": "2026-12-24T18:14:59+00:00"
     },
     "RTY=F": {
       "name": "Russell 2000 e-mini",
-      "price": 2706.0,
-      "change_pct": 0.34,
-      "quote_time_utc": "2026-12-23T19:02:28+00:00"
+      "price": 2719.5,
+      "change_pct": 0.38,
+      "quote_time_utc": "2026-12-24T18:14:58+00:00"
     },
     "^VIX": {
       "name": "VIX spot",
-      "price": 15.83,
-      "change_pct": -6.88,
-      "quote_time_utc": "2026-12-23T18:57:16+00:00"
+      "price": 14.82,
+      "change_pct": -5.48,
+      "quote_time_utc": "2026-12-24T18:15:00+00:00"
     },
     "^VIX3M": {
       "name": "VIX 3-month",
-      "price": 19.33,
-      "change_pct": -2.82,
-      "quote_time_utc": "2026-12-23T18:57:16+00:00"
+      "price": 18.71,
+      "change_pct": -2.35,
+      "quote_time_utc": "2026-12-24T18:15:00+00:00"
     },
     "GC=F": {
       "name": "gold",
-      "price": 3623.0,
-      "change_pct": 0.44,
-      "quote_time_utc": "2026-12-23T19:02:25+00:00"
+      "price": 3646.7,
+      "change_pct": 0.78,
+      "quote_time_utc": "2026-12-24T18:44:57+00:00"
     },
     "CL=F": {
       "name": "WTI crude",
-      "price": 80.69,
-      "change_pct": -4.33,
-      "quote_time_utc": "2026-12-23T19:02:28+00:00"
+      "price": 80.93,
+      "change_pct": -0.44,
+      "quote_time_utc": "2026-12-24T18:44:59+00:00"
     }
   },
   "vix_term_structure": {
-    "spot": 15.83,
-    "three_month": 19.33,
-    "spread": 3.5,
+    "spot": 14.82,
+    "three_month": 18.71,
+    "spread": 3.89,
     "regime": "contango (normal)",
     "leg_note": "^VIX3M used - Yahoo has no VX=F front-month symbol"
   },
@@ -65,38 +65,38 @@
     "markets": {
       "sp500": {
         "market": "E-MINI S&P 500 - CHICAGO MERCANTILE EXCHANGE",
-        "report_date": "2026-12-16",
-        "spec_net": -46234,
-        "spec_net_prev_week": -37585,
-        "open_interest": 2648405
+        "report_date": "2026-12-21",
+        "spec_net": -112151,
+        "spec_net_prev_week": -46234,
+        "open_interest": 1873642
       },
       "nasdaq100": {
         "market": "NASDAQ-100 Consolidated - CHICAGO MERCANTILE EXCHANGE",
-        "report_date": "2026-12-16",
-        "spec_net": 26493,
-        "spec_net_prev_week": 20723,
-        "open_interest": 347808
+        "report_date": "2026-12-21",
+        "spec_net": 37177,
+        "spec_net_prev_week": 26493,
+        "open_interest": 269390
       },
       "vix": {
         "market": "VIX FUTURES - CBOE FUTURES EXCHANGE",
-        "report_date": "2026-12-16",
-        "spec_net": -22680,
-        "spec_net_prev_week": -23248,
-        "open_interest": 322093
+        "report_date": "2026-12-21",
+        "spec_net": -24140,
+        "spec_net_prev_week": -22680,
+        "open_interest": 292002
       },
       "gold": {
         "market": "GOLD - COMMODITY EXCHANGE INC.",
-        "report_date": "2026-12-16",
-        "spec_net": 168557,
-        "spec_net_prev_week": 167713,
-        "open_interest": 365321
+        "report_date": "2026-12-21",
+        "spec_net": 169813,
+        "spec_net_prev_week": 168557,
+        "open_interest": 370718
       },
       "crude": {
         "market": "WTI FINANCIAL CRUDE OIL - NEW YORK MERCANTILE EXCHANGE",
-        "report_date": "2026-12-16",
-        "spec_net": 31354,
-        "spec_net_prev_week": 30036,
-        "open_interest": 186507
+        "report_date": "2026-12-21",
+        "spec_net": 31009,
+        "spec_net_prev_week": 31354,
+        "open_interest": 190528
       }
     }
   }
