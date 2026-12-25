@@ -74,3 +74,4 @@
 {"run_at_utc": "2026-12-22T20:53:26Z", "fear_greed_value": 12, "stablecoin_wow_pct": -0.474, "flags": ["extreme_fear_contrarian_bullish"], "failures": []}
 {"run_at_utc": "2026-12-23T20:45:33Z", "fear_greed_value": 10, "stablecoin_wow_pct": -0.556, "flags": ["extreme_fear_contrarian_bullish"], "failures": []}
 {"run_at_utc": "2026-12-24T20:42:32Z", "fear_greed_value": 13, "stablecoin_wow_pct": -0.207, "flags": ["extreme_fear_contrarian_bullish", "protocol_tvl_mover"], "failures": []}
+{"run_at_utc": "2026-12-25T20:38:01Z", "fear_greed_value": 15, "stablecoin_wow_pct": -0.111, "flags": ["extreme_fear_contrarian_bullish", "protocol_tvl_mover"], "failures": []}
