@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-24T19:02:37+00:00",
+  "fetched_at_utc": "2026-12-25T18:53:49+00:00",
   "status": "ok",
   "note": "Context layer - informs, never triggers trades alone. Futures trade nearly 24/5; quotes are the overnight read into the 06:00 PT premarket scan.",
   "symbols": {
