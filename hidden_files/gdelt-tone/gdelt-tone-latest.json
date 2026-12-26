@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-25T02:39:29.910188+00:00",
+  "generated_utc": "2026-12-26T02:26:53.576569+00:00",
   "note": "Context layer \u2014 informs, never triggers trades alone. GDELT news tone/volume; throttled from this VM \u2014 cache-first, degrades silently on 429.",
   "source": "GDELT DOC 2.1 API (keyless, cache-first, 15s pacing)",
   "status": "ok",
@@ -19,7 +19,7 @@
         "avg_7d": -0.1,
         "min_7d": -1.57,
         "max_7d": 0.0,
-        "from_cache": false
+        "from_cache": true
       },
       "timelinevol": {
         "points": 15,
@@ -33,12 +33,12 @@
     },
     "NVDA": {
       "timelinetone": {
-        "points": 15,
-        "latest": -1.1,
-        "avg_7d": -1.82,
+        "points": 16,
+        "latest": -2.23,
+        "avg_7d": -1.69,
         "min_7d": -4.08,
-        "max_7d": -0.75,
-        "from_cache": true
+        "max_7d": 1.72,
+        "from_cache": false
       },
       "timelinevol": {
         "points": 12,
@@ -52,12 +52,12 @@
     },
     "AAPL": {
       "timelinetone": {
-        "points": 15,
+        "points": 16,
         "latest": 0.0,
-        "avg_7d": 0.84,
-        "min_7d": -1.1,
+        "avg_7d": 0.72,
+        "min_7d": -3.08,
         "max_7d": 5.82,
-        "from_cache": true
+        "from_cache": false
       },
       "timelinevol": {
         "points": 15,
@@ -80,13 +80,12 @@
         "stale": true
       },
       "timelinevol": {
-        "points": 12,
-        "latest": 0.4,
-        "avg_7d": 0.58,
-        "min_7d": 0.0,
-        "max_7d": 1.46,
-        "from_cache": true,
-        "stale": true
+        "points": 16,
+        "latest": 0.17,
+        "avg_7d": 0.43,
+        "min_7d": 0.04,
+        "max_7d": 0.91,
+        "from_cache": false
       }
     }
   },
