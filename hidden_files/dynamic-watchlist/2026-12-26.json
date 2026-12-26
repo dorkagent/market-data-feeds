@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-26",
+  "built_at": "2026-12-26T08:57:04.265544-08:00",
+  "source": "https://stockanalysis.com/markets/premarket/",
+  "names": [
+    {
+      "ticker": "XIFR",
+      "name": "XPLR Infrastructure, LP",
+      "pct": 96.92,
+      "price": 10.85,
+      "volume": 9338561,
+      "mcap": "1.02B"
+    }
+  ]
+}
