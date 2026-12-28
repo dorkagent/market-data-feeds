@@ -1,9 +1,152 @@
 {
-  "generated_utc": "2026-12-21T07:23:43.192003+00:00",
+  "generated_utc": "2026-12-28T08:20:31.380078+00:00",
   "note": "Context layer \u2014 informs, never triggers trades alone. Insider cluster buys corroborate the Form 4 feed; a cluster is context, never a trade signal.",
   "source": "OpenInsider latest-cluster-buys (keyless HTML scrape)",
   "status": "ok",
   "clusters": [
+    {
+      "ticker": "BPRE",
+      "company": "Bluerock Private Real Estate Fund",
+      "insiders": 3,
+      "trade_date": "2026-12-21",
+      "filing_date": "2026-12-23 18:45:17",
+      "trade_type": "P - Purchase",
+      "price": "$12.36",
+      "value": "+$55,315,518",
+      "watchlist": false
+    },
+    {
+      "ticker": "NXRT",
+      "company": "Nexpoint Residential Trust, Inc.",
+      "insiders": 3,
+      "trade_date": "2026-12-17",
+      "filing_date": "2026-12-23 16:15:25",
+      "trade_type": "P - Purchase",
+      "price": "$16.22",
+      "value": "+$873,388",
+      "watchlist": false
+    },
+    {
+      "ticker": "GLNG",
+      "company": "Golar Lng Ltd",
+      "insiders": 2,
+      "trade_date": "2026-12-22",
+      "filing_date": "2026-12-23 16:11:57",
+      "trade_type": "P - Purchase",
+      "price": "$45.19",
+      "value": "+$5,197,000",
+      "watchlist": false
+    },
+    {
+      "ticker": "ESOA",
+      "company": "Energy Services of America Corp",
+      "insiders": 3,
+      "trade_date": "2026-12-18",
+      "filing_date": "2026-12-23 12:37:09",
+      "trade_type": "P - Purchase",
+      "price": "$8.59",
+      "value": "+$994,392",
+      "watchlist": false
+    },
+    {
+      "ticker": "TSM",
+      "company": "Taiwan Semiconductor Manufacturing Co Ltd",
+      "insiders": 4,
+      "trade_date": "2026-11-20",
+      "filing_date": "2026-12-23 06:00:38",
+      "trade_type": "P - Purchase",
+      "price": "$134.25",
+      "value": "+$1,237,109",
+      "watchlist": false
+    },
+    {
+      "ticker": "PSUS",
+      "company": "Pershing Square Usa, Ltd.",
+      "insiders": 2,
+      "trade_date": "2026-12-22",
+      "filing_date": "2026-12-22 19:19:04",
+      "trade_type": "P - Purchase",
+      "price": "$37.44",
+      "value": "+$10,115,232",
+      "watchlist": false
+    },
+    {
+      "ticker": "IE",
+      "company": "Ivanhoe Electric Inc.",
+      "insiders": 2,
+      "trade_date": "2026-12-18",
+      "filing_date": "2026-12-22 17:43:28",
+      "trade_type": "P - Purchase",
+      "price": "$5.62",
+      "value": "+$216,442",
+      "watchlist": false
+    },
+    {
+      "ticker": "MTDR",
+      "company": "Matador Resources Co",
+      "insiders": 8,
+      "trade_date": "2026-11-05",
+      "filing_date": "2026-12-22 16:32:34",
+      "trade_type": "P - Purchase",
+      "price": "$48.78",
+      "value": "+$642,195",
+      "watchlist": false
+    },
+    {
+      "ticker": "DMRA",
+      "company": "Damora Therapeutics, Inc.",
+      "insiders": 2,
+      "trade_date": "2026-09-25",
+      "filing_date": "2026-12-22 16:30:16",
+      "trade_type": "P - Purchase",
+      "price": "$29.65",
+      "value": "+$10,252,865",
+      "watchlist": false
+    },
+    {
+      "ticker": "XZO",
+      "company": "Exzeo Group, Inc.",
+      "insiders": 3,
+      "trade_date": "2026-12-18",
+      "filing_date": "2026-12-22 16:18:39",
+      "trade_type": "P - Purchase",
+      "price": "$13.94",
+      "value": "+$453,747",
+      "watchlist": false
+    },
+    {
+      "ticker": "CRH",
+      "company": "Crh Public Ltd Co",
+      "insiders": 3,
+      "trade_date": "2026-12-17",
+      "filing_date": "2026-12-21 16:30:04",
+      "trade_type": "P - Purchase",
+      "price": "$86.12",
+      "value": "+$6,097,503",
+      "watchlist": false
+    },
+    {
+      "ticker": "BBT",
+      "company": "Beacon Financial Corp",
+      "insiders": 7,
+      "trade_date": "2026-12-17",
+      "filing_date": "2026-12-21 16:16:01",
+      "trade_type": "P - Purchase",
+      "price": "$29.52",
+      "value": "+$363,975",
+      "watchlist": false
+    },
+    {
+      "ticker": "UEC",
+      "company": "Uranium Energy Corp",
+      "insiders": 3,
+      "trade_date": "2026-12-17",
+      "filing_date": "2026-12-21 06:30:14",
+      "trade_type": "P - Purchase",
+      "price": "$5.23",
+      "value": "+$227,377",
+      "watchlist": false
+    },
     {
       "ticker": "SCM",
       "company": "Stellus Capital Investment Corp",
@@ -35,17 +178,6 @@
       "trade_type": "P - Purchase",
       "price": "$3.24",
       "value": "+$301,045",
-      "watchlist": false
-    },
-    {
-      "ticker": "BPRE",
-      "company": "Bluerock Private Real Estate Fund",
-      "insiders": 3,
-      "trade_date": "2026-12-15",
-      "filing_date": "2026-12-17 19:03:44",
-      "trade_type": "P - Purchase",
-      "price": "$12.43",
-      "value": "+$50,255,877",
       "watchlist": false
     },
     {
@@ -154,8 +286,8 @@
       "trade_date": "2026-12-11",
       "filing_date": "2026-12-16 17:42:13",
       "trade_type": "P - Purchase",
-      "price": "$25.13",
-      "value": "+$393,271",
+      "price": "$24.94",
+      "value": "+$327,896",
       "watchlist": false
     },
     {
@@ -172,12 +304,12 @@
     {
       "ticker": "GAM",
       "company": "General American Investors Co Inc",
-      "insiders": 5,
+      "insiders": 4,
       "trade_date": "2026-12-16",
       "filing_date": "2026-12-16 17:15:21",
       "trade_type": "P - Purchase",
-      "price": "$22.15",
-      "value": "+$1,050,527",
+      "price": "$21.80",
+      "value": "+$663,117",
       "watchlist": false
     },
     {
@@ -247,17 +379,6 @@
       "watchlist": false
     },
     {
-      "ticker": "MTDR",
-      "company": "Matador Resources Co",
-      "insiders": 7,
-      "trade_date": "2026-11-05",
-      "filing_date": "2026-12-15 07:35:57",
-      "trade_type": "P - Purchase",
-      "price": "$49.11",
-      "value": "+$612,200",
-      "watchlist": false
-    },
-    {
       "ticker": "MAA",
       "company": "Mid America Apartment Communities Inc.",
       "insiders": 2,
@@ -280,17 +401,6 @@
       "watchlist": false
     },
     {
-      "ticker": "BBT",
-      "company": "Beacon Financial Corp",
-      "insiders": 5,
-      "trade_date": "2026-12-11",
-      "filing_date": "2026-12-14 13:06:06",
-      "trade_type": "P - Purchase",
-      "price": "$30.00",
-      "value": "+$309,920",
-      "watchlist": false
-    },
-    {
       "ticker": "AROW",
       "company": "Arrow Financial Corp",
       "insiders": 2,
@@ -310,17 +420,6 @@
       "trade_type": "P - Purchase",
       "price": "$6.52",
       "value": "+$691,225",
-      "watchlist": false
-    },
-    {
-      "ticker": "UEC",
-      "company": "Uranium Energy Corp",
-      "insiders": 2,
-      "trade_date": "2026-12-11",
-      "filing_date": "2026-12-11 15:14:17",
-      "trade_type": "P - Purchase",
-      "price": "$5.19",
-      "value": "+$127,255",
       "watchlist": false
     },
     {
@@ -387,17 +486,6 @@
       "trade_type": "P - Purchase",
       "price": "$9.13",
       "value": "+$1,999,470",
-      "watchlist": false
-    },
-    {
-      "ticker": "ANNX",
-      "company": "Annexon, Inc.",
-      "insiders": 2,
-      "trade_date": "2026-12-08",
-      "filing_date": "2026-12-09 16:10:07",
-      "trade_type": "P - Purchase",
-      "price": "$3.63",
-      "value": "+$280,029",
       "watchlist": false
     },
     {
@@ -667,12 +755,12 @@
     {
       "ticker": "INR",
       "company": "Infinity Natural Resources, Inc.",
-      "insiders": 4,
+      "insiders": 3,
       "trade_date": "2026-11-25",
       "filing_date": "2026-11-30 16:28:09",
       "trade_type": "P - Purchase",
-      "price": "$12.32",
-      "value": "+$1,027,158",
+      "price": "$12.08",
+      "value": "+$663,381",
       "watchlist": false
     },
     {
@@ -684,17 +772,6 @@
       "trade_type": "P - Purchase",
       "price": "$315.57",
       "value": "+$820,480",
-      "watchlist": false
-    },
-    {
-      "ticker": "BORR",
-      "company": "Borr Drilling Ltd",
-      "insiders": 2,
-      "trade_date": "2026-11-27",
-      "filing_date": "2026-11-30 10:31:28",
-      "trade_type": "P - Purchase",
-      "price": "$3.98",
-      "value": "+$79,715,200",
       "watchlist": false
     },
     {
@@ -973,17 +1050,6 @@
       "watchlist": false
     },
     {
-      "ticker": "TSM",
-      "company": "Taiwan Semiconductor Manufacturing Co Ltd",
-      "insiders": 4,
-      "trade_date": "2026-11-20",
-      "filing_date": "2026-11-20 06:06:34",
-      "trade_type": "P - Purchase",
-      "price": "$142.94",
-      "value": "+$1,174,259",
-      "watchlist": false
-    },
-    {
       "ticker": "SKYH",
       "company": "Sky Harbour Group Corp",
       "insiders": 2,
@@ -1036,72 +1102,6 @@
       "trade_type": "P - Purchase",
       "price": "$6.67",
       "value": "+$1,146,000",
-      "watchlist": false
-    },
-    {
-      "ticker": "STWD",
-      "company": "Starwood Property Trust, Inc.",
-      "insiders": 3,
-      "trade_date": "2026-11-16",
-      "filing_date": "2026-11-18 16:07:40",
-      "trade_type": "P - Purchase",
-      "price": "$11.80",
-      "value": "+$18,734,234",
-      "watchlist": false
-    },
-    {
-      "ticker": "MP",
-      "company": "Mp Materials Corp. / De",
-      "insiders": 3,
-      "trade_date": "2026-11-10",
-      "filing_date": "2026-11-17 20:08:52",
-      "trade_type": "P - Purchase",
-      "price": "$36.24",
-      "value": "+$3,573,808",
-      "watchlist": false
-    },
-    {
-      "ticker": "ATEC",
-      "company": "Alphatec Holdings, Inc.",
-      "insiders": 3,
-      "trade_date": "2026-11-16",
-      "filing_date": "2026-11-17 17:33:34",
-      "trade_type": "P - Purchase",
-      "price": "$6.85",
-      "value": "+$750,296",
-      "watchlist": false
-    },
-    {
-      "ticker": "ITG",
-      "company": "Itg, Inc./De/",
-      "insiders": 4,
-      "trade_date": "2026-11-13",
-      "filing_date": "2026-11-17 16:58:41",
-      "trade_type": "P - Purchase",
-      "price": "$5.64",
-      "value": "+$1,162,690",
-      "watchlist": false
-    },
-    {
-      "ticker": "TH",
-      "company": "Target Hospitality Corp.",
-      "insiders": 3,
-      "trade_date": "2026-11-13",
-      "filing_date": "2026-11-17 16:31:12",
-      "trade_type": "P - Purchase",
-      "price": "$11.50",
-      "value": "+$608,241",
-      "watchlist": false
-    },
-    {
-      "ticker": "DKNG",
-      "company": "Draftkings Inc.",
-      "insiders": 3,
-      "trade_date": "2026-11-11",
-      "filing_date": "2026-11-17 16:15:54",
-      "trade_type": "P - Purchase",
-      "price": "$18.39",
-      "value": "+$1,450,887",
       "watchlist": false
     }
   ]
