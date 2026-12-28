@@ -1,61 +1,61 @@
 {
-  "fetched_at_utc": "2026-12-25T18:53:49+00:00",
+  "fetched_at_utc": "2026-12-28T22:49:06+00:00",
   "status": "ok",
   "note": "Context layer - informs, never triggers trades alone. Futures trade nearly 24/5; quotes are the overnight read into the 06:00 PT premarket scan.",
   "symbols": {
     "ES=F": {
       "name": "S&P 500 e-mini",
-      "price": 7494.25,
-      "change_pct": 0.71,
-      "quote_time_utc": "2026-12-24T18:14:59+00:00"
+      "price": 7482.0,
+      "change_pct": -0.16,
+      "quote_time_utc": "2026-12-28T21:59:59+00:00"
     },
     "NQ=F": {
       "name": "Nasdaq-100 e-mini",
-      "price": 28272.5,
-      "change_pct": 0.46,
-      "quote_time_utc": "2026-12-24T18:14:59+00:00"
+      "price": 28201.0,
+      "change_pct": -0.25,
+      "quote_time_utc": "2026-12-28T21:59:59+00:00"
     },
     "YM=F": {
       "name": "Dow e-mini",
-      "price": 50880.0,
-      "change_pct": 0.78,
-      "quote_time_utc": "2026-12-24T18:14:59+00:00"
+      "price": 50868.0,
+      "change_pct": -0.02,
+      "quote_time_utc": "2026-12-28T21:59:55+00:00"
     },
     "RTY=F": {
       "name": "Russell 2000 e-mini",
-      "price": 2719.5,
-      "change_pct": 0.38,
-      "quote_time_utc": "2026-12-24T18:14:58+00:00"
+      "price": 2713.1,
+      "change_pct": -0.24,
+      "quote_time_utc": "2026-12-28T21:59:59+00:00"
     },
     "^VIX": {
       "name": "VIX spot",
-      "price": 14.82,
-      "change_pct": -5.48,
-      "quote_time_utc": "2026-12-24T18:15:00+00:00"
+      "price": 15.43,
+      "change_pct": 4.12,
+      "quote_time_utc": "2026-12-28T21:15:01+00:00"
     },
     "^VIX3M": {
       "name": "VIX 3-month",
-      "price": 18.71,
-      "change_pct": -2.35,
-      "quote_time_utc": "2026-12-24T18:15:00+00:00"
+      "price": 18.25,
+      "change_pct": -2.46,
+      "quote_time_utc": "2026-12-28T21:15:01+00:00"
     },
     "GC=F": {
       "name": "gold",
-      "price": 3646.7,
-      "change_pct": 0.78,
-      "quote_time_utc": "2026-12-24T18:44:57+00:00"
+      "price": 3607.0,
+      "change_pct": -1.09,
+      "quote_time_utc": "2026-12-28T21:59:57+00:00"
     },
     "CL=F": {
       "name": "WTI crude",
-      "price": 80.93,
-      "change_pct": -0.44,
-      "quote_time_utc": "2026-12-24T18:44:59+00:00"
+      "price": 80.12,
+      "change_pct": -1.0,
+      "quote_time_utc": "2026-12-28T21:59:59+00:00"
     }
   },
   "vix_term_structure": {
-    "spot": 14.82,
-    "three_month": 18.71,
-    "spread": 3.89,
+    "spot": 15.43,
+    "three_month": 18.25,
+    "spread": 2.82,
     "regime": "contango (normal)",
     "leg_note": "^VIX3M used - Yahoo has no VX=F front-month symbol"
   },
