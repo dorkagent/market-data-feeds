@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-21T22:08:19.721818+00:00",
+  "fetched_at": "2026-12-28T23:52:03.762519+00:00",
   "feed": "polymarket-events",
   "events": {
     "fomc_next": {
@@ -158,8 +158,8 @@
       "event_id": "626860",
       "title": "How many Fed rate hikes in 2026?",
       "end_date": "2027-01-01T04:59:00Z",
-      "volume24h": 0.45,
-      "volume": 2245963.973055,
+      "volume24h": 0.0,
+      "volume": 2248851.403055,
       "n_markets": 6,
       "markets": [
         {
@@ -167,9 +167,9 @@
           "yes_price": 0.9985,
           "no_price": 0.0015,
           "last_trade": 0.998,
-          "volume24h": 0.45,
-          "volume": 391901.680343,
-          "liquidity": 32115.399876948,
+          "volume24h": 0.0,
+          "volume": 393876.370343,
+          "liquidity": 28884.081456948,
           "end_date": "2026-12-31T23:59:00Z",
           "closed": false
         },
@@ -179,8 +179,8 @@
           "no_price": 0.9995,
           "last_trade": 0.001,
           "volume24h": 0.0,
-          "volume": 268745.0191,
-          "liquidity": 49242.820583,
+          "volume": 269657.7591,
+          "liquidity": 50216.378023,
           "end_date": "2026-12-31T23:59:00Z",
           "closed": false
         },
@@ -191,7 +191,7 @@
           "last_trade": 0.001,
           "volume24h": 0.0,
           "volume": 104683.666478,
-          "liquidity": 50453.1784,
+          "liquidity": 50315.74379,
           "end_date": "2026-12-31T23:59:00Z",
           "closed": false
         },
@@ -202,7 +202,7 @@
           "last_trade": 0.001,
           "volume24h": 0.0,
           "volume": 92396.954993,
-          "liquidity": 47201.78973,
+          "liquidity": 49201.23371,
           "end_date": "2026-12-31T23:59:00Z",
           "closed": false
         },
@@ -234,9 +234,9 @@
         "yes_price": 0.9985,
         "no_price": 0.0015,
         "last_trade": 0.998,
-        "volume24h": 0.45,
-        "volume": 391901.680343,
-        "liquidity": 32115.399876948,
+        "volume24h": 0.0,
+        "volume": 393876.370343,
+        "liquidity": 28884.081456948,
         "end_date": "2026-12-31T23:59:00Z",
         "closed": false
       }
@@ -245,96 +245,118 @@
       "event_id": "48802",
       "title": "US recession by end of 2026?",
       "end_date": "2026-12-31T00:00:00Z",
-      "volume24h": 7120.489509,
-      "volume": 2659557.962731,
+      "volume24h": 4983.9259,
+      "volume": 2786605.739031,
       "n_markets": 1,
       "markets": [
         {
           "question": "US recession by end of 2026?",
-          "yes_price": 0.0115,
-          "no_price": 0.9885,
-          "last_trade": 0.013,
-          "volume24h": 7120.489509,
-          "volume": 2659557.962731,
-          "liquidity": 127910.724154,
+          "yes_price": 0.0105,
+          "no_price": 0.9895,
+          "last_trade": 0.008,
+          "volume24h": 4983.9259,
+          "volume": 2786605.739031,
+          "liquidity": 64311.15225,
           "end_date": "2027-01-31T00:00:00Z",
           "closed": false
         }
       ],
       "headline": {
         "question": "US recession by end of 2026?",
-        "yes_price": 0.0115,
-        "no_price": 0.9885,
-        "last_trade": 0.013,
-        "volume24h": 7120.489509,
-        "volume": 2659557.962731,
-        "liquidity": 127910.724154,
+        "yes_price": 0.0105,
+        "no_price": 0.9895,
+        "last_trade": 0.008,
+        "volume24h": 4983.9259,
+        "volume": 2786605.739031,
+        "liquidity": 64311.15225,
         "end_date": "2027-01-31T00:00:00Z",
         "closed": false
       }
     },
     "jobs_next": {
-      "event_id": "1546268",
-      "title": "November Unemployment Rate - Mexico",
-      "end_date": "2026-12-24T00:00:00Z",
-      "volume24h": 5148.862302,
-      "volume": 20471.416298,
-      "n_markets": 4,
+      "event_id": "1584044",
+      "title": "Sep-Nov Unemployment Rate - U.K.",
+      "end_date": "2027-01-19T00:00:00Z",
+      "volume24h": 4111.144122,
+      "volume": 39571.76897,
+      "n_markets": 6,
       "markets": [
         {
-          "question": "Will Mexico\u2019s November unemployment rate be less than or equal to 2.8%?",
-          "yes_price": 0.565,
-          "no_price": 0.435,
-          "last_trade": 0.56,
-          "volume24h": 3055.000875,
-          "volume": 10369.767836,
-          "liquidity": 484.8293,
-          "end_date": "2026-12-24T00:00:00Z",
+          "question": "Will the U.K.\u2019s September 2026\u2013November 2026 unemployment rate be 4.7%?",
+          "yes_price": 0.42,
+          "no_price": 0.58,
+          "last_trade": 0.42,
+          "volume24h": 1760.200684,
+          "volume": 7088.335334,
+          "liquidity": 2314.75483717,
+          "end_date": "2027-01-19T00:00:00Z",
           "closed": false
         },
         {
-          "question": "Will Mexico\u2019s November unemployment rate be between 2.9% and 3.0%?",
-          "yes_price": 0.34,
-          "no_price": 0.66,
-          "last_trade": 0.29,
-          "volume24h": 1597.694249,
-          "volume": 5768.24621,
-          "liquidity": 334.2166,
-          "end_date": "2026-12-24T00:00:00Z",
-          "closed": false
-        },
-        {
-          "question": "Will Mexico\u2019s November unemployment rate be between 3.1% and 3.2%?",
-          "yes_price": 0.06,
-          "no_price": 0.94,
+          "question": "Will the U.K.\u2019s September 2026\u2013November 2026 unemployment rate be 4.6%?",
+          "yes_price": 0.15,
+          "no_price": 0.85,
           "last_trade": 0.12,
-          "volume24h": 319.808198,
-          "volume": 2846.657379,
-          "liquidity": 824.5183,
-          "end_date": "2026-12-24T00:00:00Z",
+          "volume24h": 1359.862869,
+          "volume": 2603.00351,
+          "liquidity": 1884.168,
+          "end_date": "2027-01-19T00:00:00Z",
           "closed": false
         },
         {
-          "question": "Will Mexico\u2019s November unemployment rate be greater than or equal to 3.3%?",
-          "yes_price": 0.049,
-          "no_price": 0.951,
-          "last_trade": 0.057,
-          "volume24h": 176.35898,
-          "volume": 1486.744873,
-          "liquidity": 644.32975,
-          "end_date": "2026-12-24T00:00:00Z",
+          "question": "Will the U.K.\u2019s September 2026\u2013November 2026 unemployment rate be 4.9%?",
+          "yes_price": 0.0815,
+          "no_price": 0.9185,
+          "last_trade": 0.041,
+          "volume24h": 321.461798,
+          "volume": 20532.761328,
+          "liquidity": 2251.07812,
+          "end_date": "2027-01-19T00:00:00Z",
+          "closed": false
+        },
+        {
+          "question": "Will the U.K.\u2019s September 2026\u2013November 2026 unemployment rate be 4.8%?",
+          "yes_price": 0.285,
+          "no_price": 0.715,
+          "last_trade": 0.29,
+          "volume24h": 312.248771,
+          "volume": 8355.2008,
+          "liquidity": 1791.37416848,
+          "end_date": "2027-01-19T00:00:00Z",
+          "closed": false
+        },
+        {
+          "question": "Will the U.K.\u2019s September 2026\u2013November 2026 unemployment rate be \u22655.0%?",
+          "yes_price": 0.0435,
+          "no_price": 0.9565,
+          "last_trade": 0.031,
+          "volume24h": 188.68,
+          "volume": 544.737999,
+          "liquidity": 1352.56554,
+          "end_date": "2027-01-19T00:00:00Z",
+          "closed": false
+        },
+        {
+          "question": "Will the U.K.\u2019s September 2026\u2013November 2026 unemployment rate be \u22644.5%?",
+          "yes_price": 0.0135,
+          "no_price": 0.9865,
+          "last_trade": 0.018,
+          "volume24h": 168.69,
+          "volume": 447.729999,
+          "liquidity": 1293.29812,
+          "end_date": "2027-01-19T00:00:00Z",
           "closed": false
         }
       ],
       "headline": {
-        "question": "Will Mexico\u2019s November unemployment rate be less than or equal to 2.8%?",
-        "yes_price": 0.565,
-        "no_price": 0.435,
-        "last_trade": 0.56,
-        "volume24h": 3055.000875,
-        "volume": 10369.767836,
-        "liquidity": 484.8293,
-        "end_date": "2026-12-24T00:00:00Z",
+        "question": "Will the U.K.\u2019s September 2026\u2013November 2026 unemployment rate be 4.7%?",
+        "yes_price": 0.42,
+        "no_price": 0.58,
+        "last_trade": 0.42,
+        "volume24h": 1760.200684,
+        "volume": 7088.335334,
+        "liquidity": 2314.75483717,
+        "end_date": "2027-01-19T00:00:00Z",
         "closed": false
       }
     }
@@ -342,11 +364,11 @@
   "flags": [
     {
       "key": "jobs_next",
-      "event": "November Unemployment Rate - Mexico",
-      "market": "Will Mexico\u2019s November unemployment rate be less than or equal to 2.8%?",
-      "prev_prob_pct": 44.0,
-      "cur_prob_pct": 56.5,
-      "swing_pts": 12.5,
+      "event": "Sep-Nov Unemployment Rate - U.K.",
+      "market": "Will the U.K.\u2019s September 2026\u2013November 2026 unemployment rate be 4.7%?",
+      "prev_prob_pct": 56.5,
+      "cur_prob_pct": 42.0,
+      "swing_pts": -14.5,
       "meaning": "event-risk repricing worth noting ahead of the print; pairs with the no-trade-within-30-min-of-FOMC/CPI/jobs-print blackout rule (context, not a trigger)."
     }
   ],
@@ -355,7 +377,7 @@
     "fomc_next": 0.0,
     "fed_dec": 0.0,
     "rate_hikes_2026": 0.9985,
-    "recession_2026": 0.0115,
-    "jobs_next": 0.565
+    "recession_2026": 0.0105,
+    "jobs_next": 0.42
   }
 }
