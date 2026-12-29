@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-12-22T02:42:53.502079+00:00",
+  "generated_utc": "2026-12-29T03:44:46.187654+00:00",
   "note": "Context layer \u2014 informs, never triggers trades alone. Contrarian sentiment gauge; extreme readings are context, not signals.",
   "source": "CBOE daily market statistics (cboe.com, keyless scrape)",
   "status": "ok",
   "ratios": {
-    "total": 0.74,
-    "index": 0.86,
-    "etf": 0.84,
-    "equity": 0.52,
-    "vix": 0.68
+    "total": 0.85,
+    "index": 0.95,
+    "etf": 0.96,
+    "equity": 0.62,
+    "vix": 1.19
   },
   "z_scores": {}
 }
