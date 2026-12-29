@@ -1,8 +1,8 @@
 {
-  "generated_utc": "2026-12-21T23:10:33.951228+00:00",
-  "note": "Context layer \u2014 informs, never triggers trades alone. Biweekly FTD levels; ~2-week lag; settlement-stress gauge.",
+  "generated_utc": "2026-12-29T00:42:18.449726+00:00",
+  "note": "Context layer \u2014 informs, never triggers trades alone. Biweekly FTD levels; ~2-week lag; settlement-stress gauge. Latest available file 202611b already processed.",
   "source": "SEC fails-to-deliver (sec.gov, keyless ZIP)",
-  "status": "ok",
+  "status": "no_new_data",
   "tickers": {
     "SPY": {
       "settlement_date": "20261130",
