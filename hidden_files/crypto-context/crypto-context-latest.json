@@ -1,21 +1,22 @@
 {
-  "run_at_utc": "2026-12-30T21:28:10Z",
-  "run_at_pt": "2026-12-30 13:28 PST",
+  "run_at_utc": "2026-12-31T21:26:13Z",
+  "run_at_pt": "2026-12-31 13:26 PST",
   "note": "Context layer \u2014 informs, never triggers trades alone.",
   "failures": [],
   "flags": [
     {
       "flag": "extreme_fear_contrarian_bullish",
-      "detail": "Fear & Greed 10 < 25 \u2014 capitulation zone; dip entries historically favored, size carefully."
-    },
-    {
-      "flag": "protocol_tvl_mover",
-      "detail": "Coinbase Bridge: TVL $5.2B, +182.1% 7d / +0.8% 1d"
+      "detail": "Fear & Greed 19 < 25 \u2014 capitulation zone; dip entries historically favored, size carefully."
     }
   ],
   "fear_greed": {
     "status": "live",
     "history_31d": [
+      {
+        "date": "2026-12-31",
+        "value": 19,
+        "classification": "Extreme Fear"
+      },
       {
         "date": "2026-12-30",
         "value": 10,
@@ -165,23 +166,18 @@
         "date": "2026-12-01",
         "value": 12,
         "classification": "Extreme Fear"
-      },
-      {
-        "date": "2026-11-30",
-        "value": 19,
-        "classification": "Extreme Fear"
       }
     ],
     "flags": [
       {
         "flag": "extreme_fear_contrarian_bullish",
-        "detail": "Fear & Greed 10 < 25 \u2014 capitulation zone; dip entries historically favored, size carefully."
+        "detail": "Fear & Greed 19 < 25 \u2014 capitulation zone; dip entries historically favored, size carefully."
       }
     ],
-    "value": 10,
+    "value": 19,
     "classification": "Extreme Fear",
-    "date": "2026-12-30",
-    "change_7d": -3
+    "date": "2026-12-31",
+    "change_7d": 4
   },
   "coingecko": {
     "status": "live",
@@ -189,101 +185,101 @@
     "key_status": "pending (keyless fallback, lower rate)",
     "coins": {
       "BTC": {
-        "price_usd": 48541.0,
-        "market_cap_usd": 976744998727.0,
-        "chg_1h_pct": -0.1939,
-        "chg_24h_pct": 1.17448,
-        "chg_7d_pct": 2.5691
+        "price_usd": 49411.0,
+        "market_cap_usd": 994370032584.0,
+        "chg_1h_pct": -0.153,
+        "chg_24h_pct": 1.81103,
+        "chg_7d_pct": 1.7824
       },
       "ETH": {
-        "price_usd": 1559.74,
-        "market_cap_usd": 190822826899.0,
-        "chg_1h_pct": -0.0983,
-        "chg_24h_pct": 1.57502,
-        "chg_7d_pct": 2.8828
+        "price_usd": 1593.88,
+        "market_cap_usd": 195015483175.0,
+        "chg_1h_pct": -0.3077,
+        "chg_24h_pct": 2.15345,
+        "chg_7d_pct": 3.3558
       },
       "SOL": {
-        "price_usd": 58.98,
-        "market_cap_usd": 35199101051.0,
-        "chg_1h_pct": -0.041,
-        "chg_24h_pct": -0.13699,
-        "chg_7d_pct": -1.0628
+        "price_usd": 59.9,
+        "market_cap_usd": 35754128003.0,
+        "chg_1h_pct": 0.0116,
+        "chg_24h_pct": 1.53678,
+        "chg_7d_pct": -0.6207
       },
       "DOGE": {
-        "price_usd": 0.04572467,
-        "market_cap_usd": 7187460044.0,
-        "chg_1h_pct": -0.3112,
-        "chg_24h_pct": -0.9135,
-        "chg_7d_pct": -7.504
+        "price_usd": 0.04612056,
+        "market_cap_usd": 7250363176.0,
+        "chg_1h_pct": -0.2141,
+        "chg_24h_pct": 0.85556,
+        "chg_7d_pct": -6.9367
       },
       "SHIB": {
-        "price_usd": 2.98e-06,
-        "market_cap_usd": 1756371297.0,
-        "chg_1h_pct": -0.5894,
-        "chg_24h_pct": -2.22676,
-        "chg_7d_pct": -5.7167
+        "price_usd": 2.95e-06,
+        "market_cap_usd": 1741017802.0,
+        "chg_1h_pct": 0.208,
+        "chg_24h_pct": -0.6979,
+        "chg_7d_pct": -7.2852
       },
       "PEPE": {
-        "price_usd": 3.83e-06,
-        "market_cap_usd": 1608609552.0,
-        "chg_1h_pct": -0.3566,
-        "chg_24h_pct": 2.48323,
-        "chg_7d_pct": -2.564
+        "price_usd": 3.73e-06,
+        "market_cap_usd": 1567105577.0,
+        "chg_1h_pct": -0.6069,
+        "chg_24h_pct": -2.49981,
+        "chg_7d_pct": -4.1743
       },
       "TRUMP": {
-        "price_usd": 0.750561,
-        "market_cap_usd": 276598658.0,
-        "chg_1h_pct": -0.6317,
-        "chg_24h_pct": -0.71676,
-        "chg_7d_pct": -1.7582
+        "price_usd": 0.729322,
+        "market_cap_usd": 268798924.0,
+        "chg_1h_pct": -0.1561,
+        "chg_24h_pct": -2.81838,
+        "chg_7d_pct": -2.9881
       },
       "BONK": {
-        "price_usd": 1.89e-06,
-        "market_cap_usd": 166676557.0,
-        "chg_1h_pct": -0.3065,
-        "chg_24h_pct": 1.19648,
-        "chg_7d_pct": -2.1241
+        "price_usd": 1.9e-06,
+        "market_cap_usd": 167165756.0,
+        "chg_1h_pct": -0.2926,
+        "chg_24h_pct": 0.57128,
+        "chg_7d_pct": -2.3325
       },
       "WIF": {
-        "price_usd": 0.11425,
-        "market_cap_usd": 114121192.0,
-        "chg_1h_pct": -0.2538,
-        "chg_24h_pct": -0.2254,
-        "chg_7d_pct": 2.0864
+        "price_usd": 0.115301,
+        "market_cap_usd": 115177609.0,
+        "chg_1h_pct": -0.6244,
+        "chg_24h_pct": 0.79109,
+        "chg_7d_pct": 0.3354
       }
     }
   },
   "defillama": {
     "status": "live",
     "stablecoins": {
-      "total_supply_usd": 280125084375.47864,
-      "wow_pct": 0.2963065552602822,
-      "day_pct": 0.21025456598099362,
+      "total_supply_usd": 279821021938.01526,
+      "wow_pct": 0.33011719136972717,
+      "day_pct": 0.13184887526209713,
       "top5": [
         {
           "name": "Tether",
           "symbol": "USDT",
-          "circulating_usd": 169197180779.8165
+          "circulating_usd": 169147835055.49432
         },
         {
           "name": "USD Coin",
           "symbol": "USDC",
-          "circulating_usd": 68945926881.0768
+          "circulating_usd": 68826016883.46689
         },
         {
           "name": "Ethena USDe",
           "symbol": "USDe",
-          "circulating_usd": 5076051824.728226
+          "circulating_usd": 5079490333.192188
         },
         {
           "name": "Sky Dollar",
           "symbol": "USDS",
-          "circulating_usd": 4753389897.971468
+          "circulating_usd": 4741287695.61806
         },
         {
           "name": "Dai",
           "symbol": "DAI",
-          "circulating_usd": 3643244331.513881
+          "circulating_usd": 3644328028.9149466
         }
       ],
       "flags": []
@@ -291,102 +287,95 @@
     "protocol_tvl_top15": [
       {
         "name": "Binance CEX",
-        "tvl_usd": 98586256133.20845,
-        "change_1d_pct": 0.72,
-        "change_7d_pct": 1.19
+        "tvl_usd": 99188921685.54453,
+        "change_1d_pct": 0.71,
+        "change_7d_pct": 0.19
       },
       {
         "name": "OKX",
-        "tvl_usd": 24439847075.930717,
-        "change_1d_pct": 0.01,
-        "change_7d_pct": -1.05
+        "tvl_usd": 24542808867.76152,
+        "change_1d_pct": 0.26,
+        "change_7d_pct": -1.27
       },
       {
         "name": "Lido Liquid Staking",
-        "tvl_usd": 15040662003.465637,
-        "change_1d_pct": 2.35,
-        "change_7d_pct": 3.21
+        "tvl_usd": 15264502594.059664,
+        "change_1d_pct": 1.59,
+        "change_7d_pct": 2.83
       },
       {
         "name": "Aave V3",
-        "tvl_usd": 12773195326.04878,
-        "change_1d_pct": 1.15,
-        "change_7d_pct": 2.02
+        "tvl_usd": 12870365322.153944,
+        "change_1d_pct": 0.96,
+        "change_7d_pct": 0.81
       },
       {
         "name": "Bybit",
-        "tvl_usd": 12096871586.151102,
-        "change_1d_pct": -2.03,
-        "change_7d_pct": -3.15
+        "tvl_usd": 12103504658.576006,
+        "change_1d_pct": -0.05,
+        "change_7d_pct": -4.01
       },
       {
         "name": "Robinhood",
-        "tvl_usd": 10146858043.486403,
-        "change_1d_pct": 0.99,
-        "change_7d_pct": 2.43
+        "tvl_usd": 10293316731.355011,
+        "change_1d_pct": 1.79,
+        "change_7d_pct": 1.18
       },
       {
         "name": "Bitfinex",
-        "tvl_usd": 9750088204.494095,
-        "change_1d_pct": 0.76,
-        "change_7d_pct": -2.47
+        "tvl_usd": 9948929797.509861,
+        "change_1d_pct": 2.16,
+        "change_7d_pct": -1.29
       },
       {
         "name": "Morpho Blue",
-        "tvl_usd": 8747866794.970865,
-        "change_1d_pct": 0.61,
-        "change_7d_pct": 1.96
+        "tvl_usd": 8892202670.088146,
+        "change_1d_pct": 1.68,
+        "change_7d_pct": 2.11
       },
       {
         "name": "SSV Network",
-        "tvl_usd": 8308126863.0367985,
-        "change_1d_pct": 0.41,
-        "change_7d_pct": 4.84
+        "tvl_usd": 8555037045.841288,
+        "change_1d_pct": 1.17,
+        "change_7d_pct": 2.18
       },
       {
         "name": "LayerZero V2",
-        "tvl_usd": 6959909580.883867,
-        "change_1d_pct": 0.3,
-        "change_7d_pct": -1.71
+        "tvl_usd": 6940505936.832228,
+        "change_1d_pct": -0.27,
+        "change_7d_pct": -2.47
       },
       {
         "name": "Binance staked ETH",
-        "tvl_usd": 6076897777.205062,
-        "change_1d_pct": 1.88,
-        "change_7d_pct": 2.93
+        "tvl_usd": 6171295043.085894,
+        "change_1d_pct": 1.44,
+        "change_7d_pct": 2.84
       },
       {
         "name": "WBTC",
-        "tvl_usd": 5686851811.704878,
-        "change_1d_pct": 1.14,
-        "change_7d_pct": 2.34
+        "tvl_usd": 5807978019.514228,
+        "change_1d_pct": 1.85,
+        "change_7d_pct": 1.88
       },
       {
         "name": "Hyperliquid Bridge",
-        "tvl_usd": 5418386315.763614,
-        "change_1d_pct": -0.13,
-        "change_7d_pct": -1.21
+        "tvl_usd": 5433700200.647416,
+        "change_1d_pct": 0.33,
+        "change_7d_pct": -0.66
       },
       {
         "name": "Coinbase Bridge",
-        "tvl_usd": 5243965040.434348,
-        "change_1d_pct": 0.78,
-        "change_7d_pct": 182.13
+        "tvl_usd": 5235956649.995472,
+        "change_1d_pct": -0.46,
+        "change_7d_pct": 3.92
       },
       {
         "name": "Ethena USDe",
-        "tvl_usd": 5082139664.494951,
-        "change_1d_pct": 0.02,
-        "change_7d_pct": 1.52
+        "tvl_usd": 5080987427.746586,
+        "change_1d_pct": -0.04,
+        "change_7d_pct": 0.46
       }
     ],
-    "protocol_movers": [
-      {
-        "name": "Coinbase Bridge",
-        "tvl_usd": 5243965040.434348,
-        "change_1d_pct": 0.78,
-        "change_7d_pct": 182.13
-      }
-    ]
+    "protocol_movers": []
   }
 }
