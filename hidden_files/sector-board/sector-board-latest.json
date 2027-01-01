@@ -1,101 +1,101 @@
 {
-  "fetched_at_utc": "2026-12-31T20:02:39+00:00",
+  "fetched_at_utc": "2027-01-01T20:12:21+00:00",
   "status": "ok",
   "note": "Context layer - informs, never triggers trades alone. Answers 'is the rally broad or narrow?' for the premarket scan.",
   "breadth": {
     "advancers": 1,
     "decliners": 10,
-    "avg_chg_1d_pct": -0.87,
+    "avg_chg_1d_pct": -0.76,
     "read": "broad selloff"
   },
   "ranking": [
     {
       "symbol": "XLE",
       "name": "Energy",
-      "price": 62.72,
-      "chg_1d_pct": 0.07,
-      "mom_5d_pct": 1.91,
-      "quote_time_utc": "2026-12-31T20:02:31+00:00"
+      "price": 62.74,
+      "chg_1d_pct": 0.11,
+      "mom_5d_pct": 1.95,
+      "quote_time_utc": "2026-12-31T21:00:00+00:00"
     },
     {
       "symbol": "XLP",
       "name": "Consumer Staples",
-      "price": 87.75,
-      "chg_1d_pct": -0.4,
-      "mom_5d_pct": -0.71,
-      "quote_time_utc": "2026-12-31T20:02:16+00:00"
+      "price": 87.88,
+      "chg_1d_pct": -0.25,
+      "mom_5d_pct": -0.55,
+      "quote_time_utc": "2026-12-31T21:00:00+00:00"
     },
     {
       "symbol": "XLB",
       "name": "Materials",
-      "price": 48.94,
-      "chg_1d_pct": -0.4,
-      "mom_5d_pct": -0.76,
-      "quote_time_utc": "2026-12-31T20:02:27+00:00"
+      "price": 48.92,
+      "chg_1d_pct": -0.43,
+      "mom_5d_pct": -0.79,
+      "quote_time_utc": "2026-12-31T21:00:00+00:00"
     },
     {
       "symbol": "XLC",
       "name": "Communication Services",
-      "price": 113.61,
-      "chg_1d_pct": -0.78,
-      "mom_5d_pct": -2.58,
-      "quote_time_utc": "2026-12-31T20:02:29+00:00"
+      "price": 113.92,
+      "chg_1d_pct": -0.51,
+      "mom_5d_pct": -2.32,
+      "quote_time_utc": "2026-12-31T21:00:00+00:00"
     },
     {
       "symbol": "XLV",
       "name": "Health Care",
-      "price": 179.25,
-      "chg_1d_pct": -0.8,
-      "mom_5d_pct": -0.28,
-      "quote_time_utc": "2026-12-31T20:02:14+00:00"
+      "price": 179.66,
+      "chg_1d_pct": -0.58,
+      "mom_5d_pct": -0.06,
+      "quote_time_utc": "2026-12-31T21:00:00+00:00"
     },
     {
       "symbol": "XLY",
       "name": "Consumer Discretionary",
-      "price": 116.67,
-      "chg_1d_pct": -0.86,
-      "mom_5d_pct": -1.45,
-      "quote_time_utc": "2026-12-31T20:02:37+00:00"
+      "price": 116.83,
+      "chg_1d_pct": -0.72,
+      "mom_5d_pct": -1.32,
+      "quote_time_utc": "2026-12-31T21:00:00+00:00"
     },
     {
       "symbol": "XLU",
       "name": "Utilities",
-      "price": 42.6,
-      "chg_1d_pct": -0.94,
-      "mom_5d_pct": -1.74,
-      "quote_time_utc": "2026-12-31T20:02:37+00:00"
+      "price": 42.62,
+      "chg_1d_pct": -0.88,
+      "mom_5d_pct": -1.68,
+      "quote_time_utc": "2026-12-31T21:40:01+00:00"
     },
     {
       "symbol": "XLF",
       "name": "Financials",
       "price": 54.9,
-      "chg_1d_pct": -0.97,
-      "mom_5d_pct": -1.13,
-      "quote_time_utc": "2026-12-31T20:02:36+00:00"
+      "chg_1d_pct": -0.96,
+      "mom_5d_pct": -1.12,
+      "quote_time_utc": "2026-12-31T21:00:00+00:00"
     },
     {
       "symbol": "XLRE",
       "name": "Real Estate",
-      "price": 43.67,
-      "chg_1d_pct": -1.4,
-      "mom_5d_pct": -2.17,
-      "quote_time_utc": "2026-12-31T20:02:35+00:00"
+      "price": 43.7,
+      "chg_1d_pct": -1.33,
+      "mom_5d_pct": -2.11,
+      "quote_time_utc": "2026-12-31T21:00:00+00:00"
     },
     {
       "symbol": "XLK",
       "name": "Technology",
-      "price": 162.81,
-      "chg_1d_pct": -1.48,
-      "mom_5d_pct": -2.4,
-      "quote_time_utc": "2026-12-31T20:02:38+00:00"
+      "price": 162.99,
+      "chg_1d_pct": -1.37,
+      "mom_5d_pct": -2.29,
+      "quote_time_utc": "2026-12-31T21:00:00+00:00"
     },
     {
       "symbol": "XLI",
       "name": "Industrials",
-      "price": 165.13,
-      "chg_1d_pct": -1.64,
-      "mom_5d_pct": -2.04,
-      "quote_time_utc": "2026-12-31T20:02:32+00:00"
+      "price": 165.39,
+      "chg_1d_pct": -1.49,
+      "mom_5d_pct": -1.89,
+      "quote_time_utc": "2026-12-31T21:00:00+00:00"
     }
   ]
 }
